@@ -1,9 +1,5 @@
 [
   {
-    "link": "https://sports.yahoo.com/boxing/articles/agit-kabayel-retains-wbc-heavyweight-224023304.html",
-    "issue": "missing_thumbnail"
-  },
-  {
     "link": "https://sports.yahoo.com/articles/kyoji-horiguchi-vs-asu-almabayev-030019146.html",
     "issue": "missing_thumbnail"
   },
@@ -294,6 +290,50 @@
   {
     "link": "https://sports.yahoo.com/articles/yair-rodriguez-returns-against-jean-054557860.html",
     "issue": "missing_thumbnail"
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/08/Drake-3.jpg",
+    "links": [
+      "https://allhiphop.com/news/drake-makes-it-to-kyle-field-after-johnny-manziels-earlier-plans-fell-through/",
+      "https://allhiphop.com/news/drake-confirms-texas-brenham-saddle-shop-will-reopen-in-2027/",
+      "https://allhiphop.com/news/drake-filmed-at-rice-university-without-its-knowledge-school-says/",
+      "https://allhiphop.com/news/drake-gives-mother-and-son-100000-during-raptors-ovo-night/",
+      "https://allhiphop.com/news/drake-financed-k-oss-blackneck-with-hundreds-of-thousands/",
+      "https://allhiphop.com/news/drakes-birthday-bracelet-honors-adonis-iceman/",
+      "https://allhiphop.com/news/drakes-views-goes-diamond/",
+      "https://allhiphop.com/news/drake-sued-over-janice-stfu-by-songwriter-behind-beyonces-heated/",
+      "https://allhiphop.com/news/drakes-rep-rules-out-rapper-as-father-of-keshia-chantes-baby/",
+      "https://allhiphop.com/news/drake-denies-being-a-professional-trick-with-eloquent-explanation/",
+      "https://allhiphop.com/news/drake-ovo-accused-of-ripping-off-investor-now-the-sec-is-involved/",
+      "https://allhiphop.com/news/drakes-ovo-expansion-details-revealed-after-blockbuster-acquisition/"
+    ],
+    "use_count": 12
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/07/Kai-Cenat.avif",
+    "links": [
+      "https://allhiphop.com/news/exclusive-kai-cenats-management-firm-wants-streamer-university-lawsuit-thrown-out/",
+      "https://allhiphop.com/news/kai-cenat-drake-nonstop-gta-vi-radio/",
+      "https://allhiphop.com/news/kai-cenats-company-faces-court-questions-over-two-llcs-in-audition-suit/",
+      "https://allhiphop.com/news/kai-cenat-sets-japan-return-with-ray-for-october-21/",
+      "https://allhiphop.com/news/gorgeous-doll-alleges-kai-cenat-agrees-to-200k-abortion-payment-but-sends-150k/"
+    ],
+    "use_count": 5
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/03/Eminem.png",
+    "links": [
+      "https://allhiphop.com/news/songwriters-get-a-2027-raise-on-vinyl-cds-downloads-but-theres-a-sad-catch-eminem-is-fighting-it/",
+      "https://allhiphop.com/news/eminem-reopens-his-pre-slim-shady-archive-with-infinite-ep/",
+      "https://allhiphop.com/news/eminems-ex-wife-kim-mathers-loses-bid-to-drop-court-ordered-rehab/",
+      "https://allhiphop.com/news/exclusive-eminems-stolen-music-case-takes-major-turn-with-new-felony-filing/",
+      "https://allhiphop.com/news/eminem-mourns-dolly-parton-reveals-sad-regret/",
+      "https://allhiphop.com/news/exclusive-robyn-dixon-gizelle-bryant-blame-eminem-for-mounting-costs/"
+    ],
+    "use_count": 6
   },
   {
     "issue": "overused_thumbnail",
@@ -828,24 +868,6 @@
   },
   {
     "issue": "overused_thumbnail",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/08/Drake-3.jpg",
-    "links": [
-      "https://allhiphop.com/news/drake-confirms-texas-brenham-saddle-shop-will-reopen-in-2027/",
-      "https://allhiphop.com/news/drake-filmed-at-rice-university-without-its-knowledge-school-says/",
-      "https://allhiphop.com/news/drake-gives-mother-and-son-100000-during-raptors-ovo-night/",
-      "https://allhiphop.com/news/drake-financed-k-oss-blackneck-with-hundreds-of-thousands/",
-      "https://allhiphop.com/news/drakes-birthday-bracelet-honors-adonis-iceman/",
-      "https://allhiphop.com/news/drakes-views-goes-diamond/",
-      "https://allhiphop.com/news/drake-sued-over-janice-stfu-by-songwriter-behind-beyonces-heated/",
-      "https://allhiphop.com/news/drakes-rep-rules-out-rapper-as-father-of-keshia-chantes-baby/",
-      "https://allhiphop.com/news/drake-denies-being-a-professional-trick-with-eloquent-explanation/",
-      "https://allhiphop.com/news/drake-ovo-accused-of-ripping-off-investor-now-the-sec-is-involved/",
-      "https://allhiphop.com/news/drakes-ovo-expansion-details-revealed-after-blockbuster-acquisition/"
-    ],
-    "use_count": 11
-  },
-  {
-    "issue": "overused_thumbnail",
     "thumbnail": "https://townsquare.media/site/812/files/2017/08/xxl-fb-image1.jpg?format=natural",
     "links": [
       "https://www.xxlmag.com/2-chainz-car-accident-cybertruck-details/",
@@ -1220,17 +1242,6 @@
   },
   {
     "issue": "overused_thumbnail",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/07/Kai-Cenat.avif",
-    "links": [
-      "https://allhiphop.com/news/kai-cenat-drake-nonstop-gta-vi-radio/",
-      "https://allhiphop.com/news/kai-cenats-company-faces-court-questions-over-two-llcs-in-audition-suit/",
-      "https://allhiphop.com/news/kai-cenat-sets-japan-return-with-ray-for-october-21/",
-      "https://allhiphop.com/news/gorgeous-doll-alleges-kai-cenat-agrees-to-200k-abortion-payment-but-sends-150k/"
-    ],
-    "use_count": 4
-  },
-  {
-    "issue": "overused_thumbnail",
     "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2019-09-27T005859Z_1674506826_MT1USATODAY13417429_RTRMADP_3_THE-LATE-COUNTRY-MUSIC-LEGEND-CONWAY-TWITTY-S-1971-GRAMMY-scaled.jpg",
     "links": [
       "https://www.hotnewhiphop.com/1016800-peter-rosenberg-popcast-nfr-podcast-criticism",
@@ -1250,14 +1261,6 @@
       "https://www.hotnewhiphop.com/1013114-gta-vi-launch-trailer"
     ],
     "use_count": 5
-  },
-  {
-    "issue": "same_category_page",
-    "thumbnail": "https://www.hotnewhiphop.com/wp-content/uploads/2026/09/RHYNO-from-GTAVI_-The-Album-1-e1789647762818.jpg",
-    "links": [
-      "https://www.hotnewhiphop.com/1016785-hip-hop-albums-songs-november-20-2026",
-      "https://www.hotnewhiphop.com/1016775-travis-scott-gta-vi-burn-mission"
-    ]
   },
   {
     "issue": "overused_thumbnail",
@@ -1568,18 +1571,6 @@
       "https://allhiphop.com/news/lionel-richie-reveals-the-cause-of-emergency-hospital-visit/"
     ],
     "use_count": 3
-  },
-  {
-    "issue": "overused_thumbnail",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/03/Eminem.png",
-    "links": [
-      "https://allhiphop.com/news/eminem-reopens-his-pre-slim-shady-archive-with-infinite-ep/",
-      "https://allhiphop.com/news/eminems-ex-wife-kim-mathers-loses-bid-to-drop-court-ordered-rehab/",
-      "https://allhiphop.com/news/exclusive-eminems-stolen-music-case-takes-major-turn-with-new-felony-filing/",
-      "https://allhiphop.com/news/eminem-mourns-dolly-parton-reveals-sad-regret/",
-      "https://allhiphop.com/news/exclusive-robyn-dixon-gizelle-bryant-blame-eminem-for-mounting-costs/"
-    ],
-    "use_count": 5
   },
   {
     "issue": "overused_thumbnail",
@@ -2103,14 +2094,6 @@
     "use_count": 5
   },
   {
-    "issue": "same_homepage_page",
-    "thumbnail": "https://undergroundhiphopblog.com/wp-content/uploads/2026/10/IMG_7490-scaled-e1792279703726.jpeg",
-    "links": [
-      "https://undergroundhiphopblog.com/albums/bmx-prod-by-mr-green-could-go-down-as-mozzys-most-soulfully-raw-extended-play-ep-review/",
-      "https://undergroundhiphopblog.com/albums/bmx-prod-by-mr-green-could-be-mozzys-most-soulful-material-ep-review/"
-    ]
-  },
-  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/07/Nicki-Minaj-2.webp",
     "links": [
@@ -2123,14 +2106,6 @@
   },
   {
     "issue": "same_homepage_page",
-    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_1808.jpeg",
-    "links": [
-      "https://hollywoodunlocked.com/jimmy-kimmel-calls-on-trump-to-resign-after-midterms-nobody-wants-you/",
-      "https://hollywoodunlocked.com/jimmy-kimmel-calls-on-donald-trump-to-resign-after-midterms-nobody-wants-you/"
-    ]
-  },
-  {
-    "issue": "same_category_page",
     "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_1808.jpeg",
     "links": [
       "https://hollywoodunlocked.com/jimmy-kimmel-calls-on-trump-to-resign-after-midterms-nobody-wants-you/",
@@ -2186,14 +2161,6 @@
       "https://allhiphop.com/news/nicki-minaj-praises-trumps-work-ethic-aboard-air-force-one/"
     ],
     "use_count": 3
-  },
-  {
-    "issue": "same_homepage_page",
-    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_1661.jpeg",
-    "links": [
-      "https://hollywoodunlocked.com/first-muslim-elected-to-us-senate-abdul-el-sayed-had-a-message-for-trump-and-vance-over-their-name-mockery-call-me-senator/",
-      "https://hollywoodunlocked.com/first-muslim-elected-to-us-senate-abdul-el-sayed-had-a-message-for-donald-trump-and-jd-vance-over-their-name-mockery-call-me-senator/"
-    ]
   },
   {
     "issue": "same_category_page",
@@ -2264,6 +2231,14 @@
     "use_count": 3
   },
   {
+    "issue": "same_homepage_page",
+    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_1432.jpeg",
+    "links": [
+      "https://hollywoodunlocked.com/pastor-jamal-bryant-slams-trump-rally-appearance-stood-right-on-up-like-aunt-jemima-selling-pancakes-dont-you-let-nobody-objectify-your-black-body-and-yo/",
+      "https://hollywoodunlocked.com/pastor-jamal-bryant-slams-nicki-minajs-donald-trump-rally-appearance-stood-right-on-up-like-aunt-jemima-selling-pancakes-dont-you-let-nobody-objectify-your-black-body-and-yo/"
+    ]
+  },
+  {
     "issue": "same_category_page",
     "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_1432.jpeg",
     "links": [
@@ -2322,22 +2297,6 @@
       "https://allhiphop.com/news/t-i-tiny-harris-reaffirm-their-marriage-at-private-ocho-rios-villa/"
     ],
     "use_count": 3
-  },
-  {
-    "issue": "same_homepage_page",
-    "thumbnail": "https://undergroundhiphopblog.com/wp-content/uploads/2026/10/photo-output-1-10-e1793428744602.jpg",
-    "links": [
-      "https://undergroundhiphopblog.com/albums/jon-connor-dedicates-the-artist-yahn-freeman-vi-remembers-his-late-friend-keva-mixtape-review/",
-      "https://undergroundhiphopblog.com/albums/jon-connor-dedicates-the-artist-yahn-freeman-vi-to-his-late-friend-keva-mixtape-review/"
-    ]
-  },
-  {
-    "issue": "same_category_page",
-    "thumbnail": "https://undergroundhiphopblog.com/wp-content/uploads/2026/10/photo-output-1-10-e1793428744602.jpg",
-    "links": [
-      "https://undergroundhiphopblog.com/albums/jon-connor-dedicates-the-artist-yahn-freeman-vi-remembers-his-late-friend-keva-mixtape-review/",
-      "https://undergroundhiphopblog.com/albums/jon-connor-dedicates-the-artist-yahn-freeman-vi-to-his-late-friend-keva-mixtape-review/"
-    ]
   },
   {
     "issue": "overused_thumbnail",
@@ -2480,14 +2439,6 @@
   },
   {
     "issue": "same_homepage_page",
-    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/Just-Doin-Me.jpg",
-    "links": [
-      "https://www.hotnewhiphop.com/1014701-spinnin-21-savage-young-nudy",
-      "https://www.hotnewhiphop.com/1014698-just-doin-me-young-nudy"
-    ]
-  },
-  {
-    "issue": "same_category_page",
     "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/Just-Doin-Me.jpg",
     "links": [
       "https://www.hotnewhiphop.com/1014701-spinnin-21-savage-young-nudy",
@@ -3009,14 +2960,6 @@
     ]
   },
   {
-    "issue": "same_category_page",
-    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/LUCKI-Stabbed-Alleged-Fight-Playboi-Carti-Entourage.jpg",
-    "links": [
-      "https://www.hotnewhiphop.com/1011958-lucki-stabbed-alleged-fight-playboi-carti-entourage",
-      "https://www.hotnewhiphop.com/1011958-lucki-alleged-fight-playboi-carti-entourage"
-    ]
-  },
-  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/11/Blueface-1.png",
     "links": [
@@ -3210,6 +3153,14 @@
     "use_count": 3
   },
   {
+    "issue": "same_homepage_page",
+    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/Screenshot-2026-09-17-at-9.05.17-PM.png",
+    "links": [
+      "https://www.hotnewhiphop.com/1010122-miss-my-dawg-yeat-drake",
+      "https://www.hotnewhiphop.com/1010115-cocoon-yeat"
+    ]
+  },
+  {
     "issue": "same_category_page",
     "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/Screenshot-2026-09-17-at-9.05.17-PM.png",
     "links": [
@@ -3295,6 +3246,14 @@
     ]
   },
   {
+    "issue": "same_category_page",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2024/03/Russell-Wilson-Ciara.jpg",
+    "links": [
+      "https://allhiphop.com/news/russell-wilsons-cinco-campaign-finally-pays-off-ciara-is-pregnant/",
+      "https://allhiphop.com/news/ciara-russell-wilson-announce-baby-cinco/"
+    ]
+  },
+  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/Screenshot-2026-09-03-at-10.37.29-PM.png",
     "links": [
@@ -3338,14 +3297,6 @@
     "links": [
       "https://theshaderoom.com/carla-jeffrey-passing-zombies-actress-death-social-media-reacts-the-shade-room/",
       "https://theshaderoom.com/carla-jeffery-passing-zombies-actress-death-social-media-reacts-the-shade-room/"
-    ]
-  },
-  {
-    "issue": "same_homepage_page",
-    "thumbnail": "https://theshaderoom.com/wp-content/uploads/2026/09/Raven-Symone-Kalen-Allen-Miranda-Maday-Receiving-Death-Threats-Resurfaced-Podcast-Video-Disney-Character-Raven-Baxter-Black-Blackness.png",
-    "links": [
-      "https://theshaderoom.com/kalen-allen-says-hes-raven-symone-kalen-allen-miranda-maday-receiving-death-threats-resurfaced-podcast-video-disney-character-raven-baxter-black-blackness-death-threats-amid-backlash-over-resurfaced-v/",
-      "https://theshaderoom.com/raven-symone-kalen-allen-miranda-maday-death-threats-resurfaced-podcast-video-disney-character-raven-baxter-black-blackness/"
     ]
   },
   {
@@ -3423,14 +3374,6 @@
     "use_count": 5
   },
   {
-    "issue": "same_homepage_page",
-    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/08/Alleged-\u2018Last-Victim-Of-Daejon-Love-Man-Posing-As-San-Francisco-49ers-Player-Spent-\u2018Hundreds-Of-Thousands-Of-Dollars-On-Him-Says-FBI-Arrested-Him-At-Airport-Where-They-Planned-To-Meet.jpg",
-    "links": [
-      "https://hollywoodunlocked.com/alleged-last-victim-of-daejon-love-man-posing-as-san-francisco-49ers-player-spent-hundreds-of-thousands-of-dollars-on-him-says-fbi-arrested-him-at-airport-w/",
-      "https://hollywoodunlocked.com/alleged-last-victim-of-daejon-love-man-posing-as-san-francisco-49ers-player-spent-thousands-of-dollars-on-him-says-fbi-arrested-him-at-airport-w/"
-    ]
-  },
-  {
     "issue": "same_category_page",
     "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/08/Alleged-\u2018Last-Victim-Of-Daejon-Love-Man-Posing-As-San-Francisco-49ers-Player-Spent-\u2018Hundreds-Of-Thousands-Of-Dollars-On-Him-Says-FBI-Arrested-Him-At-Airport-Where-They-Planned-To-Meet.jpg",
     "links": [
@@ -3461,14 +3404,6 @@
       "https://allhiphop.com/news/keffe-d-refuses-plea-deal-days-before-trial-begins/"
     ],
     "use_count": 7
-  },
-  {
-    "issue": "same_homepage_page",
-    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/08/img_4856.jpeg",
-    "links": [
-      "https://hollywoodunlocked.com/president-trump-signs-an-executive-order-renaming-lake-ontario-to-lake-america-effective-immediately/",
-      "https://hollywoodunlocked.com/president-donald-trump-signs-an-executive-order-renaming-lake-ontario-to-lake-america-effective-immediately/"
-    ]
   },
   {
     "issue": "same_category_page",
@@ -3546,14 +3481,6 @@
     "links": [
       "https://undergroundhiphopblog.com/albums/q-uniques-4th-lp-the-qr-code-prod-by-dj-rhettmatic-celebrates-the-cultures-principles-album-review/",
       "https://undergroundhiphopblog.com/albums/q-uniques-5th-lp-the-qr-code-prod-by-dj-rhettmatic-celebrates-the-cultures-principles-album-review/"
-    ]
-  },
-  {
-    "issue": "same_homepage_page",
-    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/08/2026-03-13T023729Z_1013837759_MT1USATODAY28478997_RTRMADP_3_NBA-BROOKLYN-NETS-AT-ATLANTA-HAWKS-scaled.jpg",
-    "links": [
-      "https://www.hotnewhiphop.com/1004887-boosie-badazz-youtubers-feds-hip-hop-news",
-      "https://www.hotnewhiphop.com/1004880-50-cent-legal-battle-shaniqua-tompkins-hip-hop-news"
     ]
   },
   {
