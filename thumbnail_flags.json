@@ -1,9 +1,5 @@
 [
   {
-    "link": "https://sports.yahoo.com/nba/breaking-news/article/jazzs-keyonte-george-hits-game-winning-3-pointer-with-02-seconds-left-to-stun-lakers-055601792.html",
-    "issue": "missing_thumbnail"
-  },
-  {
     "link": "https://sports.yahoo.com/mma/articles/ufc-fight-night-295-promotional-130148922.html",
     "issue": "missing_thumbnail"
   },
@@ -302,6 +298,47 @@
   {
     "link": "https://sports.yahoo.com/articles/yair-rodriguez-returns-against-jean-054557860.html",
     "issue": "missing_thumbnail"
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/07/Lauryn-Hill-.avif",
+    "links": [
+      "https://allhiphop.com/news/lauryn-hill-wyclef-jean-take-the-fugees-the-score-to-abu-dhabi/",
+      "https://allhiphop.com/news/wyclef-jean-lauryn-hill-clipse-barclays-score-anniversary/",
+      "https://allhiphop.com/rumors/lauryn-hills-response-to-a-viral-critique-was-not-what-fans-expected/"
+    ],
+    "use_count": 3
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/DJ-Akademiks-OVO-Chain-Drake-Slide-In-DMs.jpg",
+    "links": [
+      "https://www.hotnewhiphop.com/1018147-dj-akademiks-rihanna-asap-rocky-speculation",
+      "https://www.hotnewhiphop.com/1016657-dj-akademiks-victory-lap-lil-baby",
+      "https://www.hotnewhiphop.com/1016298-dj-akademiks-blames-future-failure-ya-hit",
+      "https://www.hotnewhiphop.com/1014842-drake-dj-akademiks-spending-out-of-control",
+      "https://www.hotnewhiphop.com/1014294-drake-dj-akademiks-40th-birthday-party",
+      "https://www.hotnewhiphop.com/1013997-dj-akademiks-jay-z-jeweler-knicks-game",
+      "https://www.hotnewhiphop.com/1013625-dj-akademiks-ovo-chain-drake-slide-in-dms"
+    ],
+    "use_count": 7
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://thesource.com/wp-content/uploads/2025/09/unnamed-48.jpg",
+    "links": [
+      "https://thesource.com/2026/12/11/cardi-b-laughs-off-daughter-kultures-request-for-birkin-for-christmas-call-your-daddy/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-laughs-off-daughter-kultures-request-for-birkin-for-christmas-call-your-daddy",
+      "https://thesource.com/2026/12/03/cardi-b-confirms-shes-single-and-buys-herself-something-when-shes-horny/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-confirms-shes-single-and-buys-herself-something-when-shes-horny",
+      "https://thesource.com/2026/11/30/cardi-b-doubles-down-on-new-music-and-a-tour-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-doubles-down-on-new-music-and-a-tour-in-2027",
+      "https://thesource.com/2026/09/25/cardi-b-celebrates-walking-in-milan-fashion-show-a-moment-i-will-never-forget/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-celebrates-walking-in-milan-fashion-show-a-moment-i-will-never-forget",
+      "https://thesource.com/2026/09/23/cardi-b-puts-the-game-on-notice-for-a-2027-album/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-puts-the-game-on-notice-for-a-2027-album",
+      "https://thesource.com/2026/09/02/cardi-b-bardi-bowl-chipotle/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-bardi-bowl-chipotle",
+      "https://thesource.com/2026/08/18/cardi-b-to-make-history-with-first-ever-headlining-stadium-concert-in-the-caribbean/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-to-make-history-with-first-ever-headlining-stadium-concert-in-the-caribbean",
+      "https://thesource.com/2026/08/14/cardi-bia-feud-offset-cheating-rumors/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-bia-feud-offset-cheating-rumors",
+      "https://thesource.com/2026/08/05/cardi-b-kash-doll-ah-ha-remix/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-kash-doll-ah-ha-remix",
+      "https://thesource.com/2026/08/04/cardi-b-four-diamond-singles/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-four-diamond-singles"
+    ],
+    "use_count": 10
   },
   {
     "issue": "overused_thumbnail",
@@ -1233,22 +1270,6 @@
       "https://allhiphop.com/rumors/teyana-taylor-graduates-from-culinary-school/"
     ],
     "use_count": 3
-  },
-  {
-    "issue": "overused_thumbnail",
-    "thumbnail": "https://thesource.com/wp-content/uploads/2025/09/unnamed-48.jpg",
-    "links": [
-      "https://thesource.com/2026/12/03/cardi-b-confirms-shes-single-and-buys-herself-something-when-shes-horny/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-confirms-shes-single-and-buys-herself-something-when-shes-horny",
-      "https://thesource.com/2026/11/30/cardi-b-doubles-down-on-new-music-and-a-tour-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-doubles-down-on-new-music-and-a-tour-in-2027",
-      "https://thesource.com/2026/09/25/cardi-b-celebrates-walking-in-milan-fashion-show-a-moment-i-will-never-forget/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-celebrates-walking-in-milan-fashion-show-a-moment-i-will-never-forget",
-      "https://thesource.com/2026/09/23/cardi-b-puts-the-game-on-notice-for-a-2027-album/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-puts-the-game-on-notice-for-a-2027-album",
-      "https://thesource.com/2026/09/02/cardi-b-bardi-bowl-chipotle/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-bardi-bowl-chipotle",
-      "https://thesource.com/2026/08/18/cardi-b-to-make-history-with-first-ever-headlining-stadium-concert-in-the-caribbean/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-to-make-history-with-first-ever-headlining-stadium-concert-in-the-caribbean",
-      "https://thesource.com/2026/08/14/cardi-bia-feud-offset-cheating-rumors/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-bia-feud-offset-cheating-rumors",
-      "https://thesource.com/2026/08/05/cardi-b-kash-doll-ah-ha-remix/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-kash-doll-ah-ha-remix",
-      "https://thesource.com/2026/08/04/cardi-b-four-diamond-singles/?utm_source=rss&utm_medium=rss&utm_campaign=cardi-b-four-diamond-singles"
-    ],
-    "use_count": 9
   },
   {
     "issue": "overused_thumbnail",
@@ -2192,19 +2213,6 @@
   },
   {
     "issue": "overused_thumbnail",
-    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/DJ-Akademiks-OVO-Chain-Drake-Slide-In-DMs.jpg",
-    "links": [
-      "https://www.hotnewhiphop.com/1016657-dj-akademiks-victory-lap-lil-baby",
-      "https://www.hotnewhiphop.com/1016298-dj-akademiks-blames-future-failure-ya-hit",
-      "https://www.hotnewhiphop.com/1014842-drake-dj-akademiks-spending-out-of-control",
-      "https://www.hotnewhiphop.com/1014294-drake-dj-akademiks-40th-birthday-party",
-      "https://www.hotnewhiphop.com/1013997-dj-akademiks-jay-z-jeweler-knicks-game",
-      "https://www.hotnewhiphop.com/1013625-dj-akademiks-ovo-chain-drake-slide-in-dms"
-    ],
-    "use_count": 6
-  },
-  {
-    "issue": "overused_thumbnail",
     "thumbnail": "https://thesource.com/wp-content/uploads/2026/05/ChancetheRapper1-scaled.jpeg",
     "links": [
       "https://thesource.com/2026/11/16/chance-the-rapper-welcomes-third-child-hayli/?utm_source=rss&utm_medium=rss&utm_campaign=chance-the-rapper-welcomes-third-child-hayli",
@@ -2405,6 +2413,14 @@
       "https://allhiphop.com/news/tyler-perry-dumps-57m-beverly-hills-mansion-for-fresh-start-in-puerto-rico/"
     ],
     "use_count": 4
+  },
+  {
+    "issue": "same_homepage_page",
+    "thumbnail": "https://undergroundhiphopblog.com/wp-content/uploads/2026/11/photo-output-3-e1794077053137.jpeg",
+    "links": [
+      "https://undergroundhiphopblog.com/albums/the-dealer-wins-prod-by-conductor-williams-is-a-sample-heavy-improvement-over-bruiser-wolfs-previous-album-push-and-paint-album-review/",
+      "https://undergroundhiphopblog.com/albums/the-dealer-wins-prod-by-conductor-williams-is-a-sample-heavy-improvement-over-bruiser-wolfs-previous-album-push-and-paint-ep-review/"
+    ]
   },
   {
     "issue": "same_category_page",
@@ -2677,14 +2693,6 @@
     "use_count": 5
   },
   {
-    "issue": "same_homepage_page",
-    "thumbnail": "https://undergroundhiphopblog.com/wp-content/uploads/2026/10/IMG_7490-scaled-e1792279703726.jpeg",
-    "links": [
-      "https://undergroundhiphopblog.com/albums/bmx-prod-by-mr-green-could-go-down-as-mozzys-most-soulfully-raw-extended-play-ep-review/",
-      "https://undergroundhiphopblog.com/albums/bmx-prod-by-mr-green-could-be-mozzys-most-soulful-material-ep-review/"
-    ]
-  },
-  {
     "issue": "same_category_page",
     "thumbnail": "https://undergroundhiphopblog.com/wp-content/uploads/2026/10/IMG_7490-scaled-e1792279703726.jpeg",
     "links": [
@@ -2705,6 +2713,14 @@
   },
   {
     "issue": "same_homepage_page",
+    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_1808.jpeg",
+    "links": [
+      "https://hollywoodunlocked.com/jimmy-kimmel-calls-on-trump-to-resign-after-midterms-nobody-wants-you/",
+      "https://hollywoodunlocked.com/jimmy-kimmel-calls-on-donald-trump-to-resign-after-midterms-nobody-wants-you/"
+    ]
+  },
+  {
+    "issue": "same_category_page",
     "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_1808.jpeg",
     "links": [
       "https://hollywoodunlocked.com/jimmy-kimmel-calls-on-trump-to-resign-after-midterms-nobody-wants-you/",
@@ -2790,6 +2806,14 @@
       "https://allhiphop.com/news/lil-durks-mom-blames-herself-for-rappers-legal-troubles-d-thangs-death/"
     ],
     "use_count": 4
+  },
+  {
+    "issue": "same_homepage_page",
+    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_1469.jpeg",
+    "links": [
+      "https://hollywoodunlocked.com/trump-says-he-might-pardon-elon-musk-and-staff-if-democrats-win/",
+      "https://hollywoodunlocked.com/donald-trump-says-he-might-pardon-elon-musk-and-staff-if-democrats-win/"
+    ]
   },
   {
     "issue": "same_category_page",
@@ -3086,6 +3110,14 @@
     "use_count": 7
   },
   {
+    "issue": "same_homepage_page",
+    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/10/img_0900.jpeg",
+    "links": [
+      "https://hollywoodunlocked.com/former-miss-switzerland-says-trump-brutally-raped-her-in-1993-he-denies-it/",
+      "https://hollywoodunlocked.com/former-miss-switzerland-says-donald-trump-brutally-raped-her-in-1993-he-denies-it/"
+    ]
+  },
+  {
     "issue": "same_category_page",
     "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/10/img_0900.jpeg",
     "links": [
@@ -3361,6 +3393,14 @@
     "use_count": 4
   },
   {
+    "issue": "same_homepage_page",
+    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/10/img_9727.jpeg",
+    "links": [
+      "https://hollywoodunlocked.com/mayor-mamdani-announces-the-horse-carriage-industry-is-coming-to-an-end-in-new-york-city/",
+      "https://hollywoodunlocked.com/mayor-zohran-mamdani-announces-the-horse-carriage-industry-is-coming-to-an-end-in-new-york-city/"
+    ]
+  },
+  {
     "issue": "same_category_page",
     "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/10/img_9727.jpeg",
     "links": [
@@ -3450,7 +3490,7 @@
     "use_count": 3
   },
   {
-    "issue": "same_category_page",
+    "issue": "same_homepage_page",
     "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/LUCKI-Stabbed-Alleged-Fight-Playboi-Carti-Entourage.jpg",
     "links": [
       "https://www.hotnewhiphop.com/1011958-lucki-stabbed-alleged-fight-playboi-carti-entourage",
@@ -3459,10 +3499,10 @@
   },
   {
     "issue": "same_category_page",
-    "thumbnail": "https://s.yimg.com/lo/mysterio/api/785d51f772a59cfb88e1bf3578a0f0eecedaa89e44c6be739c250f9fe924473b/lightyear_networkapi/resizefill_w1200_h630%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvd-072926-the-uncrowned-beat-16x9_3308.png",
+    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/LUCKI-Stabbed-Alleged-Fight-Playboi-Carti-Entourage.jpg",
     "links": [
-      "https://sports.yahoo.com/video/uncrowned-beat-episode-5-chuck-145257889.html",
-      "https://sports.yahoo.com/video/the-uncrowned-beat---episode-3-dan-canobbio-naji-grampus--eric-jackman-110929793.html"
+      "https://www.hotnewhiphop.com/1011958-lucki-stabbed-alleged-fight-playboi-carti-entourage",
+      "https://www.hotnewhiphop.com/1011958-lucki-alleged-fight-playboi-carti-entourage"
     ]
   },
   {
@@ -3508,6 +3548,14 @@
     "links": [
       "https://sports.yahoo.com/video/biggest-takeaways-first-tyson-fury-223605041.html",
       "https://sports.yahoo.com/video/biggest-takeaways-from-the-first-tyson-fury-vs-anthony-joshua-press-conference-223605041.html"
+    ]
+  },
+  {
+    "issue": "same_homepage_page",
+    "thumbnail": "https://thesource.com/wp-content/uploads/2026/09/HTUbtDXasAA3e-u.jpeg",
+    "links": [
+      "https://thesource.com/2026/09/29/lebron-james-says-he-wanted-to-join-knicks-but-their-finals-win-killed-it/?utm_source=rss&utm_medium=rss&utm_campaign=lebron-james-says-he-wanted-to-join-knicks-but-their-finals-win-killed-it",
+      "https://thesource.com/2026/09/29/lebron-james-says-he-didnt-leave-his-family-for-early-playoff-exits/?utm_source=rss&utm_medium=rss&utm_campaign=lebron-james-says-he-didnt-leave-his-family-for-early-playoff-exits"
     ]
   },
   {
@@ -3601,7 +3649,7 @@
     "use_count": 3
   },
   {
-    "issue": "same_homepage_page",
+    "issue": "same_category_page",
     "thumbnail": "https://imagez.tmz.com/image/21/16by9/2026/09/19/214d022ee08d41ecb2f888e15c6e424e_xl.jpg",
     "links": [
       "https://www.tmz.com/2026/09/19/dozens-of-tickets-still-available-for-ed-sheerans-saturday-concert/",
@@ -3617,6 +3665,22 @@
       "https://www.tmz.com/2026/08/13/parents-of-surrogate-baby-have-custody-of-their-child/"
     ],
     "use_count": 3
+  },
+  {
+    "issue": "same_homepage_page",
+    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/Screenshot-2026-09-17-at-9.05.17-PM.png",
+    "links": [
+      "https://www.hotnewhiphop.com/1010122-miss-my-dawg-yeat-drake",
+      "https://www.hotnewhiphop.com/1010115-cocoon-yeat"
+    ]
+  },
+  {
+    "issue": "same_category_page",
+    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/Screenshot-2026-09-17-at-9.05.17-PM.png",
+    "links": [
+      "https://www.hotnewhiphop.com/1010122-miss-my-dawg-yeat-drake",
+      "https://www.hotnewhiphop.com/1010115-cocoon-yeat"
+    ]
   },
   {
     "issue": "overused_thumbnail",
@@ -3870,14 +3934,6 @@
     ]
   },
   {
-    "issue": "same_category_page",
-    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/08/img_4856.jpeg",
-    "links": [
-      "https://hollywoodunlocked.com/president-trump-signs-an-executive-order-renaming-lake-ontario-to-lake-america-effective-immediately/",
-      "https://hollywoodunlocked.com/president-donald-trump-signs-an-executive-order-renaming-lake-ontario-to-lake-america-effective-immediately/"
-    ]
-  },
-  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/08/Sidney-Starr-Mugshot.png",
     "links": [
@@ -3948,7 +4004,7 @@
     ]
   },
   {
-    "issue": "same_homepage_page",
+    "issue": "same_category_page",
     "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/08/2026-03-13T023729Z_1013837759_MT1USATODAY28478997_RTRMADP_3_NBA-BROOKLYN-NETS-AT-ATLANTA-HAWKS-scaled.jpg",
     "links": [
       "https://www.hotnewhiphop.com/1004887-boosie-badazz-youtubers-feds-hip-hop-news",
