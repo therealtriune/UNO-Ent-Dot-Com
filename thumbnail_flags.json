@@ -1,13 +1,5 @@
 [
   {
-    "link": "https://sports.yahoo.com/mma/articles/goat-fighters-react-alex-pereiras-043412995.html",
-    "issue": "missing_thumbnail"
-  },
-  {
-    "link": "https://sports.yahoo.com/mma/breaking-news/article/ufc-335-alex-pereira-knocks-sergei-pavlovich-out-cold-in-frightening-first-heavyweight-win-043207473.html",
-    "issue": "missing_thumbnail"
-  },
-  {
     "link": "https://sports.yahoo.com/mma/articles/ufc-fight-night-295-promotional-130148922.html",
     "issue": "missing_thumbnail"
   },
@@ -306,6 +298,54 @@
   {
     "link": "https://sports.yahoo.com/articles/yair-rodriguez-returns-against-jean-054557860.html",
     "issue": "missing_thumbnail"
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/02/Project-Pat.jpg",
+    "links": [
+      "https://allhiphop.com/news/project-pat-diamonds-prison-ministry/",
+      "https://allhiphop.com/news/project-pat-takes-chickenhead-to-churchs/",
+      "https://allhiphop.com/news/trial-in-project-pats-sons-killing-pushed-back-to-december/",
+      "https://allhiphop.com/rumors/second-woman-allegedly-killed-project-pats-son-as-a-teen/",
+      "https://allhiphop.com/news/woman-charged-in-death-of-project-pats-21-year-old-son-faces-september-trial/"
+    ],
+    "use_count": 5
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/09/Drake-9.png",
+    "links": [
+      "https://allhiphop.com/news/drake-take-care-top-rap-albums-longest-return-no-1/",
+      "https://allhiphop.com/news/exclusive-rbx-loses-spotify-bot-lawsuit-again-after-judge-rejects-latest-attempt/",
+      "https://allhiphop.com/news/drake-don-toliver-take-solar-eclipse-from-fomo-to-a-full-video/",
+      "https://allhiphop.com/rumors/the-drake-dog-leash-photos-take-a-wild-twist-with-goth-girl/"
+    ],
+    "use_count": 4
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/03/Nipsey-Hussle.jpg",
+    "links": [
+      "https://allhiphop.com/news/nipsey-hussle-family-christmas-slauson-watts-stix-six-events/",
+      "https://allhiphop.com/news/nipsey-hussle-bino-rideaux-prolific-documentary/",
+      "https://allhiphop.com/news/nipsey-hussles-marathon-burger-lands-at-lax-with-exclusive-breakfast-menu/",
+      "https://allhiphop.com/news/blacc-sam-brings-marathon-burger-to-las-vegas-with-24-hour-drive-thru/",
+      "https://allhiphop.com/news/blacc-sam-confirms-unreleased-nipsey-hussle-yg-joint-album-in-development/",
+      "https://allhiphop.com/news/nipsey-hussle-shares-pain-ambition-and-victory-with-bino-rideaux-on-prolific/"
+    ],
+    "use_count": 6
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/01/Rod-Wave.png",
+    "links": [
+      "https://allhiphop.com/news/robert-de-niro-kam-patterson-rod-wave-snl/",
+      "https://allhiphop.com/news/rod-wave-indicted-on-drug-gun-charges-in-atlanta-traffic-stop-case/",
+      "https://allhiphop.com/news/rod-wave-defends-jay-zs-age-thats-the-goal/",
+      "https://allhiphop.com/news/rod-wave-fans-face-halloween-costume-ban-at-chicago-concerts/",
+      "https://allhiphop.com/news/prosecutors-build-shooting-case-against-rod-wave-with-huge-video-evidence-dump/"
+    ],
+    "use_count": 5
   },
   {
     "issue": "overused_thumbnail",
@@ -1757,6 +1797,14 @@
     "use_count": 9
   },
   {
+    "issue": "same_category_page",
+    "thumbnail": "https://imagez.tmz.com/image/7f/16by9/2026/11/25/7f92b6393e8945dd8db63b015a508f3f_xl.jpg",
+    "links": [
+      "https://www.tmz.com/2026/11/25/six-people-dead-in-mississippi-plane-crash/",
+      "https://www.tmz.com/2026/11/24/plane-crash-near-horn-island-mississipi/"
+    ]
+  },
+  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/03/2-Chainz.png",
     "links": [
@@ -1788,18 +1836,6 @@
       "https://www.hotnewhiphop.com/1010504-chrisean-rock-kushiyah-williams-fight"
     ],
     "use_count": 3
-  },
-  {
-    "issue": "overused_thumbnail",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/03/Nipsey-Hussle.jpg",
-    "links": [
-      "https://allhiphop.com/news/nipsey-hussle-bino-rideaux-prolific-documentary/",
-      "https://allhiphop.com/news/nipsey-hussles-marathon-burger-lands-at-lax-with-exclusive-breakfast-menu/",
-      "https://allhiphop.com/news/blacc-sam-brings-marathon-burger-to-las-vegas-with-24-hour-drive-thru/",
-      "https://allhiphop.com/news/blacc-sam-confirms-unreleased-nipsey-hussle-yg-joint-album-in-development/",
-      "https://allhiphop.com/news/nipsey-hussle-shares-pain-ambition-and-victory-with-bino-rideaux-on-prolific/"
-    ],
-    "use_count": 5
   },
   {
     "issue": "overused_thumbnail",
@@ -2064,14 +2100,6 @@
     "use_count": 5
   },
   {
-    "issue": "same_category_page",
-    "thumbnail": "https://www.hotnewhiphop.com/wp-content/uploads/2026/09/RHYNO-from-GTAVI_-The-Album-1-e1789647762818.jpg",
-    "links": [
-      "https://www.hotnewhiphop.com/1016785-hip-hop-albums-songs-november-20-2026",
-      "https://www.hotnewhiphop.com/1016775-travis-scott-gta-vi-burn-mission"
-    ]
-  },
-  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2023/08/Travis-Scott-1.jpg",
     "links": [
@@ -2136,17 +2164,6 @@
       "https://allhiphop.com/news/jay-z-makes-big-power-move-brings-baseball-elite-into-roc-nation-sports/"
     ],
     "use_count": 5
-  },
-  {
-    "issue": "overused_thumbnail",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/01/Rod-Wave.png",
-    "links": [
-      "https://allhiphop.com/news/rod-wave-indicted-on-drug-gun-charges-in-atlanta-traffic-stop-case/",
-      "https://allhiphop.com/news/rod-wave-defends-jay-zs-age-thats-the-goal/",
-      "https://allhiphop.com/news/rod-wave-fans-face-halloween-costume-ban-at-chicago-concerts/",
-      "https://allhiphop.com/news/prosecutors-build-shooting-case-against-rod-wave-with-huge-video-evidence-dump/"
-    ],
-    "use_count": 4
   },
   {
     "issue": "overused_thumbnail",
@@ -2724,14 +2741,6 @@
     ]
   },
   {
-    "issue": "same_category_page",
-    "thumbnail": "https://undergroundhiphopblog.com/wp-content/uploads/2026/10/IMG_7490-scaled-e1792279703726.jpeg",
-    "links": [
-      "https://undergroundhiphopblog.com/albums/bmx-prod-by-mr-green-could-go-down-as-mozzys-most-soulfully-raw-extended-play-ep-review/",
-      "https://undergroundhiphopblog.com/albums/bmx-prod-by-mr-green-could-be-mozzys-most-soulful-material-ep-review/"
-    ]
-  },
-  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/07/Nicki-Minaj-2.webp",
     "links": [
@@ -2935,14 +2944,6 @@
     "use_count": 3
   },
   {
-    "issue": "same_category_page",
-    "thumbnail": "https://undergroundhiphopblog.com/wp-content/uploads/2026/10/photo-output-1-10-e1793428744602.jpg",
-    "links": [
-      "https://undergroundhiphopblog.com/albums/jon-connor-dedicates-the-artist-yahn-freeman-vi-remembers-his-late-friend-keva-mixtape-review/",
-      "https://undergroundhiphopblog.com/albums/jon-connor-dedicates-the-artist-yahn-freeman-vi-to-his-late-friend-keva-mixtape-review/"
-    ]
-  },
-  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/07/Donald-Trump.jpg",
     "links": [
@@ -3013,17 +3014,6 @@
   },
   {
     "issue": "overused_thumbnail",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/02/Project-Pat.jpg",
-    "links": [
-      "https://allhiphop.com/news/project-pat-takes-chickenhead-to-churchs/",
-      "https://allhiphop.com/news/trial-in-project-pats-sons-killing-pushed-back-to-december/",
-      "https://allhiphop.com/rumors/second-woman-allegedly-killed-project-pats-son-as-a-teen/",
-      "https://allhiphop.com/news/woman-charged-in-death-of-project-pats-21-year-old-son-faces-september-trial/"
-    ],
-    "use_count": 4
-  },
-  {
-    "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2024/07/50-Cent-Rick-Ross.png",
     "links": [
       "https://allhiphop.com/news/50-cent-wins-temporary-restraining-order-against-tia-kemp-as-battle-over-sons-explodes/",
@@ -3063,14 +3053,6 @@
     ]
   },
   {
-    "issue": "same_category_page",
-    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/Just-Doin-Me.jpg",
-    "links": [
-      "https://www.hotnewhiphop.com/1014701-spinnin-21-savage-young-nudy",
-      "https://www.hotnewhiphop.com/1014698-just-doin-me-young-nudy"
-    ]
-  },
-  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/07/Screenshot-2026-07-27-111324-scaled.png",
     "links": [
@@ -3099,16 +3081,6 @@
       "https://allhiphop.com/news/ohio-woman-accused-of-making-29-bomb-threats-over-nolan-wells-case/"
     ],
     "use_count": 10
-  },
-  {
-    "issue": "overused_thumbnail",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/09/Drake-9.png",
-    "links": [
-      "https://allhiphop.com/news/exclusive-rbx-loses-spotify-bot-lawsuit-again-after-judge-rejects-latest-attempt/",
-      "https://allhiphop.com/news/drake-don-toliver-take-solar-eclipse-from-fomo-to-a-full-video/",
-      "https://allhiphop.com/rumors/the-drake-dog-leash-photos-take-a-wild-twist-with-goth-girl/"
-    ],
-    "use_count": 3
   },
   {
     "issue": "overused_thumbnail",
@@ -3505,22 +3477,6 @@
     ]
   },
   {
-    "issue": "same_category_page",
-    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/LUCKI-Stabbed-Alleged-Fight-Playboi-Carti-Entourage.jpg",
-    "links": [
-      "https://www.hotnewhiphop.com/1011958-lucki-stabbed-alleged-fight-playboi-carti-entourage",
-      "https://www.hotnewhiphop.com/1011958-lucki-alleged-fight-playboi-carti-entourage"
-    ]
-  },
-  {
-    "issue": "same_category_page",
-    "thumbnail": "https://s.yimg.com/lo/mysterio/api/785d51f772a59cfb88e1bf3578a0f0eecedaa89e44c6be739c250f9fe924473b/lightyear_networkapi/resizefill_w1200_h630%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvd-072926-the-uncrowned-beat-16x9_3308.png",
-    "links": [
-      "https://sports.yahoo.com/video/uncrowned-beat-episode-5-chuck-145257889.html",
-      "https://sports.yahoo.com/video/the-uncrowned-beat---episode-3-dan-canobbio-naji-grampus--eric-jackman-110929793.html"
-    ]
-  },
-  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/11/Blueface-1.png",
     "links": [
@@ -3556,14 +3512,6 @@
       "https://www.hotnewhiphop.com/1011684-habibti-fomo-drake"
     ],
     "use_count": 5
-  },
-  {
-    "issue": "same_category_page",
-    "thumbnail": "https://s.yimg.com/lo/mysterio/api/f75eaeaeac746f006a35bae566e01f2cf7b22290775bf42212fe7769bab96460/lightyear_networkapi/resizefill_w1200_h630%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Ffuryaj_1684.png",
-    "links": [
-      "https://sports.yahoo.com/video/biggest-takeaways-first-tyson-fury-223605041.html",
-      "https://sports.yahoo.com/video/biggest-takeaways-from-the-first-tyson-fury-vs-anthony-joshua-press-conference-223605041.html"
-    ]
   },
   {
     "issue": "same_homepage_page",
@@ -3690,6 +3638,14 @@
     "use_count": 3
   },
   {
+    "issue": "same_category_page",
+    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/Screenshot-2026-09-17-at-9.05.17-PM.png",
+    "links": [
+      "https://www.hotnewhiphop.com/1010122-miss-my-dawg-yeat-drake",
+      "https://www.hotnewhiphop.com/1010115-cocoon-yeat"
+    ]
+  },
+  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/07/Colin-Kaepernick.jpg",
     "links": [
@@ -3764,14 +3720,6 @@
     "links": [
       "https://hollywoodunlocked.com/watch-trump-snap-and-get-in-abc-reporters-face-after-she-hits-him-with-the-40-trillion-debt-question/",
       "https://hollywoodunlocked.com/watch-donald-trump-snap-and-get-in-abc-reporters-face-after-she-hits-him-with-the-40-trillion-debt-question/"
-    ]
-  },
-  {
-    "issue": "same_category_page",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2024/03/Russell-Wilson-Ciara.jpg",
-    "links": [
-      "https://allhiphop.com/news/russell-wilsons-cinco-campaign-finally-pays-off-ciara-is-pregnant/",
-      "https://allhiphop.com/news/ciara-russell-wilson-announce-baby-cinco/"
     ]
   },
   {
@@ -3941,6 +3889,14 @@
     ]
   },
   {
+    "issue": "same_category_page",
+    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/08/img_4856.jpeg",
+    "links": [
+      "https://hollywoodunlocked.com/president-trump-signs-an-executive-order-renaming-lake-ontario-to-lake-america-effective-immediately/",
+      "https://hollywoodunlocked.com/president-donald-trump-signs-an-executive-order-renaming-lake-ontario-to-lake-america-effective-immediately/"
+    ]
+  },
+  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/08/Sidney-Starr-Mugshot.png",
     "links": [
@@ -3958,14 +3914,6 @@
     "links": [
       "https://sports.yahoo.com/nfl/article/nfl-preseason-browns-qb-mess-nervous-time-for-raiders-nine-key-takeaways-232017908.html",
       "https://sports.yahoo.com/nfl/article/nfl-preseason-week-2-browns-qb-mess-nervous-time-for-raiders-nine-key-takeaways-232017908.html"
-    ]
-  },
-  {
-    "issue": "same_category_page",
-    "thumbnail": "https://s.yimg.com/lo/mysterio/api/9cc14cff3bfb65f5ea7621d1c9981fdbe41fcbb64a89674f36d62160d4433c7f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-08%2F2562151f-f78e-4ded-8d0a-4293f0c78510",
-    "links": [
-      "https://sports.yahoo.com/nfl/article/cowboys-rookie-shiyazh-pete-gets-standing-ovation-from-navajo-after-blocking-for-late-td-vs-cardinals-194323239.html",
-      "https://sports.yahoo.com/nfl/article/cowboys-rookie-shiyazh-pete-gets-standing-ovation-from-navajo-nation-after-blocking-for-late-td-vs-cardinals-194323239.html"
     ]
   },
   {
@@ -4012,6 +3960,14 @@
   },
   {
     "issue": "same_homepage_page",
+    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/08/2026-03-13T023729Z_1013837759_MT1USATODAY28478997_RTRMADP_3_NBA-BROOKLYN-NETS-AT-ATLANTA-HAWKS-scaled.jpg",
+    "links": [
+      "https://www.hotnewhiphop.com/1004887-boosie-badazz-youtubers-feds-hip-hop-news",
+      "https://www.hotnewhiphop.com/1004880-50-cent-legal-battle-shaniqua-tompkins-hip-hop-news"
+    ]
+  },
+  {
+    "issue": "same_category_page",
     "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/08/2026-03-13T023729Z_1013837759_MT1USATODAY28478997_RTRMADP_3_NBA-BROOKLYN-NETS-AT-ATLANTA-HAWKS-scaled.jpg",
     "links": [
       "https://www.hotnewhiphop.com/1004887-boosie-badazz-youtubers-feds-hip-hop-news",
