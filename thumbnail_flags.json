@@ -1,5 +1,9 @@
 [
   {
+    "link": "https://sports.yahoo.com/nba/articles/derrick-rose-diana-taurasi-shawn-030107644.html",
+    "issue": "missing_thumbnail"
+  },
+  {
     "link": "https://sports.yahoo.com/mma/article/i-literally-think-we-cant-fail-gfl-founder-on-death-threats-a-disastrous-false-start-and-an-unlikely-second-act-212621172.html",
     "issue": "missing_thumbnail"
   },
@@ -305,6 +309,61 @@
   },
   {
     "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/12/nick-cannon-instar-56238007.jpg",
+    "links": [
+      "https://allhiphop.com/news/nick-cannon-explains-why-hed-skip-a-trump-meeting-with-bill-maher/",
+      "https://allhiphop.com/news/alyssa-scott-zen-raising-the-cannons/",
+      "https://allhiphop.com/news/nick-cannon-questions-what-trump-gained-from-his-epstein-files-veto/",
+      "https://allhiphop.com/news/nick-cannon-daughters-family-lifestyle-torae/"
+    ],
+    "use_count": 4
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/09/Jacquees.jpg",
+    "links": [
+      "https://allhiphop.com/news/jacquees-decatur-middle-school-eighth-holiday-toy-giveaway/",
+      "https://allhiphop.com/news/jacquees-arrest-footage-shows-ambulance-encounter-police-car-restraint/",
+      "https://allhiphop.com/news/jacquees-out-of-jail-after-passing-out-in-his-jeep-punching-cop/"
+    ],
+    "use_count": 3
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/02/Ray-J-1.jpg",
+    "links": [
+      "https://allhiphop.com/news/ray-j-cites-probation-when-princess-loves-relative-calls-him-outside/",
+      "https://allhiphop.com/news/ray-j-princess-love-celina-powell-toxic-take-livestream/",
+      "https://allhiphop.com/news/ray-j-rushed-to-hospital-during-livestream-after-grim-health-warning/",
+      "https://allhiphop.com/news/ray-j-claims-he-will-die-in-2027-ponders-trip-to-haiti-for-medicine/",
+      "https://allhiphop.com/news/ray-j-calls-out-jake-paul-after-orlando-brown-victory/",
+      "https://allhiphop.com/ahhplus/watch-the-ray-j-win-over-orlando-brown-boxing-at-claressa-shields-undercard/",
+      "https://allhiphop.com/news/ray-j-beats-orlando-brown-as-atlanta-crowd-boos-quiet-final-round/"
+    ],
+    "use_count": 7
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/09/DJ-Akademiks-and-Meek-Mill.jpg",
+    "links": [
+      "https://allhiphop.com/news/meek-mill-dj-akademiks-ak-47-christmas/",
+      "https://allhiphop.com/news/meek-mill-confronts-dj-akademiks-over-insults-toward-islam/",
+      "https://allhiphop.com/news/meek-mill-calls-for-dj-akademiks-ban-vows-to-pull-up-to-his-house/"
+    ],
+    "use_count": 3
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2023/07/Kevin-Durant.jpg",
+    "links": [
+      "https://allhiphop.com/news/kevin-durant-nike-lawyer-youth-basketball/",
+      "https://allhiphop.com/news/kevin-durant-says-a-youth-league-investment-cost-him-his-lifetime-nike-deal/",
+      "https://allhiphop.com/news/kevin-durant-nike-lifetime-deal-lebron-james-futures-basketball/"
+    ],
+    "use_count": 3
+  },
+  {
+    "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2024/12/Flavor-Flav-2.png",
     "links": [
       "https://allhiphop.com/news/flavor-flav-water-polo-brisbane-2032-olympics/",
@@ -546,16 +605,6 @@
       "https://www.hotnewhiphop.com/1011113-dj-akademiks-crashes-out-rory-queenzflip"
     ],
     "use_count": 11
-  },
-  {
-    "issue": "overused_thumbnail",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/12/nick-cannon-instar-56238007.jpg",
-    "links": [
-      "https://allhiphop.com/news/alyssa-scott-zen-raising-the-cannons/",
-      "https://allhiphop.com/news/nick-cannon-questions-what-trump-gained-from-his-epstein-files-veto/",
-      "https://allhiphop.com/news/nick-cannon-daughters-family-lifestyle-torae/"
-    ],
-    "use_count": 3
   },
   {
     "issue": "overused_thumbnail",
@@ -2402,19 +2451,6 @@
   },
   {
     "issue": "overused_thumbnail",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/02/Ray-J-1.jpg",
-    "links": [
-      "https://allhiphop.com/news/ray-j-princess-love-celina-powell-toxic-take-livestream/",
-      "https://allhiphop.com/news/ray-j-rushed-to-hospital-during-livestream-after-grim-health-warning/",
-      "https://allhiphop.com/news/ray-j-claims-he-will-die-in-2027-ponders-trip-to-haiti-for-medicine/",
-      "https://allhiphop.com/news/ray-j-calls-out-jake-paul-after-orlando-brown-victory/",
-      "https://allhiphop.com/ahhplus/watch-the-ray-j-win-over-orlando-brown-boxing-at-claressa-shields-undercard/",
-      "https://allhiphop.com/news/ray-j-beats-orlando-brown-as-atlanta-crowd-boos-quiet-final-round/"
-    ],
-    "use_count": 6
-  },
-  {
-    "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/10/Lil-Yachty.jpg",
     "links": [
       "https://allhiphop.com/news/steven-victor-previews-new-lil-yachty-track-for-il-caos-compilation/",
@@ -2433,14 +2469,6 @@
       "https://allhiphop.com/rumors/notorious-b-i-g-murder-rumor-was-someone-recently-questioned/"
     ],
     "use_count": 3
-  },
-  {
-    "issue": "same_category_page",
-    "thumbnail": "https://imagez.tmz.com/image/7f/16by9/2026/11/25/7f92b6393e8945dd8db63b015a508f3f_xl.jpg",
-    "links": [
-      "https://www.tmz.com/2026/11/25/six-people-dead-in-mississippi-plane-crash/",
-      "https://www.tmz.com/2026/11/24/plane-crash-near-horn-island-mississipi/"
-    ]
   },
   {
     "issue": "overused_thumbnail",
@@ -3326,14 +3354,6 @@
     ]
   },
   {
-    "issue": "same_category_page",
-    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_1469.jpeg",
-    "links": [
-      "https://hollywoodunlocked.com/trump-says-he-might-pardon-elon-musk-and-staff-if-democrats-win/",
-      "https://hollywoodunlocked.com/donald-trump-says-he-might-pardon-elon-musk-and-staff-if-democrats-win/"
-    ]
-  },
-  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/10/Nicki-Minaj-6.png",
     "links": [
@@ -3557,6 +3577,14 @@
   },
   {
     "issue": "same_homepage_page",
+    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/10/img_0900.jpeg",
+    "links": [
+      "https://hollywoodunlocked.com/former-miss-switzerland-says-trump-brutally-raped-her-in-1993-he-denies-it/",
+      "https://hollywoodunlocked.com/former-miss-switzerland-says-donald-trump-brutally-raped-her-in-1993-he-denies-it/"
+    ]
+  },
+  {
+    "issue": "same_category_page",
     "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/10/img_0900.jpeg",
     "links": [
       "https://hollywoodunlocked.com/former-miss-switzerland-says-trump-brutally-raped-her-in-1993-he-denies-it/",
@@ -3902,14 +3930,6 @@
     ]
   },
   {
-    "issue": "same_category_page",
-    "thumbnail": "https://s.yimg.com/lo/mysterio/api/785d51f772a59cfb88e1bf3578a0f0eecedaa89e44c6be739c250f9fe924473b/lightyear_networkapi/resizefill_w1200_h630%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvd-072926-the-uncrowned-beat-16x9_3308.png",
-    "links": [
-      "https://sports.yahoo.com/video/uncrowned-beat-episode-5-chuck-145257889.html",
-      "https://sports.yahoo.com/video/the-uncrowned-beat---episode-3-dan-canobbio-naji-grampus--eric-jackman-110929793.html"
-    ]
-  },
-  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/11/Blueface-1.png",
     "links": [
@@ -3979,14 +3999,6 @@
       "https://allhiphop.com/news/exclusive-nicki-minajs-hubby-kenneth-petty-accuser-tell-judge-settlement-is-pointless/"
     ],
     "use_count": 3
-  },
-  {
-    "issue": "same_category_page",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/09/Keke-Wyatt.jpg",
-    "links": [
-      "https://allhiphop.com/news/keke-wyatt-addresses-assault-case-and-denies-reported-child-cruelty-charge/",
-      "https://allhiphop.com/news/details-emerge-in-keke-wyatt-arrest-singer-threatened-to-blow-womans-brains-out/"
-    ]
   },
   {
     "issue": "overused_thumbnail",
@@ -4181,6 +4193,22 @@
   },
   {
     "issue": "same_homepage_page",
+    "thumbnail": "https://theshaderoom.com/wp-content/uploads/2026/09/Zombies-Actress-Carla-Jeffrey-Reportedly-Passes-Away-At-Age-33-e1788389746856.jpg",
+    "links": [
+      "https://theshaderoom.com/carla-jeffrey-passing-zombies-actress-death-social-media-reacts-the-shade-room/",
+      "https://theshaderoom.com/carla-jeffery-passing-zombies-actress-death-social-media-reacts-the-shade-room/"
+    ]
+  },
+  {
+    "issue": "same_category_page",
+    "thumbnail": "https://theshaderoom.com/wp-content/uploads/2026/09/Zombies-Actress-Carla-Jeffrey-Reportedly-Passes-Away-At-Age-33-e1788389746856.jpg",
+    "links": [
+      "https://theshaderoom.com/carla-jeffrey-passing-zombies-actress-death-social-media-reacts-the-shade-room/",
+      "https://theshaderoom.com/carla-jeffery-passing-zombies-actress-death-social-media-reacts-the-shade-room/"
+    ]
+  },
+  {
+    "issue": "same_homepage_page",
     "thumbnail": "https://theshaderoom.com/wp-content/uploads/2026/09/Raven-Symone-Kalen-Allen-Miranda-Maday-Receiving-Death-Threats-Resurfaced-Podcast-Video-Disney-Character-Raven-Baxter-Black-Blackness.png",
     "links": [
       "https://theshaderoom.com/kalen-allen-says-hes-raven-symone-kalen-allen-miranda-maday-receiving-death-threats-resurfaced-podcast-video-disney-character-raven-baxter-black-blackness-death-threats-amid-backlash-over-resurfaced-v/",
@@ -4323,6 +4351,14 @@
   },
   {
     "issue": "same_homepage_page",
+    "thumbnail": "https://thesource.com/wp-content/uploads/2026/08/Screenshot-2026-08-21-at-4.54.33-PM.jpg",
+    "links": [
+      "https://thesource.com/2026/08/21/from-reality-tv-to-healthcare-and-tech-indy-bosses-summer-gray-is-building-businesses-her-way/?utm_source=rss&utm_medium=rss&utm_campaign=from-reality-tv-to-healthcare-and-tech-indy-bosses-summer-gray-is-building-businesses-her-way",
+      "https://thesource.com/2026/08/21/from-reality-tv-to-healthcare-and-tech-indy-bosses-summer-grays-is-building-businesses-her-way/?utm_source=rss&utm_medium=rss&utm_campaign=from-reality-tv-to-healthcare-and-tech-indy-bosses-summer-grays-is-building-businesses-her-way"
+    ]
+  },
+  {
+    "issue": "same_category_page",
     "thumbnail": "https://thesource.com/wp-content/uploads/2026/08/Screenshot-2026-08-21-at-4.54.33-PM.jpg",
     "links": [
       "https://thesource.com/2026/08/21/from-reality-tv-to-healthcare-and-tech-indy-bosses-summer-gray-is-building-businesses-her-way/?utm_source=rss&utm_medium=rss&utm_campaign=from-reality-tv-to-healthcare-and-tech-indy-bosses-summer-gray-is-building-businesses-her-way",
