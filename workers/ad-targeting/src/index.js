@@ -34,6 +34,12 @@ const SLOT_META = {
     height: 250,
     alt: "Advertise with UNO Ent",
   },
+  "getlacedlaces": {
+    placeholderImg: "/images/ad-placeholder-300x250.png",
+    width: 300,
+    height: 250,
+    alt: "Advertise with UNO Ent",
+  },
   "coffee-lemon-negra": {
     placeholderImg: "/images/ad-placeholder-300x600.png",
     width: 300,

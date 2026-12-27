@@ -280,11 +280,23 @@ main.feature-page { padding: 0 5vw 80px; }
 .listing-main { flex: 1; min-width: 0; }
 .ad-rail { width: 300px; flex-shrink: 0; display: flex; flex-direction: column; gap: 24px; position: sticky; top: 24px; }
 .ad-slot-flip { position: relative; display: block; width: 300px; height: 250px; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
-.ad-flip-frame { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 0.6s ease; }
-.ad-flip-frame.is-visible { opacity: 1; }
+.ad-flip-frame { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: 0; pointer-events: none; transition: opacity 0.6s ease; }
+.ad-flip-frame.is-visible { opacity: 1; pointer-events: auto; }
+.ad-flip-frame > a { display: block; width: 100%; height: 100%; }
 .ad-flip-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .ad-slot-image { display: block; width: 300px; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
+.ad-slot-image > a { display: block; }
 .ad-slot-image img { display: block; width: 100%; height: auto; }
+.home-heading {
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.8px;
+  color: var(--gray);
+  margin: 0 0 18px;
+  padding-left: 12px;
+  border-left: 3px solid var(--red);
+}
 .house-ad { border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card); padding: 22px 20px; text-align: center; }
 .house-ad h3 { font-size: 15px; font-weight: 800; color: var(--text); margin: 0 0 8px; }
 .house-ad p { font-size: 13px; color: var(--gray); line-height: 1.5; margin: 0 0 14px; }

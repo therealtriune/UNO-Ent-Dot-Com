@@ -360,6 +360,102 @@ def normalize_copy(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+# WordPress/Yoast RSS boilerplate & Instagram embed fragments that leak into
+# RSS summaries/content (confirmed across HotNewHipHop, The Source, etc.).
+IG_EMBED_RE = re.compile(
+    r"\s*View this post on Instagram\s*(?:A post shared by [^()]+?\([^)]+\))?\s*",
+    re.IGNORECASE,
+)
+APPEARED_FIRST_RE = re.compile(
+    r"\s*appeared first on\s+[^.]+(?:\.\s*Add\s+[^.]+\.|\.?)",
+    re.IGNORECASE,
+)
+APPEARED_FIRST_TRUNC_RE = re.compile(
+    r"\s*appeared\s+(?:f(?:i(?:r(?:s(?:t(?:\s+o(?:n)?)?)?)?)?)?)?$",
+    re.IGNORECASE,
+)
+WP_POST_FOOTER_FULL_RE = re.compile(
+    r"\s*The post .+? appeared first on\b[^.]*\.?",
+    re.IGNORECASE | re.DOTALL,
+)
+WP_POST_FOOTER_TRUNC_RE = re.compile(
+    r"(?<=[.!?…\"”'’)])\s+The post\s+(?:[A-Za-z0-9\"“‘'’]{1,2}\.?)$",
+    re.DOTALL,
+)
+WP_POST_MUSIC_SUFFIX_RE = re.compile(
+    r"\s+The post\s+.+?\s+[–-]\s*(?:Song|Album|EP|Single|Mixtape)\b.*$",
+    re.IGNORECASE | re.DOTALL,
+)
+READ_MORE_BRACKET_RE = re.compile(r"\s*\[(?:&hellip;|…|\.\.\.)\]\s*$")
+ELLIPSIS_TRUNC_THE_RE = re.compile(r"([…\.]{1,3})\s+(?:T|Th|The|The p|The po|The pos)$")
+TRAILING_PARTIAL_THE_POST_RE = re.compile(r"\s+The\s+(?:p(?:o(?:s(?:t)?)?)?)$")
+THE_POST_SPLIT_RE = re.compile(r"\s+The\s+post\s+", re.DOTALL)
+
+
+def _alnum_prefix(text: str) -> str:
+    return SLUG_RE.sub("", (text or "").lower())
+
+
+def strip_rss_boilerplate(text: str, title: str = "") -> str:
+    """Remove WordPress/Yoast RSS footers ('The post ... appeared first on ...'),
+    truncated versions of those footers, and Instagram embed boilerplate without
+    touching legitimate prose like 'The post drew more than 985,000 likes'."""
+    if not text:
+        return text
+    cleaned = IG_EMBED_RE.sub(" ", text)
+    cleaned = READ_MORE_BRACKET_RE.sub("", cleaned)
+    cleaned = WP_POST_FOOTER_FULL_RE.sub(" ", cleaned)
+    cleaned = APPEARED_FIRST_RE.sub(" ", cleaned)
+    cleaned = WP_POST_MUSIC_SUFFIX_RE.sub("", cleaned)
+
+    # Strip truncated "The post <title prefix>" only when the trailing text
+    # actually begins with the article's title (prevents false positives on
+    # normal sentences starting with "The post ...").
+    if title:
+        title_norm = _alnum_prefix(title)
+        if title_norm:
+            for m in reversed(list(THE_POST_SPLIT_RE.finditer(cleaned))):
+                tail = cleaned[m.end():].strip()
+                tail_norm = _alnum_prefix(tail)
+                if not tail_norm:
+                    continue
+                check_len = min(len(tail_norm), len(title_norm))
+                # Require matching the tail prefix to the title (or at least 12 chars
+                # when tail runs past the title due to source suffix like " - Song").
+                if (check_len >= 2 and title_norm.startswith(tail_norm[:check_len])) and (
+                    len(tail_norm) <= len(title_norm) or check_len >= 12
+                ):
+                    cleaned = cleaned[:m.start()]
+                    break
+
+    cleaned = WP_POST_FOOTER_TRUNC_RE.sub("", cleaned)
+    cleaned = APPEARED_FIRST_TRUNC_RE.sub("", cleaned)
+    cleaned = ELLIPSIS_TRUNC_THE_RE.sub(r"\1", cleaned)
+    cleaned = TRAILING_PARTIAL_THE_POST_RE.sub("", cleaned)
+    cleaned = normalize_copy(cleaned)
+    return cleaned.strip()
+
+
+def truncate_excerpt(text: str, limit: int = EXCERPT_LENGTH) -> str:
+    """Trim text to at most `limit` characters on a word boundary."""
+    text = (text or "").strip()
+    if len(text) <= limit:
+        return text
+    # Reserve 1 char for ellipsis when cutting mid-sentence.
+    window = text[: limit - 1]
+    cut = window.rfind(" ")
+    if cut >= limit // 2:
+        snippet = window[:cut]
+    else:
+        snippet = window
+    snippet = snippet.rstrip(" \t\r\n,;:-–—")
+    if not snippet:
+        return text[:limit].rstrip()
+    if snippet[-1] in ".!?…":
+        return snippet
+    return snippet + "…"
+
+
 def clean_text(raw_html: str) -> str:
     """Strip HTML tags and collapse whitespace from a feed description."""
     if not raw_html:
@@ -370,7 +466,31 @@ def clean_text(raw_html: str) -> str:
 
 
 def slugify(title: str) -> str:
-    return SLUG_RE.sub("-", title.lower()).strip("-")[:70]
+    return SLUG_RE.sub("-", title.lower()).strip("-")
+
+
+def unique_slug(title: str, date_iso: str, link: str, known_slugs: set[str]) -> str:
+    """Return a stable, unique URL slug that never collides with known_slugs.
+    New duplicates receive a deterministic date (and short link-hash if needed)
+    suffix rather than shifting numeric counters on existing pages."""
+    import hashlib
+    base = slugify(title) or "story"
+    if base not in known_slugs:
+        known_slugs.add(base)
+        return base
+    date_part = (date_iso or "")[:10]
+    candidate = f"{base}-{date_part}" if len(date_part) == 10 else f"{base}-2"
+    if candidate not in known_slugs:
+        known_slugs.add(candidate)
+        return candidate
+    digest = hashlib.sha1((link or title).encode("utf-8")).hexdigest()[:6]
+    candidate = f"{candidate}-{digest}"
+    n = 2
+    while candidate in known_slugs:
+        candidate = f"{base}-{digest}-{n}"
+        n += 1
+    known_slugs.add(candidate)
+    return candidate
 
 
 def normalize_title_for_dedupe(title: str) -> str:
@@ -698,7 +818,13 @@ def fetch_via_proxy(name: str, url: str):
     return None
 
 
-def fetch_source(name: str, url: str, known_links: set[str], known_dedupe_keys: set[str]) -> list[dict]:
+def fetch_source(
+    name: str,
+    url: str,
+    known_links: set[str],
+    known_dedupe_keys: set[str],
+    known_slugs: set[str],
+) -> list[dict]:
     """Pull this source's recent entries and build full article records for
     anything not already in known_links or known_titles. Entries whose link
     is already known are skipped entirely (no thumbnail fetch, no summary
@@ -731,13 +857,14 @@ def fetch_source(name: str, url: str, known_links: set[str], known_dedupe_keys: 
             continue
 
         title = soften_title(clean_text(entry.get("title", "")))
-        excerpt = clean_text(entry.get("summary", ""))[:EXCERPT_LENGTH].rstrip()
+        raw_excerpt = strip_rss_boilerplate(clean_text(entry.get("summary", "")), title)
+        excerpt = truncate_excerpt(raw_excerpt, EXCERPT_LENGTH)
 
         if not title:
             fallback_title, fallback_excerpt = fetch_real_title_and_excerpt(link)
             title = soften_title(fallback_title)
             if not excerpt:
-                excerpt = fallback_excerpt[:EXCERPT_LENGTH].rstrip()
+                excerpt = truncate_excerpt(strip_rss_boilerplate(fallback_excerpt, title), EXCERPT_LENGTH)
             if not title:
                 # Feed gave no title AND the page itself has no og:title --
                 # skip rather than archive an untitled/unslugged record that
@@ -751,11 +878,11 @@ def fetch_source(name: str, url: str, known_links: set[str], known_dedupe_keys: 
         # otherwise fall back to the RSS description.
         full_text = ""
         if entry.get("content"):
-            full_text = clean_text(entry["content"][0].get("value", ""))
+            full_text = strip_rss_boilerplate(clean_text(entry["content"][0].get("value", "")), title)
         if not full_text:
-            full_text = clean_text(entry.get("summary", ""))
+            full_text = raw_excerpt
 
-        summary = generate_summary(title, full_text, excerpt)
+        summary = strip_rss_boilerplate(generate_summary(title, full_text, excerpt), title)
 
         if name in SOURCE_CATEGORY_OVERRIDE:
             category = SOURCE_CATEGORY_OVERRIDE[name]
@@ -781,7 +908,7 @@ def fetch_source(name: str, url: str, known_links: set[str], known_dedupe_keys: 
             {
                 "source": name,
                 "title": title,
-                "slug": slugify(title),
+                "slug": unique_slug(title, date_iso, link or "", known_slugs),
                 "excerpt": excerpt,
                 "summary": summary,
                 "category": category,
@@ -897,7 +1024,11 @@ def fetch_vladtv_article(article_url: str) -> dict | None:
     return {"title": title, "excerpt": excerpt, "thumbnail": thumbnail, "date": date_iso}
 
 
-def fetch_vladtv(known_links: set[str], known_dedupe_keys: set[str]) -> list[dict]:
+def fetch_vladtv(
+    known_links: set[str],
+    known_dedupe_keys: set[str],
+    known_slugs: set[str],
+) -> list[dict]:
     """VladTV has no RSS feed (confirmed -- see comment above), so this
     scrapes the homepage's server-rendered 'Latest Videos' grid for entry
     links instead of parsing a feed, then fetches each new article's own
@@ -935,8 +1066,9 @@ def fetch_vladtv(known_links: set[str], known_dedupe_keys: set[str]) -> list[dic
             continue
 
         title = soften_title(details["title"])
-        excerpt = details["excerpt"]
-        summary = generate_summary(title, excerpt, excerpt)
+        raw_excerpt = strip_rss_boilerplate(details["excerpt"], title)
+        excerpt = truncate_excerpt(raw_excerpt, EXCERPT_LENGTH)
+        summary = strip_rss_boilerplate(generate_summary(title, raw_excerpt, excerpt), title)
 
         dedupe_key = republish_dedupe_key(name, title, details["date"])
         if dedupe_key in known_dedupe_keys:
@@ -947,7 +1079,7 @@ def fetch_vladtv(known_links: set[str], known_dedupe_keys: set[str]) -> list[dic
             {
                 "source": name,
                 "title": title,
-                "slug": slugify(title),
+                "slug": unique_slug(title, details["date"], link, known_slugs),
                 "excerpt": excerpt,
                 "summary": summary,
                 "category": "videos",
@@ -992,6 +1124,22 @@ def main():
     if normalized_count:
         print(f"[cleanup] normalized copy on {normalized_count} existing field(s)")
 
+    # Idempotent boilerplate pass: remove WordPress/Yoast RSS footers and
+    # Instagram embed fragments that slipped in before strip_rss_boilerplate()
+    # existed. Never touches title or slug.
+    boilerplate_count = 0
+    for article in existing:
+        art_title = article.get("title") or ""
+        for field in ("excerpt", "summary"):
+            original = article.get(field)
+            if original:
+                cleaned = strip_rss_boilerplate(original, art_title)
+                if cleaned != original:
+                    article[field] = cleaned
+                    boilerplate_count += 1
+    if boilerplate_count:
+        print(f"[cleanup] stripped RSS boilerplate from {boilerplate_count} existing field(s)")
+
     # Brand-safety pass: soften any known asterisk-censored profanity
     # already sitting in the archive's titles (see soften_title /
     # PROFANITY_SOFTEN_PATTERNS above). Same idempotent-cleanup shape as
@@ -1025,7 +1173,9 @@ def main():
                 print(f"  [repair] {article.get('slug')}: {article['title']!r} -> {real_title!r}")
                 article["title"] = real_title
                 if real_excerpt and not article.get("excerpt"):
-                    article["excerpt"] = real_excerpt[:EXCERPT_LENGTH].rstrip()
+                    article["excerpt"] = truncate_excerpt(
+                        strip_rss_boilerplate(real_excerpt, real_title), EXCERPT_LENGTH
+                    )
                 repaired_count += 1
     if repaired_count:
         print(f"[cleanup] repaired {repaired_count} slug-shaped title(s)")
@@ -1048,12 +1198,13 @@ def main():
         for a in existing
         if a.get("title")
     }
+    known_slugs = {a["slug"] for a in existing if a.get("slug")}
     starting_count = len(existing)
 
     new_articles = []
     for name, url in SOURCES:
-        new_articles.extend(fetch_source(name, url, known_links, known_dedupe_keys))
-    new_articles.extend(fetch_vladtv(known_links, known_dedupe_keys))
+        new_articles.extend(fetch_source(name, url, known_links, known_dedupe_keys, known_slugs))
+    new_articles.extend(fetch_vladtv(known_links, known_dedupe_keys, known_slugs))
 
     # Sports was drowning out every other category -- 407 of 842 articles
     # (48%) were sports before this went in, driven by four high-volume

@@ -96,9 +96,15 @@ def time_ago(date_iso: str) -> str:
 
 # Assign a stable, unique slug to every article. fetch_feeds.py already sets
 # one for each article it pulls — this only fills the gap (and de-dupes)
-# when a slug is missing or collides.
+# when a slug is missing or collides. Iterate oldest-first so a newly
+# ingested article with a recycled title never shifts older articles' URLs
+# (-2 -> -3, etc.).
 seen_slugs = {}
-for a in ARTICLES:
+for idx in sorted(
+    range(len(ARTICLES)),
+    key=lambda i: (ARTICLES[i].get("date") or "", ARTICLES[i].get("link") or ""),
+):
+    a = ARTICLES[idx]
     base = a.get("slug") or slugify(a["title"])
     n = seen_slugs.get(base, 0)
     seen_slugs[base] = n + 1
@@ -203,12 +209,17 @@ TOPIC_PATTERNS = {
 }
 
 
+_TOPIC_ARTICLES_CACHE = {}
+
+
 def topic_articles(slug: str) -> list:
-    pattern = TOPIC_PATTERNS[slug]
-    return [
-        a for a in ARTICLES
-        if pattern.search(a.get("title", "") + " " + a.get("excerpt", ""))
-    ]
+    if slug not in _TOPIC_ARTICLES_CACHE:
+        pattern = TOPIC_PATTERNS[slug]
+        _TOPIC_ARTICLES_CACHE[slug] = [
+            a for a in ARTICLES
+            if pattern.search(a.get("title", "") + " " + a.get("excerpt", ""))
+        ]
+    return _TOPIC_ARTICLES_CACHE[slug]
 
 
 def article_topic_slugs(a: dict) -> list:
@@ -721,11 +732,23 @@ main.feature-page { padding: 0 5vw 80px; }
 .listing-main { flex: 1; min-width: 0; }
 .ad-rail { width: 300px; flex-shrink: 0; display: flex; flex-direction: column; gap: 24px; position: sticky; top: 24px; }
 .ad-slot-flip { position: relative; display: block; width: 300px; height: 250px; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
-.ad-flip-frame { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 0.6s ease; }
-.ad-flip-frame.is-visible { opacity: 1; }
+.ad-flip-frame { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: 0; pointer-events: none; transition: opacity 0.6s ease; }
+.ad-flip-frame.is-visible { opacity: 1; pointer-events: auto; }
+.ad-flip-frame > a { display: block; width: 100%; height: 100%; }
 .ad-flip-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .ad-slot-image { display: block; width: 300px; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
+.ad-slot-image > a { display: block; }
 .ad-slot-image img { display: block; width: 100%; height: auto; }
+.home-heading {
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.8px;
+  color: var(--gray);
+  margin: 0 0 18px;
+  padding-left: 12px;
+  border-left: 3px solid var(--red);
+}
 .house-ad { border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card); padding: 22px 20px; text-align: center; }
 .house-ad h3 { font-size: 15px; font-weight: 800; color: var(--text); margin: 0 0 8px; }
 .house-ad p { font-size: 13px; color: var(--gray); line-height: 1.5; margin: 0 0 14px; }
@@ -1744,7 +1767,8 @@ def footer_html(prefix: str) -> str:
 
     <div class="footer-bottom">
       <p class="footer-source-note">Every story here includes a summary and a link to the original reporting
-      from outlets like XXL, HotNewHipHop, and The Source. Full credit and the complete story always live
+      from outlets like XXL, HotNewHipHop, The Source, AllHipHop, Hollywood Unlocked, The Shade Room, VladTV,
+      Underground Hip Hop Blog, TMZ, and Yahoo Sports. Full credit and the complete story always live
       with them.</p>
       <p class="footer-copy">
         <span>&copy; {year} UNO Entertainment. All Rights Reserved.</span>
@@ -1776,7 +1800,9 @@ def meta_html(prefix: str, title: str, description: str, canonical_url: str, ima
     )
     return f"""
 <meta name="description" content="{escape(description)}">
+<meta name="theme-color" content="#0a0a0a">
 <link rel="canonical" href="{canonical_url}">
+<link rel="alternate" type="application/rss+xml" title="UNO Entertainment RSS Feed" href="{SITE_URL}/rss.xml">
 <link rel="icon" href="{prefix}favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="{prefix}favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="{prefix}favicon-16.png">
@@ -1807,16 +1833,22 @@ def ad_rail_html(prefix: str) -> str:
     Swap any slot's contents for a network/direct tag as more inventory
     sells; the layout itself doesn't need to change."""
     return f"""<aside class="ad-rail">
-    <div class="ad-slot-flip" id="ad-holly-michelle" data-campaign="holly-michelle">
-      <a class="ad-flip-frame is-visible" href="https://www.instagram.com/h0llymichelle/" target="_blank" rel="noopener noreferrer sponsored">
-        <img src="{prefix}images/ad-holly-michelle-mrec-a.png" alt="Holly Michelle -- Good Girl, follow on Instagram" width="300" height="250" loading="lazy">
-      </a>
-      <a class="ad-flip-frame" href="{prefix}articles/holly-michelle-good-girl-ep/" target="_blank" rel="noopener noreferrer">
-        <img src="{prefix}images/ad-holly-michelle-mrec-b.png" alt="Holly Michelle -- Good Girl, read the story" width="300" height="250" loading="lazy">
-      </a>
-      <a class="ad-flip-frame" id="ad-getlacedlaces" data-campaign="getlacedlaces" href="https://getlacedlaces.com/" target="_blank" rel="noopener noreferrer sponsored">
-        <img src="{prefix}images/ad-getlacedlaces-mrec.png" alt="Get Laced Laces -- custom shoelaces, 15% off with code UNO" width="300" height="250" loading="lazy">
-      </a>
+    <div class="ad-slot-flip" id="ad-mrec-top">
+      <div class="ad-flip-frame is-visible" data-campaign="holly-michelle">
+        <a href="https://www.instagram.com/h0llymichelle/" target="_blank" rel="noopener noreferrer sponsored">
+          <img src="{prefix}images/ad-holly-michelle-mrec-a.png" alt="Holly Michelle -- Good Girl, follow on Instagram" width="300" height="250" loading="lazy">
+        </a>
+      </div>
+      <div class="ad-flip-frame" data-campaign="holly-michelle">
+        <a href="{prefix}articles/holly-michelle-good-girl-ep/">
+          <img src="{prefix}images/ad-holly-michelle-mrec-b.png" alt="Holly Michelle -- Good Girl, read the story" width="300" height="250" loading="lazy">
+        </a>
+      </div>
+      <div class="ad-flip-frame" id="ad-getlacedlaces" data-campaign="getlacedlaces">
+        <a href="https://getlacedlaces.com/" target="_blank" rel="noopener noreferrer sponsored">
+          <img src="{prefix}images/ad-getlacedlaces-mrec.png" alt="Get Laced Laces -- custom shoelaces, 15% off with code UNO" width="300" height="250" loading="lazy">
+        </a>
+      </div>
     </div>
     <script>
     (function(){{
@@ -1839,18 +1871,22 @@ def ad_rail_html(prefix: str) -> str:
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
       <a href="mailto:support@unoent.com?subject=Advertising%20Inquiry%20--%20UNO%20Ent%20Media">Get In Touch With UNO Ent Media</a>
     </div>
-    <a class="ad-slot-image" id="ad-coffee-lemon-negra" data-campaign="coffee-lemon-negra" href="https://prophiphop.myshopify.com/products/terraform-the-city-lemonegra" target="_blank" rel="noopener noreferrer sponsored">
-      <img src="{prefix}images/ad-coffee-lemon-negra-300x600.png" alt="Terra the City -- Lemon Negra coffee lemonade" width="300" height="600" loading="lazy">
-    </a>
+    <div class="ad-slot-image" id="ad-coffee-lemon-negra" data-campaign="coffee-lemon-negra">
+      <a href="https://prophiphop.myshopify.com/products/terraform-the-city-lemonegra" target="_blank" rel="noopener noreferrer sponsored">
+        <img src="{prefix}images/ad-coffee-lemon-negra-300x600.png" alt="Terra the City -- Lemon Negra coffee lemonade" width="300" height="600" loading="lazy">
+      </a>
+    </div>
   </aside>"""
 
 
-def card_html(a: dict, prefix: str) -> str:
+def card_html(a: dict, prefix: str, eager: bool = False, priority: bool = False) -> str:
     thumb = a.get("thumbnail")
+    loading_attr = "eager" if eager else "lazy"
+    priority_attr = ' fetchpriority="high"' if priority else ""
     thumb_html = (
-        f'<img src="{escape(thumb)}" alt="{escape(a["title"])}" loading="lazy" class="card-thumb" onload="this.style.animation=\'none\'">'
+        f'<img src="{escape(thumb)}" alt="{escape(a["title"])}" loading="{loading_attr}" decoding="async"{priority_attr} class="card-thumb" onload="this.style.animation=\'none\'">'
         if thumb
-        else f'<img src="{prefix}uno-logo.png" alt="UNO Entertainment" loading="lazy" class="card-thumb card-thumb-fallback">'
+        else f'<img src="{prefix}uno-logo.png" alt="UNO Entertainment" loading="{loading_attr}" decoding="async" class="card-thumb card-thumb-fallback">'
     )
     cat_key = a.get("category")
     cat_label = CATEGORY_LABELS.get(cat_key)
@@ -1924,8 +1960,20 @@ def build_page(page_num: int, total_pages: int):
     page_articles = HOME_ARTICLES[start:start + ARTICLES_PER_PAGE]
     # page/{n}/index.html is 2 directories deep; index.html at the root is 0.
     prefix = "" if page_num == 1 else "../../"
-    cards = "\n".join(card_html(a, prefix) for a in page_articles)
-    title = "UNO Entertainment" if page_num == 1 else f"UNO Entertainment | Page {page_num}"
+    cards = "\n".join(
+        card_html(a, prefix, eager=(page_num == 1 and i < 2), priority=(page_num == 1 and i == 0))
+        for i, a in enumerate(page_articles)
+    )
+    title = (
+        "UNO Entertainment — Hip-Hop News, Music, Rumors & Culture"
+        if page_num == 1
+        else f"UNO Entertainment | Page {page_num}"
+    )
+    heading_html = (
+        '<h1 class="home-heading">Latest in Hip-Hop &amp; Culture</h1>\n      '
+        if page_num == 1
+        else ""
+    )
     canonical = SITE_URL + page_href(page_num)
     description = SITE_DESCRIPTION if page_num == 1 else f"{SITE_DESCRIPTION} (Page {page_num})"
     robots = "noindex,follow" if page_num > 1 else None
@@ -1947,7 +1995,7 @@ def build_page(page_num: int, total_pages: int):
 <main>
   <div class="listing-layout">
     <div class="listing-main">
-      <div class="grid">
+      {heading_html}<div class="grid">
         {cards}
       </div>
       {pagination_html(page_num, total_pages)}
