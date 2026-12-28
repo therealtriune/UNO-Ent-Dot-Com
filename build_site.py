@@ -242,10 +242,17 @@ HOME_SPORTS_SOURCES = {
 }
 
 
+_HOME_JUNK_PREFIXES = (
+    "TMZ Streaming Live",
+    "Stars and Scars",
+    "How Many Actors Can You Name",
+)
+
+
 def homepage_eligible(a: dict) -> bool:
     source = a.get("source") or ""
-    title = a.get("title") or ""
-    if title.startswith("TMZ Streaming Live"):
+    title = (a.get("title") or "").strip()
+    if title.startswith(_HOME_JUNK_PREFIXES) or title.endswith("Guess Who!"):
         return False
     if source == "VladTV":
         return True
@@ -1318,6 +1325,106 @@ footer a:hover { color: var(--text); }
 }
 .klaviyo-modal-close:hover { background: var(--bg-card-hover); color: var(--text); }
 
+/* Trending artist topics bar (homepage page 1) */
+.topic-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 0 0 20px;
+}
+.topic-bar-label {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  color: var(--red);
+  margin-right: 4px;
+}
+.topic-bar a {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-decoration: none;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+.topic-bar a:hover { border-color: var(--red); color: var(--text); }
+.topic-bar a.topic-bar-all { color: var(--red); border-color: transparent; background: transparent; padding-left: 6px; padding-right: 6px; }
+.topic-bar a.topic-bar-all:hover { text-decoration: underline; border-color: transparent; }
+
+/* Hero lead story card (homepage page 1) */
+.hero-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  margin: 0 0 24px;
+  transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+.hero-card:hover { transform: translateY(-2px); background: var(--bg-card-hover); border-color: var(--red); }
+.hero-card-media { position: relative; min-height: 280px; background: var(--shimmer-1); overflow: hidden; }
+.hero-card-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(100deg, var(--shimmer-1) 30%, var(--shimmer-2) 50%, var(--shimmer-1) 70%);
+  background-size: 300% 100%;
+  animation: thumb-shimmer 1.4s ease-in-out infinite;
+}
+.hero-card-thumb.card-thumb-fallback { object-fit: contain; padding: 48px; background: linear-gradient(135deg, #1a1a1a, #0d0d0d); animation: none; }
+.hero-card-body { padding: 28px 30px; display: flex; flex-direction: column; justify-content: center; gap: 12px; }
+.hero-card-title { font-size: 26px; line-height: 1.22; font-weight: 800; margin: 0; color: var(--text); }
+.hero-card-excerpt { font-size: 15px; line-height: 1.55; color: var(--gray); margin: 0; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+@media (max-width: 900px) {
+  .hero-card { grid-template-columns: 1fr; }
+  .hero-card-media { min-height: 200px; }
+  .hero-card-body { padding: 20px 20px 24px; }
+  .hero-card-title { font-size: 21px; }
+}
+
+/* Uniform card heights */
+.card-title { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.card-excerpt { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* Clickable category pill on article pages */
+.article-category-pill {
+  display: inline-block;
+  color: #fff;
+  background: var(--red);
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+.article-category-pill:hover { background: #c81a27; }
+
+/* Keyboard accessibility */
+:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+
+/* Respect OS reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 """
 
 # ---------------------------------------------------------------------------
@@ -2015,24 +2122,85 @@ def pagination_html(current_page: int, total_pages: int, include_jump: bool = Fa
   </nav>"""
 
 
+def trending_topics_bar_html(limit: int = 8) -> str:
+    """Compact horizontal bar surfacing the most-covered artist topic hubs."""
+    ranked = sorted(
+        ((len(topic_articles(slug)), slug, name) for slug, name, _ in TOPICS),
+        key=lambda row: (-row[0], row[2]),
+    )
+    top = [(slug, name) for count, slug, name in ranked if count > 0][:limit]
+    if not top:
+        return ""
+    links = "".join(
+        f'<a href="/topic/{slug}/">{escape(name)}</a>' for slug, name in top
+    )
+    return (
+        '<nav class="topic-bar" aria-label="Trending Topics">'
+        '<span class="topic-bar-label">Trending</span>'
+        f"{links}"
+        '<a class="topic-bar-all" href="/topics/">All Topics &rarr;</a>'
+        "</nav>"
+    )
+
+
+def hero_card_html(a: dict, prefix: str) -> str:
+    thumb = a.get("thumbnail")
+    thumb_html = (
+        f'<img src="{escape(thumb)}" alt="{escape(a["title"])}" loading="eager" decoding="async" fetchpriority="high" class="hero-card-thumb" onload="this.style.animation=\'none\'">'
+        if thumb
+        else f'<img src="{prefix}uno-logo.png" alt="UNO Entertainment" loading="eager" decoding="async" class="hero-card-thumb card-thumb-fallback">'
+    )
+    cat_key = a.get("category")
+    cat_label = CATEGORY_LABELS.get(cat_key)
+    cat_html = (
+        f'<span class="card-category">{escape(cat_label)}</span><span class="card-dot">&middot;</span>'
+        if cat_label
+        else ""
+    )
+    iso = published_time_iso(a.get("date", ""))
+    static_date = format_display_date(a.get("date", ""))
+    time_html = (
+        f'<time class="rel-time" datetime="{escape(iso)}">{escape(static_date)}</time>'
+        if iso
+        else escape(static_date)
+    )
+    return f"""
+    <a class="hero-card" href="/articles/{a['slug']}/">
+      <div class="hero-card-media">{thumb_html}</div>
+      <div class="hero-card-body">
+        <div class="card-meta">{cat_html}{time_html}</div>
+        <h2 class="hero-card-title">{escape(a['title'])}</h2>
+        <p class="hero-card-excerpt">{escape(a['excerpt'])}</p>
+        <span class="card-link">Read Story &rarr;</span>
+      </div>
+    </a>"""
+
+
 def build_page(page_num: int, total_pages: int):
     start = (page_num - 1) * ARTICLES_PER_PAGE
     page_articles = HOME_ARTICLES[start:start + ARTICLES_PER_PAGE]
     # page/{n}/index.html is 2 directories deep; index.html at the root is 0.
     prefix = "" if page_num == 1 else "../../"
-    cards = "\n".join(
-        card_html(a, prefix, eager=(page_num == 1 and i < 2), priority=(page_num == 1 and i == 0))
-        for i, a in enumerate(page_articles)
-    )
+    if page_num == 1 and page_articles:
+        topics_bar = trending_topics_bar_html(8)
+        hero = hero_card_html(page_articles[0], prefix)
+        rest = page_articles[1:]
+        cards = "\n".join(
+            card_html(a, prefix, eager=(i == 0), priority=False)
+            for i, a in enumerate(rest)
+        )
+        heading_html = (
+            f'{topics_bar}\n      '
+            f'<h1 class="home-heading">Latest in Hip-Hop &amp; Culture</h1>\n      '
+            f"{hero}\n      "
+        )
+    else:
+        cards = "\n".join(card_html(a, prefix) for a in page_articles)
+        heading_html = ""
     title = (
         "UNO Entertainment — Hip-Hop News, Music, Rumors & Culture"
         if page_num == 1
         else f"UNO Entertainment | Page {page_num}"
-    )
-    heading_html = (
-        '<h1 class="home-heading">Latest in Hip-Hop &amp; Culture</h1>\n      '
-        if page_num == 1
-        else ""
     )
     canonical = SITE_URL + page_href(page_num)
     description = SITE_DESCRIPTION if page_num == 1 else f"{SITE_DESCRIPTION} (Page {page_num})"
@@ -2079,9 +2247,15 @@ def build_page(page_num: int, total_pages: int):
 
 def build_pages():
     import math
+    import os
+    import shutil
     total_pages = max(1, math.ceil(len(HOME_ARTICLES) / ARTICLES_PER_PAGE))
     for page_num in range(1, total_pages + 1):
         build_page(page_num, total_pages)
+    if os.path.isdir("page"):
+        for entry in os.listdir("page"):
+            if entry.isdigit() and int(entry) > total_pages:
+                shutil.rmtree(f"page/{entry}")
     return total_pages
 
 
@@ -2181,6 +2355,13 @@ def build_category(cat_key: str, cat_label: str):
         os.makedirs(out_dir, exist_ok=True)
         with open(f"{out_dir}/index.html", "w") as f:
             f.write(html)
+
+    cat_dir = f"category/{cat_key}"
+    if os.path.isdir(cat_dir):
+        import shutil
+        for entry in os.listdir(cat_dir):
+            if entry.isdigit() and int(entry) > total_pages:
+                shutil.rmtree(f"{cat_dir}/{entry}")
 
 
 def build_categories():
@@ -2380,6 +2561,13 @@ def article_jsonld(a: dict, canonical: str, description: str) -> str:
         },
         "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
     }
+    if not a.get("body_html") and a.get("link") and a.get("source"):
+        data["isBasedOn"] = a["link"]
+        data["citation"] = {
+            "@type": "NewsArticle",
+            "url": a["link"],
+            "publisher": {"@type": "Organization", "name": a["source"]},
+        }
     return jsonld_script(data)
 
 
@@ -2464,10 +2652,15 @@ def related_articles_for(a: dict, limit: int = 3) -> list:
 
 
 def next_older_article(a: dict):
-    """The next older story in the newest-first archive (ARTICLES[i+1])."""
+    """The next older story in the same category (falling back to ARTICLES[i+1])."""
     i = ARTICLE_INDEX.get(a.get("slug"))
     if i is None or i + 1 >= len(ARTICLES):
         return None
+    cat = a.get("category")
+    if cat:
+        for candidate in ARTICLES[i + 1 :]:
+            if candidate.get("category") == cat:
+                return candidate
     return ARTICLES[i + 1]
 
 
@@ -2624,12 +2817,19 @@ def build_article(a: dict):
   </div>
 </main>'''
     else:
+        cat_key = a.get("category")
+        cat_label = CATEGORY_LABELS.get(cat_key)
+        cat_pill_html = (
+            f'<a class="article-category-pill" href="/category/{cat_key}/">{escape(cat_label)}</a>'
+            if cat_label
+            else ""
+        )
         content_html = f'''<main class="article-page">
   <div class="listing-layout">
     <div class="listing-main">
       <div class="article-wrap">
   <a class="back-link" href="/">&larr; Back to UNO Entertainment</a>
-  <div class="article-meta">{article_date_label(a['date'])}</div>
+  <div class="article-meta">{cat_pill_html}{article_date_label(a['date'])}</div>
   <h1 class="article-title">{escape(a['title'])}</h1>
   {hero_html}
   {body_html}
