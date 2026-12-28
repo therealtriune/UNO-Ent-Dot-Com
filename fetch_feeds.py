@@ -88,13 +88,20 @@ SOURCE_CATEGORY_OVERRIDE = {
     "Yahoo Sports NFL": "sports",
     "Yahoo Sports Boxing": "sports",
     "Yahoo Sports MMA": "sports",
-    # TMZ is a celebrity gossip outlet -- nearly everything it publishes is
-    # rumor/gossip content by nature, so route it straight to "rumors"
-    # rather than running it through categorize()'s keyword matching, which
-    # would default most of it to "news" since TMZ headlines rarely contain
-    # our rumor keywords.
-    "TMZ": "rumors",
 }
+
+# Recurring non-news filler/polls/livestreams to skip at ingest.
+JUNK_TITLE_PATTERNS = [
+    re.compile(r"^TMZ Streaming Live\b", re.IGNORECASE),
+    re.compile(r"^Stars and Scars\b", re.IGNORECASE),
+    re.compile(r"^How Many Actors Can You Name\b", re.IGNORECASE),
+    re.compile(r"\bGuess Who!\s*$", re.IGNORECASE),
+]
+
+
+def is_junk_entry(title: str) -> bool:
+    t = (title or "").strip()
+    return any(p.search(t) for p in JUNK_TITLE_PATTERNS)
 
 MAX_PER_SOURCE = 12
 EXCERPT_LENGTH = 160
@@ -599,10 +606,17 @@ CATEGORY_TAG_MAP = {
 # Fallback keyword match against the title, used when the source didn't tag
 # the entry with anything we recognize.
 TITLE_KEYWORD_MAP = [
-    (("rumor", "dating", "spark", "split", "boo'd", "romance"), "rumors"),
-    (("video", "cypher", "watch", "footage", "freestyle"), "videos"),
-    (("album", "single", "song", "track", "mixtape", "releases", "drops"), "music"),
-    (("review", "reacts", "reaction", "tears into", "praises", "thoughts on"), "opinion"),
+    (
+        (
+            "rumor", "dating", "spark", "split", "boo'd", "romance", "divorce",
+            "engaged", "wedding", "baby mama", "cheating", "feud", "beef",
+            "spotted with", "pregnant", "breakup", "reconcil", "gossip", "drama",
+        ),
+        "rumors",
+    ),
+    (("video", "cypher", "watch", "footage", "freestyle", "interview", "podcast", "livestream"), "videos"),
+    (("album", "single", "song", "track", "mixtape", "releases", "drops", "tour", "concert", "billboard", "spotify", "grammy"), "music"),
+    (("review", "reacts", "reaction", "tears into", "praises", "thoughts on", "op-ed", "editorial"), "opinion"),
 ]
 
 
@@ -873,6 +887,10 @@ def fetch_source(
                 # adds a title, since it's still unseen (not in known_links).
                 print(f"  [!] {name}: no title for {link} -- skipping")
                 continue
+
+        if is_junk_entry(title):
+            skipped += 1
+            continue
 
         # content:encoded (full article body) if the feed provides it,
         # otherwise fall back to the RSS description.
