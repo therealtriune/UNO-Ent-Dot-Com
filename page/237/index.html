@@ -91,39 +91,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -132,7 +99,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/meek-mill-dares-joe-budden-to-bet-1-million-over-ticket-sales/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/11/Meek-Mill.jpg" alt="Meek Mill Dares Joe Budden To Bet $1 Million Over Ticket Sales" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T20:39:07+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Meek Mill Dares Joe Budden To Bet $1 Million Over Ticket Sales</h2>
         <p class="card-excerpt">Meek Mill brings up Barclays Center after Joe Budden compares their drawing power in a debate over the canceled tour.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -142,7 +109,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/bigxthaplug-s-texas-becomes-official-wwe-survivor-series-theme/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/11/bigxthaplug-instar55351029-1200x800-1.jpg" alt="BigXthaPlug’s “Texas” Becomes Official WWE Survivor Series Theme" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T20:30:00+00:00">November 28, 2026</time></div>
         <h2 class="card-title">BigXthaPlug’s “Texas” Becomes Official WWE Survivor Series Theme</h2>
         <p class="card-excerpt">BigXthaPlug&#x27;s home-state anthem gets a new stage as WWE makes &quot;Texas&quot; the official song for Survivor Series in Houston.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -152,7 +119,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/angie-martinez-promises-diddy-ja-z-had-nothing-to-do-with-the-tupac-ta/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2017-05-09T233105Z_2108659121_MT1USATODAY10049241_RTRMADP_3_JUL-23-1993-USA-TUPAC-SHAKUR-FROM-THE-FILM-POETIC-2-scaled.jpg" alt="Angie Martinez Promises Diddy &amp; JAŸ-Z Had Nothing To Do With The Tupac Tapes" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T20:07:00+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Angie Martinez Promises Diddy &amp; JAŸ-Z Had Nothing To Do With The Tupac Tapes</h2>
         <p class="card-excerpt">&quot;The Tupac Tapes with Angie Martinez&quot; are getting a lot of attention right now, and Martinez is dispelling some myths.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -162,7 +129,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-snoop-dogg-wins-107-million-battle-for-death-row-records/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/01/Snoop-Dogg-1.jpg" alt="EXCLUSIVE: Snoop Dogg Wins $107 Million Battle For Death Row Records" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T20:00:00+00:00">November 28, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Snoop Dogg Wins $107 Million Battle For Death Row Records</h2>
         <p class="card-excerpt">A Houston judge dismissed Lydia Harris&#x27; $107 million Death Row suit against Snoop Dogg and others, ruling she sued too late.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -172,7 +139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/muni-long-returns-to-the-stage-with-lucky-daye-after-health-hiatus/">
       <img src="https://allhiphop.com/wp-content/uploads/2024/12/Muni-Long.png" alt="Muni Long Returns To The Stage With Lucky Daye After Health Hiatus" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T19:30:00+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Muni Long Returns To The Stage With Lucky Daye After Health Hiatus</h2>
         <p class="card-excerpt">Muni Long steps back up to the mic on the Soul Train Awards broadcast after a double lung transplant interrupted her touring.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -182,7 +149,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/did-you-feel-it-large-earthquake-shakes-southern-california/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_3915-1024x611.jpeg" alt="Did You Feel It? Large Earthquake Shakes Southern California" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T19:17:05+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Did You Feel It? Large Earthquake Shakes Southern California</h2>
         <p class="card-excerpt">If your coffee did a little shimmy this Saturday morning, you weren&#x27;t tripping. Southern California got a wake up call right around 9:30 a.m., and a whole lot o</p>
         <span class="card-link">Read More &rarr;</span>
@@ -192,7 +159,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chrisean-rock-reveals-she-is-expecting-second-child-with-blueface/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/Blueface-Chrisean-Rock-Wedding-Shoot.jpg" alt="Chrisean Rock Reveals She Is Expecting Second Child With Blueface" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T19:08:36+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Chrisean Rock Reveals She Is Expecting Second Child With Blueface</h2>
         <p class="card-excerpt">Chrisean Rock took to social media to reveal that she and Blueface are expecting their second together.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -202,7 +169,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/los-angeles-earthquake-rattled-buildings-near-manhattan-beach/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/11/Copy-of-AllHipHop-126.jpg" alt="Los Angeles Earthquake Rattled Buildings Near Manhattan Beach" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T19:08:18+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Los Angeles Earthquake Rattled Buildings Near Manhattan Beach</h2>
         <p class="card-excerpt">Offshore motion jolted Los Angeles awake as a firsthand account captured how quickly an ordinary weekend could turn frightening.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -212,7 +179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tsu-surf-reveals-how-a-prison-visit-changed-his-relationship-with-his-/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/11/tsu-surf-823x628.png" alt="Tsu Surf Reveals How A Prison Visit Changed His Relationship With His Father" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T19:00:00+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Tsu Surf Reveals How A Prison Visit Changed His Relationship With His Father</h2>
         <p class="card-excerpt">Tsu Surf told his mother how a visit from his father during his incarceration changed their relationship and what came next.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -222,7 +189,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-cocaine-cowboy-mickey-munday-on-why-his-tow-truck-was-the-pe/">
       <img src="https://www.vladtv.com/images/size_fs/video-316555.jpg?ver=1795806448" alt="EXCLUSIVE: Cocaine Cowboy Mickey Munday on Why His Tow Truck was the Perfect Cover for Moving Drugs" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T19:00:00+00:00">November 28, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Cocaine Cowboy Mickey Munday on Why His Tow Truck was the Perfect Cover for Moving Drugs</h2>
         <p class="card-excerpt">In this VladTV interview, former “Cocaine Cowboys” figure Mickey Munday breaks down how Miami’s drug trade changed when smugglers moved from marijuana to cocain</p>
         <span class="card-link">Read More &rarr;</span>
@@ -232,7 +199,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chrisean-rock-announces-she-s-pregnant-with-her-second-child-with-blue/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_3903.jpeg" alt="Chrisean Rock Announces She’s Pregnant With Her Second Child With Blueface" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T18:55:43+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Chrisean Rock Announces She’s Pregnant With Her Second Child With Blueface</h2>
         <p class="card-excerpt">#Socialites, join us in sending our congratulations, love and encouraging words to Chrisean Rock, who just announced she&#x27;s expecting her second child with Bluef</p>
         <span class="card-link">Read More &rarr;</span>
@@ -242,7 +209,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/los-angeles-hit-by-5-0-magnitude-earthquake-socal-residents-share-vide/">
       <img src="https://imagez.tmz.com/image/75/16by9/2026/11/28/75ffc2c36a6840fbbd471d3f73126680_xl.png" alt="Los Angeles Hit By 5.0-Magnitude Earthquake, SoCal Residents Share Videos of Tremors" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T18:21:26+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Los Angeles Hit By 5.0-Magnitude Earthquake, SoCal Residents Share Videos of Tremors</h2>
         <p class="card-excerpt">UPDATE 11:43 a.m.: USGS reports another aftershock of magnitude 4.6 outside Manhattan Beach. UPDATE 11:15 a.m.: Multiple aftershocks have hit Los Angeles, inclu</p>
         <span class="card-link">Read More &rarr;</span>
@@ -285,22 +252,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -383,24 +334,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -421,183 +357,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../app.js?v=fc005808" defer></script>
 </body>
 </html>

@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -135,7 +102,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/usher-chris-brown-s-tour-fire-performer-falls-off-stage-in-flames/">
       <img src="https://imagez.tmz.com/image/dc/16by9/2026/11/22/dcf72dfc1fd343c4837f7854a93fa139_xl.jpg" alt="Usher &amp; Chris Brown&#x27;s Tour: Fire Performer Falls Off Stage In Flames" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-22T21:14:24+00:00">November 22, 2026</time></div>
         <h2 class="card-title">Usher &amp; Chris Brown&#x27;s Tour: Fire Performer Falls Off Stage In Flames</h2>
         <p class="card-excerpt">Usher and Chris Brown&#x27;s tour has suffered another drama-filled moment after a fire performer was seen falling off the stage. In a video captured from the singer</p>
         <span class="card-link">Read More &rarr;</span>
@@ -145,7 +112,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/usher-chris-brown-fans-wait-hours-after-tickets-fail-to-load/">
       <img src="https://allhiphop.com/wp-content/uploads/2024/08/Chris-Brown-5.png" alt="Usher &amp; Chris Brown Fans Wait Hours After Tickets Fail To Load" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-21T19:30:00+00:00">November 21, 2026</time></div>
         <h2 class="card-title">Usher &amp; Chris Brown Fans Wait Hours After Tickets Fail To Load</h2>
         <p class="card-excerpt">Usher and Chris Brown fans waited hours outside the Superdome after some Ticketmaster tickets failed to load on Friday.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -155,7 +122,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chris-brown-usher-bring-out-lil-wayne-in-new-orleans-as-ticketmaster-o/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Chris-Brown-amp-Usher-Bring-Out-Lil-Wayne-As-Fans-Are-Left-Stranded-Outside-Amid-Ticketmaster-Outage-PHOTO-VIDEO.png" alt="Chris Brown &amp; Usher Bring Out Lil Wayne In New Orleans As Ticketmaster Outage Leaves Fans Stranded Outside (VIDEOS)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-21T18:02:47+00:00">November 21, 2026</time></div>
         <h2 class="card-title">Chris Brown &amp; Usher Bring Out Lil Wayne In New Orleans As Ticketmaster Outage Leaves Fans Stranded Outside (VIDEOS)</h2>
         <p class="card-excerpt">Chris Brown and Usher have fans talking after bringing out Lil Wayne during a recent tour stop. But, the action wasn’t just happening inside the venue. While th</p>
         <span class="card-link">Read More &rarr;</span>
@@ -165,7 +132,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chris-brown-agrees-to-12-000-a-month-in-temporary-child-support/">
       <img src="https://allhiphop.com/wp-content/uploads/2023/05/Chris-Brown.jpg" alt="Chris Brown Agrees To $12,000 A Month In Temporary Child Support" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T22:30:00+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Chris Brown Agrees To $12,000 A Month In Temporary Child Support</h2>
         <p class="card-excerpt">Chris Brown and Diamond Brown reach an interim child support deal that raises his monthly payment while settlement talks continue.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -175,7 +142,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/report-chris-brown-diamond-brown-reach-temporary-child-support-agreeme/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Chris-Brown-Diamond-raises-child-support-12000-fans-.jpg" alt="REPORT: Chris Brown &amp; Diamond Brown Reach Temporary Child Support Agreement Following Her Apparent Request For $45K Per Month" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T20:16:53+00:00">November 19, 2026</time></div>
         <h2 class="card-title">REPORT: Chris Brown &amp; Diamond Brown Reach Temporary Child Support Agreement Following Her Apparent Request For $45K Per Month</h2>
         <p class="card-excerpt">Chris Brown has reportedly agreed to raise Diamond Brown‘s child support for their daughter, Lovely Brown, after she filed to increase his monthly payments from</p>
         <span class="card-link">Read More &rarr;</span>
@@ -185,7 +152,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chris-brown-agrees-to-increase-child-support-to-ex-diamond-after-haras/">
       <img src="https://imagez.tmz.com/image/40/16by9/2026/11/19/4006c1f3fc55484faf73292125a179ce_xl.jpg" alt="Chris Brown Agrees to Increase Child Support to Ex Diamond After Harassment Claims" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T16:25:15+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Chris Brown Agrees to Increase Child Support to Ex Diamond After Harassment Claims</h2>
         <p class="card-excerpt">Chris Brown reached a temporary deal with his baby mama, Diamond Brown, to increase child support for their daughter, Lovely...TMZ learned. Per court docs, the</p>
         <span class="card-link">Read More &rarr;</span>
@@ -195,7 +162,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ms-joyce-from-chris-brown-viral-take-down-video-was-reportedly-looking/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Ms.-Joyce-From-Chris-Brown-Viral-Take-Down-Video-Was-Reportedly-Looking-Forward-To-Concert-Following-Cancer-Diagnosis-VIDEO-e1795105322359.jpg" alt="Ms. Joyce From Chris Brown Viral Take Down Video Was Reportedly Looking Forward To Concert Following Cancer Diagnosis (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T16:17:47+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Ms. Joyce From Chris Brown Viral Take Down Video Was Reportedly Looking Forward To Concert Following Cancer Diagnosis (VIDEO)</h2>
         <p class="card-excerpt">Ms. Joyce Lakin from the viral Chris Brown ‘Take You Down’ video was reportedly diagnosed with cancer over the summer. Ms. Joyce and Brown went viral after he b</p>
         <span class="card-link">Read More &rarr;</span>
@@ -205,7 +172,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chris-brown-s-ms-joyce-serenade-gets-lupe-fiasco-s-diabolical-reaction/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/08/Chris-Brown-3.png" alt="Chris Brown’s Ms. Joyce Serenade Gets Lupe Fiasco’s ‘Diabolical’ Reaction" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Opinion</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Opinion</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-18T16:02:27+00:00">November 18, 2026</time></div>
         <h2 class="card-title">Chris Brown’s Ms. Joyce Serenade Gets Lupe Fiasco’s ‘Diabolical’ Reaction</h2>
         <p class="card-excerpt">Chris Brown brings Ms. Joyce into his SoFi stage routine, drawing amused responses from Lupe Fiasco and Taraji P. Henson.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -215,7 +182,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chris-brown-shares-steamy-moment-with-elderly-woman-during-take-you-do/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2024-01-15T015442Z_555400737_MT1USATODAY22294508_RTRMADP_3_NCAA-WOMENS-BASKETBALL-UCLA-AT-SOUTHERN-CALIFORNIA-1-scaled.jpg" alt="Chris Brown Shares Steamy Moment With Elderly Woman During “Take You Down” Performance" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-18T02:00:00+00:00">November 18, 2026</time></div>
         <h2 class="card-title">Chris Brown Shares Steamy Moment With Elderly Woman During “Take You Down” Performance</h2>
         <p class="card-excerpt">Chris Brown made waves over the weekend after brining an elderly woman up on stage for his &quot;Take You Down&quot; performance.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -225,7 +192,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chris-brown-grinds-on-elderly-fan-during-l-a-tour-stop/">
       <img src="https://imagez.tmz.com/image/63/16by9/2026/11/17/63f48f1158b44acda58b19862f9c54ab_xl.jpg" alt="Chris Brown Grinds on Elderly Fan During L.A. Tour Stop" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-17T23:20:58+00:00">November 17, 2026</time></div>
         <h2 class="card-title">Chris Brown Grinds on Elderly Fan During L.A. Tour Stop</h2>
         <p class="card-excerpt">Seems like there&#x27;s no age limit for Chris Brown&#x27;s &quot;Take You Down&quot; treatment...because he nearly broke the internet when he got down and dirty with a senior citi</p>
         <span class="card-link">Read More &rarr;</span>
@@ -235,7 +202,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/a-time-was-had-granny-who-chris-brown-took-down-at-los-angeles-concert/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Chris-Brown-viral-take-down-video-granny-Ms.-Joyce-fans-update.jpg" alt="A Time Was Had! “Granny” Who Chris Brown Took Down At Los Angeles Concert Speaks Out After The Show (WATCH)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-16T21:30:41+00:00">November 16, 2026</time></div>
         <h2 class="card-title">A Time Was Had! “Granny” Who Chris Brown Took Down At Los Angeles Concert Speaks Out After The Show (WATCH)</h2>
         <p class="card-excerpt">Chris Brown is getting kudos for his concert in Los Angeles on ‘The R&amp;B Tour’ Sunday, November 15. The artist brought a woman on stage who fans are calling “Gra</p>
         <span class="card-link">Read More &rarr;</span>
@@ -245,7 +212,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/leon-thomas-doubles-up-as-grammys-open-new-r-b-race/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/11/leon-thomas-instar-1200x800-1.jpg" alt="Leon Thomas Doubles Up As Grammys Open New R&amp;B Race" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-16T17:25:49+00:00">November 16, 2026</time></div>
         <h2 class="card-title">Leon Thomas Doubles Up As Grammys Open New R&amp;B Race</h2>
         <p class="card-excerpt">Leon Thomas lands six Grammy nominations as R&amp;B&#x27;s new collaboration award puts his Chris Brown and Kehlani features head-to-head.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -294,22 +261,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -392,24 +343,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -430,183 +366,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

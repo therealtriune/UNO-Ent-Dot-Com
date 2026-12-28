@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -131,7 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/sza-appears-to-confirm-coachella-rumors-new-album/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2024-02-05T035342Z_617138782_MT1USATODAY22447737_RTRMADP_3_SZA-RUNS-TO-ACCEPT-HER-GRAMMY-AWARD-FOR-BEST-R-B-SONG-scaled.jpg" alt="SZA Appears To Confirm Coachella Rumors &amp; New Album" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>7 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-02T19:12:34+00:00">November 2, 2026</time></div>
         <h2 class="card-title">SZA Appears To Confirm Coachella Rumors &amp; New Album</h2>
         <p class="card-excerpt">New music seems to be on the way, too.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -141,7 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/eminem-picks-wu-tang-clan-for-detroit-lions-halftime-show-on-thanksgiv/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2019-06-10T135021Z_179428194_MT1USATODAY12869553_RTRMADP_3_WU-TANG-CLAN-PERFORMS-SUNDAY-JUNE-9-2019-AT-THE-RYMAN-scaled.jpg" alt="Eminem Picks Wu-Tang Clan For Detroit Lions Halftime Show On Thanksgiving" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>7 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-02T18:11:21+00:00">November 2, 2026</time></div>
         <h2 class="card-title">Eminem Picks Wu-Tang Clan For Detroit Lions Halftime Show On Thanksgiving</h2>
         <p class="card-excerpt">It’s better than picking Kid Rock.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -151,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/2-chainz-appears-to-respond-to-keith-lee-debate-with-questions-about-t/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2026-02-14T234321Z_1784427513_MT1USATODAY28241367_RTRMADP_3_NBA-ALL-STAR-SATURDAY-NIGHT-scaled.jpg" alt="2 Chainz Appears To Respond To Keith Lee Debate With Questions About The Illuminati" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>7 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-02T16:59:42+00:00">November 2, 2026</time></div>
         <h2 class="card-title">2 Chainz Appears To Respond To Keith Lee Debate With Questions About The Illuminati</h2>
         <p class="card-excerpt">Following a contentious debate with Keith Lee, 2 Chainz posted and deleted an apparent response on Instagram that only made things worse.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -161,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/kanye-west-honored-with-global-icon-award-following-historic-houston-c/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2020-12-02T193648Z_595854088_MT1USATODAY15258483_RTRMADP_3_FEBRUARY-8-2009-LOS-ANGELES-CA-USA-KANYE-WEST-PERFORMS-4-scaled.jpg" alt="Kanye West Honored With Global Icon Award Following Historic Houston Concert" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>7 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-02T16:26:17+00:00">November 2, 2026</time></div>
         <h2 class="card-title">Kanye West Honored With Global Icon Award Following Historic Houston Concert</h2>
         <p class="card-excerpt">The state of Texas honors Kanye West.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -171,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/hip-hop-albums-dropping-in-november-of-2026/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2023-12-09T035133Z_631002411_MT1USATODAY22065801_RTRMADP_3_NBA-CLEVELAND-CAVALIERS-AT-MIAMI-HEAT-1-scaled.jpg" alt="Hip-Hop Albums Dropping In November Of 2026" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>7 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-02T16:02:14+00:00">November 2, 2026</time></div>
         <h2 class="card-title">Hip-Hop Albums Dropping In November Of 2026</h2>
         <p class="card-excerpt">With 2026 coming to a close, some pretty interesting hip-hop albums appear to be on the horizon from some massive artists.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -181,7 +148,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/moneybagg-yo-lil-baby-appear-to-take-shots-at-each-other-over-similar-/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2026-01-09T223109Z_890812429_MT1USATODAY27969208_RTRMADP_3_RAPPER-MONEYBAGG-YO-WALKS-INTO-INVICTUS-ACADEMY-TO-DONATE-scaled.jpg" alt="Moneybagg Yo &amp; Lil Baby Appear To Take Shots At Each Other Over Similar Drip" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>7 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-02T15:42:21+00:00">November 2, 2026</time></div>
         <h2 class="card-title">Moneybagg Yo &amp; Lil Baby Appear To Take Shots At Each Other Over Similar Drip</h2>
         <p class="card-excerpt">The former collaborators appear to be at odds as Lil Baby calls out Moneybagg Yo’s recent fashion sensibilities and jewelry.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -191,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/today-in-hip-hop-history-lil-wayne-dropped-his-debut-album-the-block-i/">
       <img src="https://thesource.com/wp-content/uploads/2026/11/tumblr_cd813dd29f3cb68b1915eeeb3ce40e66_6512e652_1280.jpg" alt="Today In Hip Hop History: Lil Wayne Dropped His Debut Album ‘The Block Is Hot’ 27 Years Ago" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>7 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-02T15:01:21+00:00">November 2, 2026</time></div>
         <h2 class="card-title">Today In Hip Hop History: Lil Wayne Dropped His Debut Album ‘The Block Is Hot’ 27 Years Ago</h2>
         <p class="card-excerpt">On this date in 1999, New Orleans’ own Dwayne Michael Carter Jr., better known to the world as Lil Wayne, officially launched his solo career with the release o</p>
         <span class="card-link">Read More &rarr;</span>
@@ -201,7 +168,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/kodak-black-collapses-mid-set-in-tampa-ends-show-after-five-songs/">
       <img src="https://allhiphop.com/wp-content/uploads/2024/11/Kodak-Black.png" alt="Kodak Black Collapses Mid-Set In Tampa, Ends Show After Five Songs" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>7 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-02T14:00:19+00:00">November 2, 2026</time></div>
         <h2 class="card-title">Kodak Black Collapses Mid-Set In Tampa, Ends Show After Five Songs</h2>
         <p class="card-excerpt">Kodak Black&#x27;s Tampa set ended after five songs as video of him dropping to the stage raised concern and left the cause unclear.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -211,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/twiztid-s-physical-exclusive-18th-lp-monsters-might-be-mne-s-best-rele/">
       <img src="https://undergroundhiphopblog.com/wp-content/uploads/2026/11/photo-output-e1793582185515.jpeg" alt="Twiztid’s Physical Exclusive 18th LP “Monsters” Might Be MNE’s Best Release This Year (Album Review)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>7 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-02T00:45:32+00:00">November 2, 2026</time></div>
         <h2 class="card-title">Twiztid’s Physical Exclusive 18th LP “Monsters” Might Be MNE’s Best Release This Year (Album Review)</h2>
         <p class="card-excerpt">Here we have the physical exclusive 18th studio LP from Detroit, Michigan’s demented duo &amp; Astronomicon founders Twiztid. Consisting of Jamie Madrox &amp; Monoxide,</p>
         <span class="card-link">Read More &rarr;</span>
@@ -221,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ice-spice-flaunts-patrick-star-costume-for-halloween-party-with-young-/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/Ice-Spice-Patrick-Star-Halloween-Party-Young-Thug.jpg" alt="Ice Spice Flaunts Patrick Star Costume For Halloween Party With Young Thug" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>7 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-01T22:55:20+00:00">November 1, 2026</time></div>
         <h2 class="card-title">Ice Spice Flaunts Patrick Star Costume For Halloween Party With Young Thug</h2>
         <p class="card-excerpt">Young Thug and Ice Spice reportedly threw a Halloween party together last night, and the Bronx femcee stole the spotlight.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -231,7 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/kid-rock-says-he-used-ai-on-new-eminem-collab/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/Kid-Rock-AI-Eminem-Collab-scaled.jpg" alt="Kid Rock Says He Used AI On New Eminem Collab" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>7 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-01T22:37:18+00:00">November 1, 2026</time></div>
         <h2 class="card-title">Kid Rock Says He Used AI On New Eminem Collab</h2>
         <p class="card-excerpt">Eminem caught a lot of backlash for collaborating with his friend and MAGA supporter Kid Rock after years of criticizing Donald Trump.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -241,7 +208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/megan-thee-stallion-stuns-with-showgirl-costume-at-hottieween/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/Megan-Thee-Stallion-Showgirl-Costume-Hottieween.jpg" alt="Megan Thee Stallion Stuns With Showgirl Costume At “Hottieween”" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>7 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-01T21:45:28+00:00">November 1, 2026</time></div>
         <h2 class="card-title">Megan Thee Stallion Stuns With Showgirl Costume At “Hottieween”</h2>
         <p class="card-excerpt">At Megan Thee Stallion&#x27;s 2026 &quot;Hottieween&quot; event in Las Vegas, she performed her new track &quot;Thin Ice&quot; for the first time.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -291,22 +258,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -389,24 +340,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -427,183 +363,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -131,7 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/nolan-wells-friends-take-legal-action-against-creator-over-tiktok-defa/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/07/Nolan-Wells.jpg" alt="Nolan Wells Friends Take Legal Action Against Creator Over TikTok Defamation" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-07T18:01:00+00:00">October 7, 2026</time></div>
         <h2 class="card-title">Nolan Wells Friends Take Legal Action Against Creator Over TikTok Defamation</h2>
         <p class="card-excerpt">Warren Hudson and his friends are taking legal action against a TikTok creator who accused them of killing Nolan Wells.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -141,7 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/women-s-air-jordan-11-magic-ball-official-images-surface/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/air-jordan-11-magic-ball-space-jam-iz1800-200.webp" alt="Women’s Air Jordan 11 “Magic Ball” Official Images Surface" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-07T17:32:29+00:00">October 7, 2026</time></div>
         <h2 class="card-title">Women’s Air Jordan 11 “Magic Ball” Official Images Surface</h2>
         <p class="card-excerpt">Jordan Brand is adding a women&#x27;s Air Jordan 11 to the Space Jam 30th anniversary lineup and the official images are here.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -151,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/fivio-foreign-almost-folded-three-months-into-abstinence-journey/">
       <img src="https://townsquare.media/site/812/files/2026/10/attachment-fivio-foreign-8.jpg?format=natural" alt="Fivio Foreign Almost Folded Three Months Into Abstinence Journey" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-07T17:17:09+00:00">October 7, 2026</time></div>
         <h2 class="card-title">Fivio Foreign Almost Folded Three Months Into Abstinence Journey</h2>
         <p class="card-excerpt">realsway/Instagram</p>
         <span class="card-link">Read More &rarr;</span>
@@ -161,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/blueface-chrisean-rock-share-new-photo-to-mark-day-seven-as-the-porter/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/10/Blueface-son-Chrisean-Rock-fans-react-photograph-reunited-back-together-Nevaeh-Akira-birth-.jpg" alt="Blueface &amp; Chrisean Rock Share New Photo To Mark Day Seven As “The Porters” &amp; Fans Have PLENTY To Say" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-07T17:03:11+00:00">October 7, 2026</time></div>
         <h2 class="card-title">Blueface &amp; Chrisean Rock Share New Photo To Mark Day Seven As “The Porters” &amp; Fans Have PLENTY To Say</h2>
         <p class="card-excerpt">Blueface and Chrisean Rock have folks chattering after a photograph of the duo was shared with fans on Tuesday, October 6. The photo was shared several days aft</p>
         <span class="card-link">Read More &rarr;</span>
@@ -171,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/megan-thee-stallion-trades-houston-for-vegas-with-latest-hottieween-ev/">
       <img src="https://allhiphop.com/wp-content/uploads/2024/12/Megan-Thee-Stallion-1.jpg" alt="Megan Thee Stallion Trades Houston For Vegas With Latest Hottieween Event" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-07T17:00:00+00:00">October 7, 2026</time></div>
         <h2 class="card-title">Megan Thee Stallion Trades Houston For Vegas With Latest Hottieween Event</h2>
         <p class="card-excerpt">Megan Thee Stallion puts a circus spin on Hottieween as her Halloween party heads to Vegas with Cirque du Soleil.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -181,7 +148,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/your-first-car-teaches-lessons-that-driving-school-never-covers/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/07/cropped-AllHipHop-2.jpg" alt="Your first car teaches lessons that driving school never covers" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-07T16:46:24+00:00">October 7, 2026</time></div>
         <h2 class="card-title">Your first car teaches lessons that driving school never covers</h2>
         <p class="card-excerpt">Owning your first car brings lessons that go beyond driving safely. From handling maintenance and repair costs to spotting trouble early and preparing for the u</p>
         <span class="card-link">Read More &rarr;</span>
@@ -191,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/trippie-redd-s-home-raided-police-arrest-attempted-murder-suspect/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/2024-11-29T191635Z_292389306_MT1USATODAY24872089_RTRMADP_3_NCAA-FOOTBALL-OKLAHOMA-STATE-AT-COLORADO-scaled.jpg" alt="Trippie Redd’s Home Raided, Police Arrest Attempted Murder Suspect" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-07T16:44:14+00:00">October 7, 2026</time></div>
         <h2 class="card-title">Trippie Redd’s Home Raided, Police Arrest Attempted Murder Suspect</h2>
         <p class="card-excerpt">Police arrested Braveone Jones at Trippie Redd&#x27;s Florida home on Tuesday in connection to a September shooting.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -201,7 +168,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/official-photos-of-the-air-jordan-11-green-screen-are-here/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/air-jordan-11-green-screen-space-jam-iq5700-900-release-date.webp" alt="Official Photos Of The Air Jordan 11 “Green Screen” Are Here" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-07T16:33:00+00:00">October 7, 2026</time></div>
         <h2 class="card-title">Official Photos Of The Air Jordan 11 “Green Screen” Are Here</h2>
         <p class="card-excerpt">Official photos of the Air Jordan 11 &quot;Green Screen&quot; have arrived, and this Space Jam anniversary pair is unlike any 11 before it.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -211,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chuck-d-graffiti-pioneer-cornbread-bring-hip-hop-to-delaware-art-museu/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/11/Chuck-D.png" alt="Chuck D &amp; Graffiti Pioneer Cornbread Bring Hip-Hop To Delaware Art Museum" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-07T16:00:24+00:00">October 7, 2026</time></div>
         <h2 class="card-title">Chuck D &amp; Graffiti Pioneer Cornbread Bring Hip-Hop To Delaware Art Museum</h2>
         <p class="card-excerpt">Public Enemy’s Chuck D and Cornbread join a free Delaware Art Museum program that ties graffiti to Hip-Hop and community action.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -221,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/azealia-banks-moves-to-tel-aviv/">
       <img src="https://townsquare.media/site/812/files/2017/08/xxl-fb-image1.jpg?format=natural" alt="Azealia Banks Moves to Tel Aviv" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-07T15:51:36+00:00">October 7, 2026</time></div>
         <h2 class="card-title">Azealia Banks Moves to Tel Aviv</h2>
         <p class="card-excerpt">From 212 to 03.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -231,7 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/police-execute-search-warrant-on-trippie-redd-s-florida-home/">
       <img src="https://townsquare.media/site/812/files/2026/10/attachment-trippie-redd-balloutdadon-header.jpg?w=1200&amp;format=natural" alt="Police Execute Search Warrant on Trippie Redd&#x27;s Florida Home" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-07T15:41:05+00:00">October 7, 2026</time></div>
         <h2 class="card-title">Police Execute Search Warrant on Trippie Redd&#x27;s Florida Home</h2>
         <p class="card-excerpt">Broward Sheriff&#x27;s Office/Barry Brecheisen/Getty Images</p>
         <span class="card-link">Read More &rarr;</span>
@@ -241,7 +208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/nbc-gets-diddy-again-mogul-ordered-to-pay-almost-500k-on-heels-of-damn/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/02/Diddy-2.jpg" alt="NBC Gets Diddy Again: Mogul Ordered To Pay Almost $500K On Heels Of Damning Report" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-07T15:02:00+00:00">October 7, 2026</time></div>
         <h2 class="card-title">NBC Gets Diddy Again: Mogul Ordered To Pay Almost $500K On Heels Of Damning Report</h2>
         <p class="card-excerpt">Diddy confronts a new court debt while disputes with his counsel and claims about lavish treatment behind bars compound his troubles.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -291,22 +258,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -389,24 +340,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -427,183 +363,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

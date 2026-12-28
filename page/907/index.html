@@ -91,39 +91,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -132,7 +99,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/la-la-anthony-kiyan-s-girlfriend-angel-bradley-have-the-girlies-in-the/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/09/La-La-Anthony-Kiyan-Girlfriend-Angel-Bradley-Have-The-Girlies-In-Their-Feelings-After-Opening-Up-About-Their-Bond-WATCH.jpg" alt="La La Anthony &amp; Kiyan’s Girlfriend Angel Bradley Have The Girlies In Their Feelings After Opening Up About Their Bond (WATCH)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-26T19:38:55+00:00">September 26, 2026</time></div>
         <h2 class="card-title">La La Anthony &amp; Kiyan’s Girlfriend Angel Bradley Have The Girlies In Their Feelings After Opening Up About Their Bond (WATCH)</h2>
         <p class="card-excerpt">La La Anthony and Kiyan‘s girlfriend, Angel Bradley, have the girlies in their feelings after opening up about their bond. RELATED: Okay! La La Anthony Turns He</p>
         <span class="card-link">Read More &rarr;</span>
@@ -142,7 +109,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/nicki-minaj-urges-fans-to-vote-red-in-midterms-calls-democrats-childis/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/Nicki-Minaj-Vote-Red-Midterms-Democrats-Childish.jpg" alt="Nicki Minaj Urges Fans To “Vote Red” In Midterms, Calls Democrats “Childish”" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-26T19:31:23+00:00">September 26, 2026</time></div>
         <h2 class="card-title">Nicki Minaj Urges Fans To “Vote Red” In Midterms, Calls Democrats “Childish”</h2>
         <p class="card-excerpt">Fox News shared clips of Nicki Minaj&#x27;s upcoming interview with Lara Trump, in which she spoke on Democrats&#x27; alignment with pop culture.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -152,7 +119,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/coming-different-lil-uzi-vert-has-fans-doing-double-takes-while-poppin/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/09/Lil-Uzi-Vert-Has-Fans-Doing-Double-Takes-While-Popping-Out-For-Romantic-Date-Night-With-JT-e1790444637749.jpg" alt="Coming Different! Lil Uzi Vert Has Fans Doing Double Takes While Popping Out For Romantic Date Night With JT (PHOTO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-26T19:22:54+00:00">September 26, 2026</time></div>
         <h2 class="card-title">Coming Different! Lil Uzi Vert Has Fans Doing Double Takes While Popping Out For Romantic Date Night With JT (PHOTO)</h2>
         <p class="card-excerpt">JT and Lil Uzi Vert stepped out for a romantic date night, but chileeee, their quality time isn’t the only thing that has fans talking. A new photo of the coupl</p>
         <span class="card-link">Read More &rarr;</span>
@@ -162,7 +129,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/carrot-top-is-communicating-with-family-doing-better/">
       <img src="https://imagez.tmz.com/image/ba/16by9/2026/09/26/ba76d3e8cc28420cb1a34d047c11abc2_xl.jpg" alt="Carrot Top Is Communicating With Family, Doing Better" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-26T19:14:11+00:00">September 26, 2026</time></div>
         <h2 class="card-title">Carrot Top Is Communicating With Family, Doing Better</h2>
         <p class="card-excerpt">Carrot Top is making some strides in his recovery and reaching back out to loved ones...TMZ has learned. A source close to the comedian tells TMZ...Carrot is no</p>
         <span class="card-link">Read More &rarr;</span>
@@ -172,7 +139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/bloodhound-q50-laid-to-rest-rumors-of-bloodhound-affiliate-s-murder-su/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/BloodHound-Q50-Laid-To-Rest-Rumors-BloodHound-Affiliate-Murder.jpg" alt="BloodHound Q50 Laid To Rest, Rumors Of BloodHound Affiliate’s Murder Surge" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-26T19:03:36+00:00">September 26, 2026</time></div>
         <h2 class="card-title">BloodHound Q50 Laid To Rest, Rumors Of BloodHound Affiliate’s Murder Surge</h2>
         <p class="card-excerpt">BloodHound Q50 was murdered in Chicago two weeks ago, and rumors continue to swirl around his death, his affiliates, and his alleged foes.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -182,7 +149,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-diddy-lawyers-aim-to-keep-all-case-files-until-bills-are-pai/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/05/Diddy-7.png" alt="EXCLUSIVE: Diddy Lawyers Aim To Keep All Case Files Until Bills Are Paid As Legal Nightmare Ensues" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-26T19:02:21+00:00">September 26, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Diddy Lawyers Aim To Keep All Case Files Until Bills Are Paid As Legal Nightmare Ensues</h2>
         <p class="card-excerpt">Sher Tremonte formally moves to exit Diddy&#x27;s Lil Rod case and asks the court to freeze his files until fees are paid.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -192,7 +159,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/stars-and-their-stacks-for-national-pancake-day/">
       <img src="https://imagez.tmz.com/image/01/16by9/2026/09/21/01a8d035015e45f08b872d2f6fdc1630_xl.jpg" alt="Stars and Their Stacks for National Pancake Day!" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-26T19:00:43+00:00">September 26, 2026</time></div>
         <h2 class="card-title">Stars and Their Stacks for National Pancake Day!</h2>
         <p class="card-excerpt">Get your syrup ready because it&#x27;s National Pancake Day...and this one&#x27;s extra sweet because we&#x27;re celebrating with celebs! As you can see, Chrishell Stause and</p>
         <span class="card-link">Read More &rarr;</span>
@@ -202,7 +169,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/kaia-gerber-seen-at-hollywood-hills-home-after-brother-presley-s-death/">
       <img src="https://imagez.tmz.com/image/a8/16by9/2026/09/26/a8178d629bc74f10a95a7d731c6e3674_xl.jpg" alt="Kaia Gerber Seen at Hollywood Hills Home After Brother Presley&#x27;s Death Certificate Released" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-26T18:23:52+00:00">September 26, 2026</time></div>
         <h2 class="card-title">Kaia Gerber Seen at Hollywood Hills Home After Brother Presley&#x27;s Death Certificate Released</h2>
         <p class="card-excerpt">Kaia Gerber is leaning on her friends for support after her late brother Presley Gerber&#x27;s death certificate was released...as a new pic shows her hanging out wi</p>
         <span class="card-link">Read More &rarr;</span>
@@ -212,7 +179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/kanye-west-surprises-fans-at-usher-chris-brown-s-tour/">
       <img src="https://imagez.tmz.com/image/ef/16by9/2026/09/26/ef243ef83cfd4b44991e1913da544e4a_xl.png" alt="Kanye West Surprises Fans at Usher &amp; Chris Brown&#x27;s Tour" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-26T18:11:54+00:00">September 26, 2026</time></div>
         <h2 class="card-title">Kanye West Surprises Fans at Usher &amp; Chris Brown&#x27;s Tour</h2>
         <p class="card-excerpt">Kanye West gave fans one hell of a surprise Friday night...popping up during Usher and Chris Brown&#x27;s tour at their first night in Los Angeles. Check out the vid</p>
         <span class="card-link">Read More &rarr;</span>
@@ -222,7 +189,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/blueface-accused-of-tanking-christian-rock-s-ppv-boxing-debut-it-could/">
       <img src="https://allhiphop.com/wp-content/uploads/2023/10/Blueface-Chrisean-Rock.png" alt="Blueface Accused Of Tanking Christian Rock’s PPV Boxing Debut &amp; It Could Cost Him Millions" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-26T18:02:00+00:00">September 26, 2026</time></div>
         <h2 class="card-title">Blueface Accused Of Tanking Christian Rock’s PPV Boxing Debut &amp; It Could Cost Him Millions</h2>
         <p class="card-excerpt">Blueface faces federal copyright charges after livestreaming Chrisean Rock&#x27;s $29.99 professional boxing debut to thousands of viewers for free.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -232,7 +199,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ynw-melly-scoops-lil-durk-s-winning-attorney-as-lawyer-blasts-his-trea/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/01/YNW-Melly.jpg" alt="YNW Melly Scoops Lil Durk’s Winning Attorney As Lawyer Blasts His Treatment" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-26T17:34:02+00:00">September 26, 2026</time></div>
         <h2 class="card-title">YNW Melly Scoops Lil Durk’s Winning Attorney As Lawyer Blasts His Treatment</h2>
         <p class="card-excerpt">Lawyer Drew Findling entered YNW Melly’s looming Florida courtroom battle questioning years of confinement before prosecutors get another chance at conviction.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -242,7 +209,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-mexica-mafia-hitman-ramon-mundo-mendoza-on-seeing-inmate-rap/">
       <img src="https://www.vladtv.com/images/size_fs/video-316112.jpg?ver=1790363227" alt="EXCLUSIVE: Mexica Mafia Hitman Ramon &quot;Mundo&quot; Mendoza on Seeing Inmate Raped 1st Day in Juvenile Hall" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-26T17:30:00+00:00">September 26, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Mexica Mafia Hitman Ramon &quot;Mundo&quot; Mendoza on Seeing Inmate Raped 1st Day in Juvenile Hall</h2>
         <p class="card-excerpt">In this VladTV interview, Ramon “Mundo” Mendoza—also known as “Machine Gun Mundo”—reflects on his path from Boyle Heights altar boy to Mexican Mafia member afte</p>
         <span class="card-link">Read More &rarr;</span>
@@ -285,22 +252,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -383,24 +334,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -421,183 +357,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../app.js?v=fc005808" defer></script>
 </body>
 </html>

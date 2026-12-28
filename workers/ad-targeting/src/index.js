@@ -1,19 +1,15 @@
 // UNO Ent -- ad rail targeting Worker
 //
-// Sits in front of unoent.com (Route: unoent.com/*). For every HTML
-// response, it looks at each ad slot marked with a data-campaign
-// attribute in the ad rail and decides, per visitor and per request,
-// whether that campaign is allowed to show:
+// Sits in front of unoent.com (Route: unoent.com/*).
 //
-//   1. Flight window   -- campaign.startDate / campaign.endDate (KV config)
-//   2. Geo targeting    -- campaign.countries (KV config, null = everywhere)
-//   3. Frequency cap    -- campaign.cap impressions per campaign.capWindowHours,
-//                          tracked per visitor via a first-party cookie
-//
-// If a campaign fails any of those checks, its slot is swapped for the
-// "Your Ad Here" house placeholder (same creative dimensions) instead of
-// just vanishing -- keeps the rail looking intentional and doubles as a
-// sales pitch. Everything else on the page passes through untouched.
+// Architecture (edge-cacheable HTML):
+//   - Normal HTML/CSS/JS/image requests pass straight through to the origin
+//     WITHOUT setting Cache-Control: private, no-store or Set-Cookie, so
+//     Cloudflare's edge cache, browser cache, and bfcache all work normally.
+//   - Dynamic targeting (flight window, geo, per-visitor frequency cap) is
+//     served from a single lightweight JSON endpoint: GET /api/ad-config.
+//     app.js fetches it on pages with [data-campaign] slots and swaps any
+//     ineligible placement for the matching house placeholder.
 //
 // Campaign rules live in KV (binding: AD_CAMPAIGNS, key: "campaigns") so
 // flight dates / geo / caps can be changed from the Cloudflare dashboard
@@ -23,6 +19,7 @@
 
 const COOKIE_NAME = "uno_ad_freq";
 const COOKIE_MAX_AGE = 60 * 60 * 24 * 30; // 30 days -- window resets itself per-campaign
+const AD_CONFIG_PATH = "/api/ad-config";
 
 // Placeholder creative + real dimensions for each known ad slot. This is
 // physical-layout metadata (which image, what size), not a business rule,
@@ -96,8 +93,7 @@ async function loadCampaignConfig(env) {
   }
 }
 
-// Decide eligibility for every known slot up front (before the HTML
-// stream starts), so the HTMLRewriter handlers below are pure lookups.
+// Decide eligibility for every known slot up front.
 function evaluateCampaigns(config, freqState, country) {
   const now = Date.now();
   const decisions = {}; // slug -> { eligible: bool, newFreq: {c, t} | undefined }
@@ -150,18 +146,6 @@ function evaluateCampaigns(config, freqState, country) {
   return decisions;
 }
 
-class CampaignSlotHandler {
-  constructor(slug, decision) {
-    this.slug = slug;
-    this.decision = decision;
-  }
-  element(element) {
-    if (this.decision.eligible) return; // leave the real ad alone
-    const html = placeholderHtml(this.slug);
-    if (html) element.setInnerContent(html, { html: true });
-  }
-}
-
 function buildCookieValue(freqState, decisions) {
   const next = { ...freqState };
   for (const slug of Object.keys(decisions)) {
@@ -170,14 +154,25 @@ function buildCookieValue(freqState, decisions) {
   return encodeURIComponent(JSON.stringify(next));
 }
 
+function buildAdConfigPayload(decisions) {
+  const campaigns = {};
+  for (const slug of Object.keys(decisions)) {
+    const d = decisions[slug];
+    campaigns[slug] = d.eligible
+      ? { eligible: true }
+      : { eligible: false, placeholderHtml: placeholderHtml(slug) };
+  }
+  return { campaigns };
+}
+
 export default {
   async fetch(request, env, ctx) {
-    const response = await fetch(request);
+    const url = new URL(request.url);
 
-    const contentType = response.headers.get("Content-Type") || "";
-    if (!contentType.includes("text/html")) {
-      // Not a page -- images, CSS, JSON, etc. pass through untouched.
-      return response;
+    // All HTML pages and static assets pass straight through untouched so
+    // Cloudflare edge caching, browser caching, and bfcache stay enabled.
+    if (url.pathname !== AD_CONFIG_PATH) {
+      return fetch(request);
     }
 
     let config = {};
@@ -190,27 +185,23 @@ export default {
     const freqState = readFrequencyState(request);
     const country = request.cf && request.cf.country;
     const decisions = evaluateCampaigns(config, freqState, country);
+    const payload = buildAdConfigPayload(decisions);
 
-    let rewriter = new HTMLRewriter();
-    for (const slug of Object.keys(decisions)) {
-      rewriter = rewriter.on(
-        `[data-campaign="${slug}"]`,
-        new CampaignSlotHandler(slug, decisions[slug])
-      );
-    }
+    const cookieFlags = [
+      `${COOKIE_NAME}=${buildCookieValue(freqState, decisions)}`,
+      "Path=/",
+      `Max-Age=${COOKIE_MAX_AGE}`,
+      "SameSite=Lax",
+    ];
+    if (url.protocol === "https:") cookieFlags.push("Secure");
 
-    const transformed = rewriter.transform(response);
-
-    // Rebuild the response so we can attach the updated frequency cookie
-    // and make sure this personalized page is never cached (by the
-    // browser or by Cloudflare's edge) and served to a different visitor.
-    const out = new Response(transformed.body, transformed);
-    out.headers.set("Cache-Control", "private, no-store");
-    out.headers.append(
-      "Set-Cookie",
-      `${COOKIE_NAME}=${buildCookieValue(freqState, decisions)}; Path=/; Max-Age=${COOKIE_MAX_AGE}; SameSite=Lax`
-    );
-
-    return out;
+    return new Response(JSON.stringify(payload), {
+      status: 200,
+      headers: {
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "private, no-store",
+        "Set-Cookie": cookieFlags.join("; "),
+      },
+    });
   },
 };

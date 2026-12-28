@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -131,7 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/panthers-sign-qb-kyle-trask-waive-two-players/">
       <img src="https://s.yimg.com/lo/mysterio/api/6d33912929ec97665c9403aac63bd383fac0b3199e9568f14559deca281a04a6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fb983c97055eb19f942fd36ee5b861d45" alt="Panthers sign QB Kyle Trask, waive two players" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>20 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-09T13:32:03+00:00">August 9, 2026</time></div>
         <h2 class="card-title">Panthers sign QB Kyle Trask, waive two players</h2>
         <p class="card-excerpt">Quarterback Kyle Trask officially joined the Panthers on Sunday.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -141,7 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/what-nfl-greats-said-backstage-after-roger-craig-s-dementia-revelation/">
       <img src="https://s.yimg.com/lo/mysterio/api/97291ccf0f899eb72c1f8b9c717172438c1db03abbabb06bebeabf2357e1ef82/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F768d1a45e8faef778eb5517cad6482f2" alt="What NFL greats said backstage after Roger Craig&#x27;s dementia revelation | Exclusive" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>20 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-09T11:31:16+00:00">August 9, 2026</time></div>
         <h2 class="card-title">What NFL greats said backstage after Roger Craig&#x27;s dementia revelation | Exclusive</h2>
         <p class="card-excerpt">USA TODAY Sports columnist Jarrett Bell had a backstage pass during the Pro Football Hall of Fame induction ceremony. Here&#x27;s what he saw and heard.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -151,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/speedy-rookie-brenen-thompson-could-help-shift-chargers-offense-into-o/">
       <img src="https://s.yimg.com/lo/mysterio/api/1c549c7ebff67e4b66d88ec57226d0e3c057a3927aef3240293124e2d6415670/lightyear_networkapi/resizefill_w840_h560%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fla_times_articles_853%2F1145a4f3b2a1e8c2110a3dc48da24d1f" alt="Speedy rookie Brenen Thompson could help shift Chargers offense into overdrive" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>20 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-09T11:15:00+00:00">August 9, 2026</time></div>
         <h2 class="card-title">Speedy rookie Brenen Thompson could help shift Chargers offense into overdrive</h2>
         <p class="card-excerpt">Rookie Brenen Thompson has impressed coaches and teammates so far with his raw speed. He could play a prominent role in Mike McDaniel&#x27;s new offensive scheme.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -161,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/kyle-shanahan-feels-better-will-coach-preseason-opener/">
       <img src="https://s.yimg.com/lo/mysterio/api/b228aed1b1b71e7763a8ca4ed18978ef59a48af3a86a1d741c3b58dd7f637236/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fe19d227f2c922a31dc50cf11555ec63a" alt="Kyle Shanahan feels better, will coach preseason opener" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>20 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-09T09:48:07+00:00">August 9, 2026</time></div>
         <h2 class="card-title">Kyle Shanahan feels better, will coach preseason opener</h2>
         <p class="card-excerpt">The 49ers&#x27; coach is making progress in his recovery from a car accident.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -171,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/are-there-nfl-games-today-what-to-know-about-preseason-week-1-schedule/">
       <img src="https://s.yimg.com/lo/mysterio/api/2928c2b03785d64bb6922dc7695cbbb14a5881c962152b881eaa73a4b40844bc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fcd2eed1207c291881212f64617480957" alt="Are there NFL games today? What to know about preseason Week 1 schedule" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>20 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-09T09:30:52+00:00">August 9, 2026</time></div>
         <h2 class="card-title">Are there NFL games today? What to know about preseason Week 1 schedule</h2>
         <p class="card-excerpt">There will only be a couple more Sundays without football before the 2026 NFL season begins. Here&#x27;s what to know about the preseason schedule.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -181,7 +148,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ufc-fight-night-284-quillan-salkilld-full-post-fight-interview/">
       <img src="https://s.yimg.com/lo/mysterio/api/519b383e2cbdf76b7c407ae034fb322c321fbfe40c40b4edb5bd56e34ded7600/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fcf-images.us-east-1.prod.boltdns.net%2Fv1%2Fjit%2F6415665815001%2Ff7033606-ad06-4065-b127-a8fd7c409372%2Fmain%2F1280x720%2F8m11s637ms%2Fmatch%2Fimage.jpg" alt="UFC Fight Night 284: Quillan Salkilld full post-fight interview" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>20 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-09T07:53:53+00:00">August 9, 2026</time></div>
         <h2 class="card-title">UFC Fight Night 284: Quillan Salkilld full post-fight interview</h2>
         <p class="card-excerpt">UFC Fight Night 284 winner Quillan Salkilld talks to reporters post-fight after his first-round submission of Mateusz Gamrot in Las Vegas.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -191,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ufc-vegas-120-main-event-highlights-quillan-salkilld-taps-out-mateusz-/">
       <img src="https://s.yimg.com/lo/mysterio/api/43e8526ad262749e08046cfa4f82a4d143e2904c503619cf7ad98c42176f211d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmmaweekly.com%2Fa3d07eea772e574ef3949b1a9a7bc704" alt="UFC Vegas 120 main event highlights: Quillan Salkilld taps out Mateusz Gamrot" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>20 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-09T07:18:49+00:00">August 9, 2026</time></div>
         <h2 class="card-title">UFC Vegas 120 main event highlights: Quillan Salkilld taps out Mateusz Gamrot</h2>
         <p class="card-excerpt">Quillan Salkilld extended his winning streak to 13 consecutive fights on Saturday. The Australian defeated Mateusz Gamrot in the UFC Vegas 120 main event via su</p>
         <span class="card-link">Read More &rarr;</span>
@@ -201,7 +168,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ufc-vegas-120-bonuses-are-revealed/">
       <img src="https://s.yimg.com/lo/mysterio/api/e00b69a1c9c01a4fcde23a0ec19da99e8d6a540dde71e483c8474ca49a94cad3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Fc758bd005963e35314c68711b23ca7bc" alt="UFC Vegas 120 Bonuses Are Revealed" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>20 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-09T06:10:22+00:00">August 9, 2026</time></div>
         <h2 class="card-title">UFC Vegas 120 Bonuses Are Revealed</h2>
         <p class="card-excerpt">Following the UFC Vegas 120 card on Saturday night at Meta Apex in Las Vegas, we learned which fighters took home the post-fight bonuses. Check out all of the b</p>
         <span class="card-link">Read More &rarr;</span>
@@ -211,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/kyle-shanahan-has-no-concern-about-nick-bosa-s-missed-practice-time-fo/">
       <img src="https://s.yimg.com/lo/mysterio/api/1bc660b3cbb90cb01e38dab029866b1861c062be056dcfe016738e7e27ef0860/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fa1e9b56b6d2207585464a3b101d37901" alt="Kyle Shanahan has no concern about Nick Bosa&#x27;s missed practice time for soreness" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>20 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-09T04:07:23+00:00">August 9, 2026</time></div>
         <h2 class="card-title">Kyle Shanahan has no concern about Nick Bosa&#x27;s missed practice time for soreness</h2>
         <p class="card-excerpt">49ers defensive end Nick Bosa, who missed most of last season with a torn ACL, has been absent from practice recently due to soreness.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -221,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ufc-fight-night-284-best-photos-from-las-vegas/">
       <img src="https://s.yimg.com/lo/mysterio/api/56c2c7173814fe641d40d83979584007eaa4f8cef5f8771227f3d43ae1603c7e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmma_junkie_usa_today_articles_344%2Ffc82ae4c03db3e48545c78720ed644ac" alt="UFC Fight Night 284: Best photos from Las Vegas" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>20 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-08T23:46:35+00:00">August 8, 2026</time></div>
         <h2 class="card-title">UFC Fight Night 284: Best photos from Las Vegas</h2>
         <p class="card-excerpt"></p>
         <span class="card-link">Read More &rarr;</span>
@@ -231,7 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/report-panthers-are-expected-to-sign-qb-kyle-trask/">
       <img src="https://s.yimg.com/lo/mysterio/api/0d05aa93d3c537c174bb609faf888534634138e0184421ca3842dd4723b134c3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F0c466874c42ba127e2976600e003d1c4" alt="Report: Panthers are expected to sign QB Kyle Trask" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>20 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-08T21:52:52+00:00">August 8, 2026</time></div>
         <h2 class="card-title">Report: Panthers are expected to sign QB Kyle Trask</h2>
         <p class="card-excerpt">Panthers quarterback Haynes King injured his hamstring in the Hall of Fame Game this week and they are set to add another quarterback to the roster for the comi</p>
         <span class="card-link">Read More &rarr;</span>
@@ -241,7 +208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/broncos-put-dl-matt-henningsen-on-ir-release-db-sam-webb/">
       <img src="https://s.yimg.com/lo/mysterio/api/7678d7e7b24de5a5d0a218e0ceed058cf3ef9260aed6bfa6439adbb1d488c6c0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fab480d367d9d2e90af18ee450e8b5418" alt="Broncos put DL Matt Henningsen on IR, release DB Sam Webb" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>20 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-08T21:41:06+00:00">August 8, 2026</time></div>
         <h2 class="card-title">Broncos put DL Matt Henningsen on IR, release DB Sam Webb</h2>
         <p class="card-excerpt">Broncos defensive lineman Matt Henningsen tore his Achilles at practice this week and the team officially brought his season to an end on Saturday.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -291,22 +258,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -389,24 +340,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -427,183 +363,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

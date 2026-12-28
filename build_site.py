@@ -419,30 +419,10 @@ def disqus_html(page_url: str, page_identifier: str) -> str:
 <div class="comments-wrap">
   <h2 class="comments-heading">Comments</h2>
   <div id="disqus-loader">
-    <button type="button" class="comments-load-btn" id="disqus-load-btn">Show Comments</button>
+    <button type="button" class="comments-load-btn" id="disqus-load-btn" data-disqus-url="{escape(page_url)}" data-disqus-id="{escape(page_identifier)}" data-disqus-shortname="{DISQUS_SHORTNAME}">Show Comments</button>
     <p class="comments-load-note">Comments are hosted by Disqus and only load once you click above.</p>
   </div>
   <div id="disqus_thread" style="display:none;"></div>
-  <script>
-    (function() {{
-      var btn = document.getElementById('disqus-load-btn');
-      var loader = document.getElementById('disqus-loader');
-      var thread = document.getElementById('disqus_thread');
-      if (!btn) return;
-      btn.addEventListener('click', function() {{
-        thread.style.display = '';
-        loader.style.display = 'none';
-        window.disqus_config = function () {{
-          this.page.url = "{page_url}";
-          this.page.identifier = "{page_identifier}";
-        }};
-        var d = document, s = d.createElement('script');
-        s.src = 'https://{DISQUS_SHORTNAME}.disqus.com/embed.js';
-        s.setAttribute('data-timestamp', +new Date());
-        (d.head || d.body).appendChild(s);
-      }}, {{ once: true }});
-    }})();
-  </script>
   <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
 </div>"""
 
@@ -1413,82 +1393,180 @@ def header_html(prefix: str, active: str = None) -> str:
       </svg>
     </button>
   </nav>
-</header>
-<script>
-(function() {{
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {{
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {{
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    }});
-  }}
-  applyLabel();
-  btns.forEach(function(btn) {{
-    btn.addEventListener('click', function() {{
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {{
-        document.documentElement.removeAttribute('data-theme');
-        try {{ localStorage.setItem('uno_theme', 'dark'); }} catch (e) {{}}
-      }} else {{
-        document.documentElement.setAttribute('data-theme', 'light');
-        try {{ localStorage.setItem('uno_theme', 'light'); }} catch (e) {{}}
-      }}
-      applyLabel();
-    }});
-  }});
-}})();
-</script>"""
+</header>"""
 
 
 def cookie_banner_html(prefix: str) -> str:
     """Cookie notice. Dismissal is remembered in localStorage so it only
     shows once per browser; wrapped in try/except since some browsers block
     storage access entirely (e.g. private mode) and that shouldn't ever
-    break the page."""
-    return f"""
+    break the page. Behavior lives in shared /app.js."""
+    return """
 <div id="uno-cookie-banner" class="cookie-banner" hidden>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
-</div>
-<script>
-(function() {{
-  try {{
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {{
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }}
-  }} catch (e) {{}}
-}})();
-function unoCookieConsent() {{
-  try {{ localStorage.setItem('uno_cookie_notice_seen', '1'); }} catch (e) {{}}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}}
-</script>"""
+</div>"""
 
 
+KLAVIYO_COMPANY_ID = "W6wbWE"
+KLAVIYO_LIST_ID = "WNfXVh"
 
-SEARCH_SUGGEST_JS = """
-(function () {
+# Shared client-side bundle written to /app.js?v=<hash> and loaded once per
+# page with `defer` from footer_html(). Keeps ~13 KB of duplicated inline
+# scripts out of all 23,000+ generated HTML files and enables browser caching.
+APP_JS = (
+    r"""(function () {
   var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
+
+  function escapeHtml(s) {
+    return (s || "").replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  // 1. Light/dark theme toggle (syncs desktop + mobile buttons)
+  var themeBtns = document.querySelectorAll(".theme-toggle-btn");
+  if (themeBtns.length) {
+    function applyThemeLabel() {
+      var isLight = document.documentElement.getAttribute("data-theme") === "light";
+      var label = isLight ? "Switch to dark mode" : "Switch to light mode";
+      themeBtns.forEach(function (btn) {
+        btn.setAttribute("aria-label", label);
+        btn.setAttribute("title", label);
+      });
+    }
+    applyThemeLabel();
+    themeBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var isLight = document.documentElement.getAttribute("data-theme") === "light";
+        if (isLight) {
+          document.documentElement.removeAttribute("data-theme");
+          try { localStorage.setItem("uno_theme", "dark"); } catch (e) {}
+        } else {
+          document.documentElement.setAttribute("data-theme", "light");
+          try { localStorage.setItem("uno_theme", "light"); } catch (e) {}
+        }
+        applyThemeLabel();
+      });
+    });
+  }
+
+  // 2. Relative timestamps (keeps static HTML free of drifting build-time labels)
+  function formatRelativeTime(iso) {
+    var then = Date.parse(iso);
+    if (isNaN(then)) return "";
+    var diffHours = (Date.now() - then) / 3600000;
+    if (diffHours < 1) return "just now";
+    if (diffHours < 24) {
+      var h = Math.floor(diffHours);
+      return h + " hour" + (h !== 1 ? "s" : "") + " ago";
+    }
+    var days = Math.floor(diffHours / 24);
+    if (days < 7) return days + " day" + (days !== 1 ? "s" : "") + " ago";
+    var weeks = Math.floor(days / 7);
+    return weeks + " week" + (weeks !== 1 ? "s" : "") + " ago";
+  }
+  document.querySelectorAll("time.rel-time[datetime]").forEach(function (el) {
+    var label = formatRelativeTime(el.getAttribute("datetime"));
+    if (!label) return;
+    var prefix = el.getAttribute("data-prefix") || "";
+    el.textContent = prefix + label;
+  });
+
+  // 3. Cookie notice banner
+  window.unoCookieConsent = function () {
+    try { localStorage.setItem("uno_cookie_notice_seen", "1"); } catch (e) {}
+    var b = document.getElementById("uno-cookie-banner");
+    if (b) b.hidden = true;
+  };
+  var cookieBtn = document.getElementById("uno-cookie-consent-btn");
+  if (cookieBtn) cookieBtn.addEventListener("click", window.unoCookieConsent);
+  try {
+    if (!localStorage.getItem("uno_cookie_notice_seen")) {
+      var cb = document.getElementById("uno-cookie-banner");
+      if (cb) cb.hidden = false;
+    }
+  } catch (e) {}
+
+  // 4. Ad rail flip rotator (respects prefers-reduced-motion)
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduceMotion) {
+    document.querySelectorAll(".ad-slot-flip").forEach(function (rail) {
+      var frames = rail.querySelectorAll(".ad-flip-frame");
+      if (frames.length < 2) return;
+      var i = 0;
+      function tick() {
+        frames[i].classList.remove("is-visible");
+        i = (i + 1) % frames.length;
+        frames[i].classList.add("is-visible");
+        setTimeout(tick, 2000 + Math.random() * 3000);
+      }
+      setTimeout(tick, 2000 + Math.random() * 3000);
+    });
+  }
+
+  // 5. Client-side ad campaign targeting (keeps HTML edge- & browser-cacheable)
+  var campaignSlots = document.querySelectorAll("[data-campaign]");
+  if (campaignSlots.length) {
+    fetch("/api/ad-config", { credentials: "same-origin" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (!data || !data.campaigns) return;
+        campaignSlots.forEach(function (el) {
+          var slug = el.getAttribute("data-campaign");
+          var decision = data.campaigns[slug];
+          if (decision && decision.eligible === false && decision.placeholderHtml) {
+            el.innerHTML = decision.placeholderHtml;
+          }
+        });
+      })
+      .catch(function () {
+        // Fail open: keep rendered placements if /api/ad-config is unreachable.
+      });
+  }
+
+  // 6. Disqus click-to-load (article pages only)
+  var disqusBtn = document.getElementById("disqus-load-btn");
+  if (disqusBtn) {
+    disqusBtn.addEventListener("click", function () {
+      var loader = document.getElementById("disqus-loader");
+      var thread = document.getElementById("disqus_thread");
+      var pageUrl = disqusBtn.getAttribute("data-disqus-url");
+      var pageId = disqusBtn.getAttribute("data-disqus-id");
+      var shortname = disqusBtn.getAttribute("data-disqus-shortname") || "unoent";
+      if (thread) thread.style.display = "";
+      if (loader) loader.style.display = "none";
+      window.disqus_config = function () {
+        this.page.url = pageUrl;
+        this.page.identifier = pageId;
+      };
+      var d = document, s = d.createElement("script");
+      s.src = "https://" + shortname + ".disqus.com/embed.js";
+      s.setAttribute("data-timestamp", +new Date());
+      (d.head || d.body).appendChild(s);
+    }, { once: true });
+  }
+
+  // 7. Live search suggestions (loads lightweight /search-recent.json instead of full 10 MB index)
   var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function loadRecentIndex() {
+    if (!indexPromise) {
+      indexPromise = fetch("/search-recent.json").then(function (r) { return r.json(); });
+    }
+    return indexPromise;
+  }
   function scoreArticle(a, tokens) {
     var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
+    for (var i = 0; i < tokens.length; i++) {
+      var t = tokens[i];
+      if (!t) continue;
+      if (title.indexOf(t) !== -1) s += 3;
+      if (excerpt.indexOf(t) !== -1) s += 1;
+      if (source.indexOf(t) !== -1) s += 1;
+    }
     return s;
   }
   document.querySelectorAll(".search-bar").forEach(function (bar) {
@@ -1512,7 +1590,9 @@ SEARCH_SUGGEST_JS = """
       }
     }
     var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
+    panel.className = "search-suggest";
+    panel.hidden = true;
+    bar.appendChild(panel);
     var debounceTimer = null, activeIndex = -1;
     function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
     function highlight(items) {
@@ -1521,19 +1601,31 @@ SEARCH_SUGGEST_JS = """
     }
     function renderSuggestions(items, q) {
       activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
+      if (!items.length) {
+        panel.innerHTML = '<div class="search-suggest-empty">No recent matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div><a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">Search full archive for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
+        panel.hidden = false;
+        return;
+      }
       panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
+        var thumb = a.thumbnail
+          ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy" decoding="async">'
+          : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" decoding="async" class="search-suggest-fallback">';
         var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
+        return '<a href="/articles/' + encodeURIComponent(a.slug) + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
       }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
       panel.hidden = false;
     }
     function runQuery(q) {
-      loadIndex().then(function (data) {
+      loadRecentIndex().then(function (data) {
         var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
+        for (var i = 0; i < data.length; i++) {
+          var s = scoreArticle(data[i], tokens);
+          if (s > 0) scored.push([s, data[i]]);
+        }
+        scored.sort(function (a, b) {
+          if (b[0] !== a[0]) return b[0] - a[0];
+          return new Date(b[1].date) - new Date(a[1].date);
+        });
         renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
       }).catch(function () { closePanel(); });
     }
@@ -1554,123 +1646,105 @@ SEARCH_SUGGEST_JS = """
     input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
     document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
   });
-})();
-"""
 
-
-KLAVIYO_COMPANY_ID = "W6wbWE"
-KLAVIYO_LIST_ID = "WNfXVh"
-
-# Vanilla JS, no dependency on Klaviyo's onsite embed script -- POSTs
-# straight to Klaviyo's public Create Client Subscription endpoint
-# (https://developers.klaviyo.com/en/reference/create_client_subscription).
-# Public API key + list ID are safe to ship client-side by design (that's
-# the whole point of the /client/ endpoints). Shared by every
-# .klaviyo-signup-form on the page -- footer bar and homepage inline module
-# both use it, since footer_html() (which loads this script) renders on
-# every page.
-KLAVIYO_SIGNUP_JS = f"""
-(function() {{
-  var COMPANY_ID = "{KLAVIYO_COMPANY_ID}";
-  var LIST_ID = "{KLAVIYO_LIST_ID}";
-  function isValidEmail(email) {{ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }}
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {{
+  // 8. Klaviyo newsletter signup forms & first-visit popup
+  var COMPANY_ID = "__KLAVIYO_COMPANY_ID__";
+  var LIST_ID = "__KLAVIYO_LIST_ID__";
+  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
+  document.querySelectorAll(".klaviyo-signup-form").forEach(function (form) {
     if (form.dataset.klaviyoBound) return;
     form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {{
+    form.addEventListener("submit", function (e) {
       e.preventDefault();
       var status = form.querySelector(".klaviyo-signup-status");
       var btn = form.querySelector(".klaviyo-signup-btn");
       var emailInput = form.querySelector(".klaviyo-signup-input");
       var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {{
+      if (!isValidEmail(email)) {
         status.textContent = "Enter a valid email address.";
         status.className = "klaviyo-signup-status is-error";
         return;
-      }}
+      }
       btn.disabled = true;
       var originalLabel = btn.textContent;
       btn.textContent = "Signing up\u2026";
       status.textContent = "";
       status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {{
+      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
         method: "POST",
-        headers: {{
+        headers: {
           "Content-Type": "application/json",
           "Accept": "application/json",
           "revision": "2024-10-15"
-        }},
-        body: JSON.stringify({{
-          data: {{
+        },
+        body: JSON.stringify({
+          data: {
             type: "subscription",
-            attributes: {{
+            attributes: {
               custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {{
-                data: {{
+              profile: {
+                data: {
                   type: "profile",
-                  attributes: {{ email: email }}
-                }}
-              }}
-            }},
-            relationships: {{
-              list: {{ data: {{ type: "list", id: LIST_ID }} }}
-            }}
-          }}
-        }})
-      }}).then(function(res) {{
+                  attributes: { email: email }
+                }
+              }
+            },
+            relationships: {
+              list: { data: { type: "list", id: LIST_ID } }
+            }
+          }
+        })
+      }).then(function (res) {
         btn.disabled = false;
         btn.textContent = originalLabel;
-        if (res.ok) {{
+        if (res.ok) {
           form.reset();
           status.textContent = "You're in! Check your inbox to confirm.";
           status.className = "klaviyo-signup-status is-success";
-          try {{ localStorage.setItem("uno_klaviyo_popup_seen", "1"); }} catch (e) {{}}
-          if (form.getAttribute("data-variant") === "popup") {{
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }}
-        }} else {{
+          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
+          if (form.getAttribute("data-variant") === "popup" && window.unoKlaviyoPopupClose) {
+            setTimeout(window.unoKlaviyoPopupClose, 1400);
+          }
+        } else {
           status.textContent = "Something went wrong. Please try again.";
           status.className = "klaviyo-signup-status is-error";
-        }}
-      }}).catch(function() {{
+        }
+      }).catch(function () {
         btn.disabled = false;
         btn.textContent = originalLabel;
         status.textContent = "Something went wrong. Please try again.";
         status.className = "klaviyo-signup-status is-error";
-      }});
-    }});
-  }});
+      });
+    });
+  });
 
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
   var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {{
-    window.unoKlaviyoPopupClose = function() {{
+  if (popup) {
+    window.unoKlaviyoPopupClose = function () {
       popup.hidden = true;
       document.documentElement.style.overflow = "";
-      try {{ localStorage.setItem("uno_klaviyo_popup_seen", "1"); }} catch (e) {{}}
-    }};
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {{
+      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
+    };
+    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function (el) {
       el.addEventListener("click", window.unoKlaviyoPopupClose);
-    }});
-    document.addEventListener("keydown", function(e) {{
+    });
+    document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    }});
-    try {{
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {{
-        setTimeout(function() {{
+    });
+    try {
+      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
+        setTimeout(function () {
           popup.hidden = false;
           document.documentElement.style.overflow = "hidden";
-        }}, 4500);
-      }}
-    }} catch (e) {{}}
-  }}
-}})();
+        }, 4500);
+      }
+    } catch (e) {}
+  }
+})();
 """
+    .replace("__KLAVIYO_COMPANY_ID__", KLAVIYO_COMPANY_ID)
+    .replace("__KLAVIYO_LIST_ID__", KLAVIYO_LIST_ID)
+)
 
 
 _KLAVIYO_MAIL_ICON = '''<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Z" stroke="#fff" stroke-width="1.6"/><path d="M4 6.5 12 13l8-6.5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>'''
@@ -1779,8 +1853,7 @@ def footer_html(prefix: str) -> str:
 </footer>
 {cookie_banner_html(prefix)}
 {klaviyo_popup_html()}
-<script>{SEARCH_SUGGEST_JS}</script>
-<script>{KLAVIYO_SIGNUP_JS}</script>"""
+<script src="{prefix}app.js?v={APP_JS_VERSION}" defer></script>"""
 
 
 def meta_html(prefix: str, title: str, description: str, canonical_url: str, image_url: str = None, og_type: str = "website", published_time: str = None, robots: str = None) -> str:
@@ -1850,22 +1923,6 @@ def ad_rail_html(prefix: str) -> str:
         </a>
       </div>
     </div>
-    <script>
-    (function(){{
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){{
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){{
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }}
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      }});
-    }})();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -1891,11 +1948,14 @@ def card_html(a: dict, prefix: str, eager: bool = False, priority: bool = False)
     cat_key = a.get("category")
     cat_label = CATEGORY_LABELS.get(cat_key)
     cat_html = f'<span class="card-category">{escape(cat_label)}</span><span class="card-dot">&middot;</span>' if cat_label else ""
+    iso = published_time_iso(a.get("date", ""))
+    static_date = format_display_date(a.get("date", ""))
+    time_html = f'<time class="rel-time" datetime="{escape(iso)}">{escape(static_date)}</time>' if iso else escape(static_date)
     return f"""
     <a class="card" href="/articles/{a['slug']}/">
       {thumb_html}
       <div class="card-body">
-        <div class="card-meta">{cat_html}{escape(time_ago(a['date']))}</div>
+        <div class="card-meta">{cat_html}{time_html}</div>
         <h2 class="card-title">{escape(a['title'])}</h2>
         <p class="card-excerpt">{escape(a['excerpt'])}</p>
         <span class="card-link">Read More &rarr;</span>
@@ -2361,10 +2421,17 @@ def format_display_date(date_iso: str) -> str:
 
 def article_date_label(date_iso: str) -> str:
     real = format_display_date(date_iso)
-    ago = time_ago(date_iso)
-    if real and ago:
-        return f"{escape(real)} &middot; {escape(ago)}"
-    return escape(real or ago)
+    iso = published_time_iso(date_iso)
+    if real and iso:
+        return (
+            f'<time datetime="{escape(iso)}">{escape(real)}</time>'
+            f'<time class="rel-time" datetime="{escape(iso)}" data-prefix=" &middot; "></time>'
+        )
+    if real:
+        return escape(real)
+    if iso:
+        return f'<time class="rel-time" datetime="{escape(iso)}"></time>'
+    return ""
 
 
 def related_articles_for(a: dict, limit: int = 3) -> list:
@@ -2734,7 +2801,7 @@ revision. Continued use of the Site after changes take effect means you accept t
 <p>Questions about these Terms? Email us at <a href="mailto:support@unoent.com">support@unoent.com</a>.</p>
 """
 
-SEARCH_PAGE_JS = """
+SEARCH_PAGE_JS = r"""
 (function () {
   var params = new URLSearchParams(window.location.search);
   var q = (params.get("q") || "").trim();
@@ -2746,6 +2813,11 @@ SEARCH_PAGE_JS = """
   var statusEl = document.getElementById("search-status");
   var resultsEl = document.getElementById("search-results");
   var loadMoreBtn = document.getElementById("search-load-more");
+
+  if (!q) {
+    statusEl.textContent = "Type a keyword above to search UNO Entertainment's archive.";
+    return;
+  }
 
   var CATEGORY_LABELS = {
     news: "News", rumors: "Rumors", videos: "Videos",
@@ -2777,14 +2849,14 @@ SEARCH_PAGE_JS = """
 
   function cardHtml(a) {
     var thumb = a.thumbnail
-      ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy" class="card-thumb" onload="this.style.animation=\'none\'">'
-      : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="card-thumb card-thumb-fallback">';
+      ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation=\'none\'">'
+      : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" decoding="async" class="card-thumb card-thumb-fallback">';
     var catLabel = CATEGORY_LABELS[a.category];
     var catHtml = catLabel
       ? '<span class="card-category">' + catLabel + '</span><span class="card-dot">&middot;</span>'
       : "";
     return (
-      '<a class="card" href="/articles/' + a.slug + '/">' +
+      '<a class="card" href="/articles/' + encodeURIComponent(a.slug) + '/">' +
       thumb +
       '<div class="card-body">' +
       '<div class="card-meta">' + catHtml + timeAgo(a.date) + "</div>" +
@@ -2819,10 +2891,6 @@ SEARCH_PAGE_JS = """
   }
 
   function runSearch(index) {
-    if (!q) {
-      statusEl.textContent = "Type a keyword above to search UNO Entertainment's archive.";
-      return;
-    }
     var tokens = q.toLowerCase().split(/\s+/).filter(Boolean);
     var scored = [];
     for (var i = 0; i < index.length; i++) {
@@ -2857,13 +2925,16 @@ SEARCH_PAGE_JS = """
 """
 
 
+RECENT_SEARCH_LIMIT = 1000
+
+
 def build_search_index():
-    """Trimmed, JS-friendly index consumed by search/index.html's client-side
-    script. Deliberately excludes fields the search results don't render
-    (full summary, outbound link) to keep this file as small as possible --
-    it's fetched by every visitor who searches, unlike articles.json which
-    nothing in the browser ever loads directly. No indent -- this is a
-    machine-read asset, not something anyone needs to read on disk."""
+    """Trimmed, JS-friendly search indices:
+      - search-recent.json: newest RECENT_SEARCH_LIMIT stories, used by the
+        header/pagination autocomplete dropdown (~20x smaller than the full index)
+      - search-index.json: full archive, fetched only on /search/?q=... when a
+        visitor actually submits a query
+    No indent -- machine-read assets."""
     index = [
         {
             "title": a["title"],
@@ -2878,6 +2949,8 @@ def build_search_index():
     ]
     with open("search-index.json", "w") as f:
         json.dump(index, f, separators=(",", ":"))
+    with open("search-recent.json", "w") as f:
+        json.dump(index[:RECENT_SEARCH_LIMIT], f, separators=(",", ":"))
 
 def build_hottest_feed():
     """Small JSON feed of the freshest News/Rumors/Music articles, consumed
@@ -3297,11 +3370,14 @@ def build_sitemap(live_topics: list):
 
 import hashlib as _hashlib
 CSS_VERSION = _hashlib.md5(STYLE_CSS.encode()).hexdigest()[:8]
+APP_JS_VERSION = _hashlib.md5(APP_JS.encode()).hexdigest()[:8]
 
 
 def main():
     with open("style.css", "w") as f:
         f.write(STYLE_CSS)
+    with open("app.js", "w") as f:
+        f.write(APP_JS)
     total_pages = build_pages()
     build_categories()
     live_topics = build_topic_hubs()
@@ -3330,10 +3406,10 @@ def main():
         f"+ category pages ({cat_summary}) "
         f"+ {len(live_topics)} topic hub(s) + /topics/ "
         f"+ /about/ + /contact/ + /privacy-policy/ + /terms/ + 404.html "
-        f"+ /search/ (search-index.json, {ARTICLE_COUNT} articles) "
+        f"+ /search/ (search-recent.json {min(RECENT_SEARCH_LIMIT, ARTICLE_COUNT)}, search-index.json {ARTICLE_COUNT}) "
         f"+ hottest.json "
         f"+ robots.txt + sitemap.xml ({sitemap_url_count} URLs) "
-        f"+ rss.xml ({rss_count}) + news-sitemap.xml ({news_count}), plus style.css"
+        f"+ rss.xml ({rss_count}) + news-sitemap.xml ({news_count}), plus style.css & app.js"
     )
 
 

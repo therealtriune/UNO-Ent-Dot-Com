@@ -91,39 +91,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -132,7 +99,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/stevie-wonder-s-ex-fianc-e-carmen-efferson-spotted-gardening-at-home-a/">
       <img src="https://imagez.tmz.com/image/e0/16by9/2026/10/28/e00b663b169742b28221d90c634df5a7_xl.jpg" alt="Stevie Wonder&#x27;s Ex-Fiancée Carmen Efferson Spotted Gardening at Home Amid Eviction Battle" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-29T00:00:53+00:00">October 29, 2026</time></div>
         <h2 class="card-title">Stevie Wonder&#x27;s Ex-Fiancée Carmen Efferson Spotted Gardening at Home Amid Eviction Battle</h2>
         <p class="card-excerpt">Stevie Wonder&#x27;s ex-fiancée, Carmen Efferson, isn&#x27;t letting their bitter legal battle stop her from tending to the home she&#x27;s lived in for nearly 40 years...TMZ</p>
         <span class="card-link">Read More &rarr;</span>
@@ -142,7 +109,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/drake-gets-surprise-jeff-ross-birthday-roast/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/05/Drake-2.jpg" alt="Drake Gets Surprise Jeff Ross Birthday Roast" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-29T00:00:23+00:00">October 29, 2026</time></div>
         <h2 class="card-title">Drake Gets Surprise Jeff Ross Birthday Roast</h2>
         <p class="card-excerpt">Drake&#x27;s 40th birthday celebrations continued in Houston, where Jeff Ross surprised him with a roast after his Jim Carrey wish.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -152,7 +119,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tia-kemp-calls-50-cent-a-rat-after-restraining-order/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/fif-2-scaled-e1793231291526.jpg" alt="Tia Kemp Calls 50 Cent A “Rat” After Restraining Order" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-28T23:57:59+00:00">October 28, 2026</time></div>
         <h2 class="card-title">Tia Kemp Calls 50 Cent A “Rat” After Restraining Order</h2>
         <p class="card-excerpt">A Florida judge ordered her to avoid contacting Sire, but Tia Kemp continued taking shots at 50 Cent through her Instagram Stories.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -162,7 +129,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/kim-kardashian-and-lewis-hamilton-both-in-mexico-city-ahead-of-f1-gran/">
       <img src="https://imagez.tmz.com/image/4e/16by9/2026/10/28/4ead5ef03921442895fd7c8bc5771c44_xl.jpg" alt="Kim Kardashian and Lewis Hamilton Both in Mexico City Ahead of F1 Grand Prix" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-28T23:53:50+00:00">October 28, 2026</time></div>
         <h2 class="card-title">Kim Kardashian and Lewis Hamilton Both in Mexico City Ahead of F1 Grand Prix</h2>
         <p class="card-excerpt">Kim Kardashian and Lewis Hamilton have found themselves in the same city at the same time...and while they&#x27;re both in Mexico City for work, there&#x27;s a good chanc</p>
         <span class="card-link">Read More &rarr;</span>
@@ -172,7 +139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/that-s-his-baby-young-thug-shares-rare-flicks-on-mariah-the-scientist-/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/10/Young-Thug-Shares-Candid-Flicks-On-Mariah-The-Scientists-Birthday-Fans-Have-Thoughts-e1793228430208.jpg" alt="That’s His Baby! Young Thug Shares Rare Flicks On Mariah The Scientist’s 29th Birthday (PHOTOS)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-28T23:49:12+00:00">October 28, 2026</time></div>
         <h2 class="card-title">That’s His Baby! Young Thug Shares Rare Flicks On Mariah The Scientist’s 29th Birthday (PHOTOS)</h2>
         <p class="card-excerpt">Young Thug has fans gushing after dropping a series of sweet posts to celebrate Mariah The Scientist’s birthday. The ‘Burning Blue’ singer recently turned 29, a</p>
         <span class="card-link">Read More &rarr;</span>
@@ -182,7 +149,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/cardi-b-fears-secret-jealousy-from-people-closest-to-her/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/cardi-1-scaled-e1793228869574.jpg" alt="Cardi B Fears Secret Jealousy From People Closest To Her" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-28T23:34:24+00:00">October 28, 2026</time></div>
         <h2 class="card-title">Cardi B Fears Secret Jealousy From People Closest To Her</h2>
         <p class="card-excerpt">The rapper says she&#x27;s noticing resentment among longtime friends, leaving Cardi B questioning who genuinely wants to see her succeed.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -192,7 +159,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/o-shaquie-foster-laughs-at-ryan-garcia-comparing-their-2026-accomplish/">
       <img src="https://s.yimg.com/lo/mysterio/api/360402512d4ec8055230b81a2bc6f4e6af02df621ef9eeb0f7849b0557109422/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fofrg_2691.png" alt="O’Shaquie Foster laughs at Ryan Garcia comparing their 2026 accomplishments" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-28T23:33:24+00:00">October 28, 2026</time></div>
         <h2 class="card-title">O’Shaquie Foster laughs at Ryan Garcia comparing their 2026 accomplishments</h2>
         <p class="card-excerpt">Unified super featherweight world champion O’Shaquie Foster returns following his action-packed win over Emanuel Navarrete, talking about wanting to fight Shaku</p>
         <span class="card-link">Read More &rarr;</span>
@@ -202,7 +169,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/o-shaquie-foster-responds-to-shakur-stevenson-s-callout-you-gotta-figh/">
       <img src="https://s.yimg.com/lo/mysterio/api/3906ef9228fa8dd3ffae86e534f81e4a1538d54fedb7683e11bfbb2298800f3a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fofss_1142.png" alt="O’Shaquie Foster responds to Shakur Stevenson&#x27;s callout: &#x27;You gotta fight, man&#x27;" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-28T23:33:24+00:00">October 28, 2026</time></div>
         <h2 class="card-title">O’Shaquie Foster responds to Shakur Stevenson&#x27;s callout: &#x27;You gotta fight, man&#x27;</h2>
         <p class="card-excerpt">Unified super featherweight world champion O’Shaquie Foster returns following his action-packed win over Emanuel Navarrete, talking about wanting to fight Shaku</p>
         <span class="card-link">Read More &rarr;</span>
@@ -212,7 +179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/alexander-volkanovski-recalls-his-team-panicking-over-refusal-to-take-/">
       <img src="https://s.yimg.com/lo/mysterio/api/8532eed3dcdbcd86314198fef8a9e578fda7ac745810b99efb01d9d76eb78d45/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fargu_8720.png" alt="Alexander Volkanovski recalls his team panicking over refusal to take medication" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-28T23:33:19+00:00">October 28, 2026</time></div>
         <h2 class="card-title">Alexander Volkanovski recalls his team panicking over refusal to take medication</h2>
         <p class="card-excerpt">UFC featherweight champion Alexander Volkanovski is our final guest of the day, discussing the illness he dealt with ahead of UFC 333, feeling the effects in th</p>
         <span class="card-link">Read More &rarr;</span>
@@ -222,7 +189,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ari-fletcher-jokes-about-having-smoke-for-whoever-sold-moneybagg-yo-he/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/10/Ari-Fletcher-Jokes-About-32K-Bag-From-Moneybagg-Yo-Fans-React-Takashi-Murakami-x-LV.png" alt="Ari Fletcher Jokes About Having Smoke For Whoever Sold Moneybagg Yo Her $32,000 Purse, But Fans Tell Her It’s An ASSET (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-28T23:15:49+00:00">October 28, 2026</time></div>
         <h2 class="card-title">Ari Fletcher Jokes About Having Smoke For Whoever Sold Moneybagg Yo Her $32,000 Purse, But Fans Tell Her It’s An ASSET (VIDEO)</h2>
         <p class="card-excerpt">Ari Fletcher is growing her closet with a lil’ help from her husband, Moneybagg Yo! She recently complimented the “thoughtful” gesture of a new purse, but not b</p>
         <span class="card-link">Read More &rarr;</span>
@@ -232,7 +199,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/50-cent-wins-temporary-restraining-order-against-tia-kemp-as-battle-ov/">
       <img src="https://allhiphop.com/wp-content/uploads/2024/07/50-Cent-Rick-Ross.png" alt="50 Cent Wins Temporary Restraining Order Against Tia Kemp As Battle Over Sons Explodes" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-28T23:12:22+00:00">October 28, 2026</time></div>
         <h2 class="card-title">50 Cent Wins Temporary Restraining Order Against Tia Kemp As Battle Over Sons Explodes</h2>
         <p class="card-excerpt">50 Cent wins a temporary order against Tia Kemp, restricting her contact with Sire and setting a November 3 court hearing.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -242,7 +209,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/jay-z-s-roc-nation-sports-steps-in-for-3-year-old-soccer-phenom/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/jy-scaled-e1793228191703.jpg" alt="Jay-Z’s Roc Nation Sports Steps In For 3-Year-Old Soccer Phenom" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-28T23:06:04+00:00">October 28, 2026</time></div>
         <h2 class="card-title">Jay-Z’s Roc Nation Sports Steps In For 3-Year-Old Soccer Phenom</h2>
         <p class="card-excerpt">After cops were called to Nevada Pierre&#x27;s soccer game, Jay-Z&#x27;s Roc Nation Sports reportedly stepped in with an opportunity in Spain.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -285,22 +252,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -383,24 +334,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -421,183 +357,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../app.js?v=fc005808" defer></script>
 </body>
 </html>

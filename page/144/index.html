@@ -91,39 +91,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -132,7 +99,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/deenthegreat-slams-ray-j-for-physical-fight-with-girlfriend-offers-to-/">
       <img src="https://imagez.tmz.com/image/f8/16by9/2026/12/11/f8d3f01b48d046de81cb5330ad95f539_xl.png" alt="DeenTheGreat Slams Ray J for Physical Fight with Girlfriend, Offers to Pay Her Legal Fees" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T01:25:32+00:00">December 11, 2026</time></div>
         <h2 class="card-title">DeenTheGreat Slams Ray J for Physical Fight with Girlfriend, Offers to Pay Her Legal Fees</h2>
         <p class="card-excerpt">DeenTheGreat is ripping into his former friend Ray J for putting his hands on his girlfriend...and he&#x27;s even offering to foot the bill for her to take Ray to co</p>
         <span class="card-link">Read More &rarr;</span>
@@ -142,7 +109,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/cindy-crawford-rande-gerber-abruptly-close-malibu-restaurant-after-15-/">
       <img src="https://imagez.tmz.com/image/58/16by9/2026/12/11/5839d6f780134b20bebfd1373ce89178_xl.jpg" alt="Cindy Crawford &amp; Rande Gerber Abruptly Close Malibu Restaurant After 15 Years" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T01:15:16+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Cindy Crawford &amp; Rande Gerber Abruptly Close Malibu Restaurant After 15 Years</h2>
         <p class="card-excerpt">Cindy Crawford and Rande Gerber are closing a longtime chapter in Malibu...shutting down their restaurant nearly 3 months after the tragic death of their son, P</p>
         <span class="card-link">Read More &rarr;</span>
@@ -152,7 +119,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ray-j-s-girlfriend-shila-says-they-re-not-on-good-terms-after-physical/">
       <img src="https://imagez.tmz.com/image/cc/16by9/2026/12/11/cc5057cc027b482fbd00e1ceecdc5a98_xl.jpg" alt="Ray J&#x27;s Girlfriend Shila Says They&#x27;re Not on Good Terms After Physical Fight" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T00:55:51+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Ray J&#x27;s Girlfriend Shila Says They&#x27;re Not on Good Terms After Physical Fight</h2>
         <p class="card-excerpt">Ray J&#x27;s girlfriend Shila says she didn&#x27;t call the cops after their explosive fight...and an apology from Ray hasn&#x27;t exactly smoothed things over...TMZ has learn</p>
         <span class="card-link">Read More &rarr;</span>
@@ -162,7 +129,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/raven-symon-spills-on-finding-genuine-love-with-miranda-maday-how-dati/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/Raven-Symone-Spills-On-Finding-Genuine-Love-With-Miranda-Maday-How-Dating-In-Private-Strengthened-Their-Bond-e1796947781387.jpg" alt="Raven-Symoné Spills On Finding Genuine Love With Miranda Maday &amp; How Dating In Private Strengthened Their Bond (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T00:52:21+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Raven-Symoné Spills On Finding Genuine Love With Miranda Maday &amp; How Dating In Private Strengthened Their Bond (VIDEO)</h2>
         <p class="card-excerpt">Roommates, how do you know when someone truly loves for YOU, especially when you’re famous? Well, Raven-Symoné offered her POV on that very question during a re</p>
         <span class="card-link">Read More &rarr;</span>
@@ -172,7 +139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/b2k-gets-brutally-honest-about-open-relationships-dating-more-sitsr/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/B2K-Gets-Brutally-Honest-About-Open-Relationships-Dating-More-SITSR.png" alt="B2K Gets Brutally Honest About Open Relationships, Dating &amp; More! | SITSR" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T00:15:53+00:00">December 11, 2026</time></div>
         <h2 class="card-title">B2K Gets Brutally Honest About Open Relationships, Dating &amp; More! | SITSR</h2>
         <p class="card-excerpt">On this episode of ‘Stepping Into The Shade Room,’ host Thembi joins Omarion, J-Boog, Raz-B and Fizz — better known as B2K — for a candid conversation on it all</p>
         <span class="card-link">Read More &rarr;</span>
@@ -182,7 +149,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/fyre-festival-s-andy-king-ready-for-fiji-redemption-without-billy-mcfa/">
       <img src="https://imagez.tmz.com/image/d6/16by9/2026/12/10/d6570347b6d04ababf5b299c1656b93d_xl.png" alt="Fyre Festival&#x27;s Andy King Ready for Fiji Redemption Without Billy McFarland" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T00:10:35+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Fyre Festival&#x27;s Andy King Ready for Fiji Redemption Without Billy McFarland</h2>
         <p class="card-excerpt">Andy King is ready to rise from the ashes of Fyre Festival...and he&#x27;s more than happy to leave Billy McFarland in them. The viral event planner tells TMZ...the</p>
         <span class="card-link">Read More &rarr;</span>
@@ -192,7 +159,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/whew-ray-j-girlfriend-shila-caught-in-physical-altercation-during-live/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/Whew-Ray-J-amp-Girlfriend-Shila-Caught-In-Physical-Altercation-During-Livestream-As-Tensions-Escalate.jpg" alt="Whew! Ray J &amp; Girlfriend Shila Caught In Physical Altercation During Livestream As Tensions Escalate" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T00:10:31+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Whew! Ray J &amp; Girlfriend Shila Caught In Physical Altercation During Livestream As Tensions Escalate</h2>
         <p class="card-excerpt">Ray J and Shila Hasanoff are making headlines after what appeared to be a tense night between the couple took an alarming turn. Footage circulating online has c</p>
         <span class="card-link">Read More &rarr;</span>
@@ -202,7 +169,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/avengers-doomsday-directors-hint-at-multiple-mf-doom-nods/">
       <img src="https://undergroundhiphopblog.com/wp-content/uploads/2026/12/933915934_1179833664432162_7583460636468715573_n.jpg" alt="Avengers: Doomsday Directors Hint at Multiple MF DOOM Nods" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-10T22:48:23+00:00">December 10, 2026</time></div>
         <h2 class="card-title">Avengers: Doomsday Directors Hint at Multiple MF DOOM Nods</h2>
         <p class="card-excerpt">MF DOOM might be making his way into the MCU. In a recent sit-down with Cineatomy, Joe and Anthony Russo, the directors behind some of Marvel’s biggest films, w</p>
         <span class="card-link">Read More &rarr;</span>
@@ -212,7 +179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/reverend-run-justine-simmons-have-fans-begging-for-their-tv-comeback-a/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/Reverend-Run-Justine-Simmons-Have-Fans-Begging-For-Their-TV-Comeback-After-Joining-Viral-AI-Generated-Trend.jpg" alt="Reverend Run &amp; Justine Simmons Have Fans Begging For Their TV Comeback After Joining Viral AI-Generated Trend (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-10T22:48:15+00:00">December 10, 2026</time></div>
         <h2 class="card-title">Reverend Run &amp; Justine Simmons Have Fans Begging For Their TV Comeback After Joining Viral AI-Generated Trend (VIDEO)</h2>
         <p class="card-excerpt">Reverend Run and his wife Justine Simmons have the internet feeling REAL nostalgic after putting their own spin on a viral AI-generated challenge. The couple ha</p>
         <span class="card-link">Read More &rarr;</span>
@@ -222,7 +189,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/dwyane-wade-s-son-zaire-charged-with-attempted-murder-animal-cruelty/">
       <img src="https://imagez.tmz.com/image/68/16by9/2026/12/10/688d331ae281484a9791f7aba0b99b06_xl.jpg" alt="Dwyane Wade&#x27;s Son Zaire Charged With Attempted Murder, Animal Cruelty" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-10T22:46:18+00:00">December 10, 2026</time></div>
         <h2 class="card-title">Dwyane Wade&#x27;s Son Zaire Charged With Attempted Murder, Animal Cruelty</h2>
         <p class="card-excerpt">Dwyane Wade&#x27;s son Zaire has been charged with attempted murder and animal cruelty...TMZ has confirmed. According to court docs, obtained by TMZ, the new charges</p>
         <span class="card-link">Read More &rarr;</span>
@@ -232,7 +199,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/anthony-joshua-sparks-debate-after-revealing-he-has-yet-to-meet-his-ne/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/Anthony-Joshua-Reveals-He-Hasnt-Met-Newborn-Daughter-Nearly-Four-Weeks-After-Her-Birth-Sparking-Debate-PHOTO.jpg" alt="Anthony Joshua Sparks Debate After Revealing He Has Yet To Meet His Newborn Daughter Nearly Four Weeks After Her Birth (PHOTO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-10T22:43:02+00:00">December 10, 2026</time></div>
         <h2 class="card-title">Anthony Joshua Sparks Debate After Revealing He Has Yet To Meet His Newborn Daughter Nearly Four Weeks After Her Birth (PHOTO)</h2>
         <p class="card-excerpt">Anthony Joshua is opening up about a personal situation that has unfolded while he’s been preparing for his next major career moment. The heavyweight boxer rece</p>
         <span class="card-link">Read More &rarr;</span>
@@ -242,7 +209,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/music-down-or-mic-off-fans-share-unfiltered-thoughts-on-resurfaced-vid/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/Trey-Songz-Shocks-Fans-Reactions-Struggling-Vocals-Bald-Head-Look-Florida-Classic-Concert-1-e1796941205837.jpg" alt="Music Down Or Mic Off? Fans Share Unfiltered Thoughts On Resurfaced Video Of Trey Songz Singing ‘Can’t Be Friends’ (WATCH)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-10T22:36:00+00:00">December 10, 2026</time></div>
         <h2 class="card-title">Music Down Or Mic Off? Fans Share Unfiltered Thoughts On Resurfaced Video Of Trey Songz Singing ‘Can’t Be Friends’ (WATCH)</h2>
         <p class="card-excerpt">Trey Songz wanted the music down and his mic up during a recent performance. But it sounds like his vocals just weren’t up to the task — and now the internet is</p>
         <span class="card-link">Read More &rarr;</span>
@@ -285,22 +252,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -383,24 +334,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -421,183 +357,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../app.js?v=fc005808" defer></script>
 </body>
 </html>

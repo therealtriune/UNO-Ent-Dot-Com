@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -135,7 +102,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/50-cent-jokes-jay-z-ye-would-perform-at-his-wedding/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/50-scaled-e1791585081948.jpg" alt="50 Cent Jokes Jay-Z &amp; Ye Would Perform At His Wedding" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T22:46:11+00:00">October 9, 2026</time></div>
         <h2 class="card-title">50 Cent Jokes Jay-Z &amp; Ye Would Perform At His Wedding</h2>
         <p class="card-excerpt">Wedding bells are still hypothetical, but 50 Cent already knows how to make the reception interesting. During a visit to Jenna &amp; Sheinelle, the rapper entertain</p>
         <span class="card-link">Read More &rarr;</span>
@@ -145,7 +112,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/50-cent-shades-jay-z-for-making-reasonable-doubt-seem-like-a-big-deal/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/50-Cent-Shades-Jay-Z-Reasonable-Doubt-Big-Deal-scaled.jpg" alt="50 Cent Shades Jay-Z For Making “Reasonable Doubt” Seem Like A Big Deal" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T20:30:59+00:00">October 9, 2026</time></div>
         <h2 class="card-title">50 Cent Shades Jay-Z For Making “Reasonable Doubt” Seem Like A Big Deal</h2>
         <p class="card-excerpt">50 Cent had a few jabs for Jay-Z during his recently published conversation with Andrew Schulz for Interview Magazine.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -155,7 +122,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/50-cent-explains-how-5m-turned-shreveport-into-a-crime-free-zone/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/05/50-Cent-1.jpg" alt="50 Cent Explains How $5M Turned Shreveport Into A Crime-Free Zone" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T00:02:00+00:00">October 9, 2026</time></div>
         <h2 class="card-title">50 Cent Explains How $5M Turned Shreveport Into A Crime-Free Zone</h2>
         <p class="card-excerpt">50 Cent&#x27;s $5 million Shreveport festival eliminated violent crime for sixteen consecutive days in a city that normally sees four to five crimes daily.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -165,7 +132,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/50-cent-says-he-doesn-t-care-about-politics/">
       <img src="https://www.hotnewhiphop.com/wp-content/uploads/2026/10/2026-07-14T160016Z_1547911913_MT1USATODAY29383705_RTRMADP_3_CURTIS-50-CENT-JACKSON-S-GROUND-BREAKING-FOR-G-DOME-TOOK.jpg" alt="50 Cent Says He Doesn’t Care About Politics" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-08T16:46:28+00:00">October 8, 2026</time></div>
         <h2 class="card-title">50 Cent Says He Doesn’t Care About Politics</h2>
         <p class="card-excerpt">50 Cent says he doesn’t have any interest in politics, stating that he has disagreements with both the Republican and Democratic agendas.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -175,7 +142,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/50-cent-roasts-too-short-over-his-diddy-party-apology/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/50-cent-scaled-e1791429709231.jpg" alt="50 Cent Roasts Too Short Over His Diddy Party Apology" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-08T03:31:06+00:00">October 8, 2026</time></div>
         <h2 class="card-title">50 Cent Roasts Too Short Over His Diddy Party Apology</h2>
         <p class="card-excerpt">After Too Short apologized for his Diddy party comments, 50 Cent reposted the video and questioned who still plans to attend.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -185,7 +152,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-judge-compares-50-cent-book-deal-with-ex-to-national-enquire/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/02/Shaniqua-Tompkins-and-50-Cent.jpg" alt="EXCLUSIVE: Judge Compares 50 Cent Book Deal With Ex To “National Enquirer” Scheme, But Rapper’s Lawyer Offers Up Novel Defense" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-08T00:01:29+00:00">October 8, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Judge Compares 50 Cent Book Deal With Ex To “National Enquirer” Scheme, But Rapper’s Lawyer Offers Up Novel Defense</h2>
         <p class="card-excerpt">50 Cent&#x27;s life-rights lawsuit draws questions about permanent silence as a judge examines the bargain his ex signed with G-Unit.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -195,7 +162,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/50-cent-says-he-doesn-t-care-about-politics-or-be-involved-in-it/">
       <img src="https://townsquare.media/site/812/files/2026/10/attachment-50-cent-doesnt-like-politics.jpg?format=natural" alt="50 Cent Says He Doesn&#x27;t Care About Politics or Be Involved In It" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-07T20:40:46+00:00">October 7, 2026</time></div>
         <h2 class="card-title">50 Cent Says He Doesn&#x27;t Care About Politics or Be Involved In It</h2>
         <p class="card-excerpt">The Enthusiast Podcast/YouTube/Watchalee Sirikayon/iStock/Getty Images</p>
         <span class="card-link">Read More &rarr;</span>
@@ -205,7 +172,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/50-cent-confirms-lil-meech-was-the-reason-bmf-was-canceled/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/2024-08-09T170124Z_1083012489_MT1USATODAY23954118_RTRMADP_3_CURTIS-50-CENT-JACKSON-DURING-THE-HUMOR-HARMONY-WEEKEND-8.jpg" alt="50 Cent Confirms Lil Meech Was The Reason “BMF” Was Canceled" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-07T14:34:23+00:00">October 7, 2026</time></div>
         <h2 class="card-title">50 Cent Confirms Lil Meech Was The Reason “BMF” Was Canceled</h2>
         <p class="card-excerpt">50 Cent chimes in after Da&#x27;Vinchi&#x27;s recent comments on why &quot;BMF&quot; was canceled.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -215,7 +182,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/skilla-baby-gets-serious-about-acting-lands-gig-in-50-cent-s-power-uni/">
       <img src="https://allhiphop.com/wp-content/uploads/2024/12/Copy-of-AHH-Feature-Art-323.jpg" alt="Skilla Baby Gets Serious About Acting, Lands Gig In 50 Cent’s “Power” Universe" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-06T20:00:59+00:00">October 6, 2026</time></div>
         <h2 class="card-title">Skilla Baby Gets Serious About Acting, Lands Gig In 50 Cent’s “Power” Universe</h2>
         <p class="card-excerpt">Skilla Baby pursues film and television roles while speaking about depression, faith and finding purpose after a 2025 shooting.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -225,7 +192,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/50-cent-says-street-fighter-is-his-movie-reveals-intense-boxing-regime/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/10/50-Cent-4.png" alt="50 Cent Says Street Fighter Is His Movie; Reveals Intense Boxing Regimen" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-04T20:02:48+00:00">October 4, 2026</time></div>
         <h2 class="card-title">50 Cent Says Street Fighter Is His Movie; Reveals Intense Boxing Regimen</h2>
         <p class="card-excerpt">50 Cent trained three times daily and reacquainted himself with boxing to embody Balrog in the “Street Fighter” film hitting theaters next week.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -235,7 +202,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/50-cent-questions-how-son-sire-feels-about-daphne-joy-s-wild-freaky-re/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/09/50-Cent-1.jpg" alt="50 Cent Questions How Son Sire Feels About Daphne Joy’s Wild Freaky Revelations With Ye &amp; Wife" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-02T00:01:00+00:00">October 2, 2026</time></div>
         <h2 class="card-title">50 Cent Questions How Son Sire Feels About Daphne Joy’s Wild Freaky Revelations With Ye &amp; Wife</h2>
         <p class="card-excerpt">50 Cent brings son Sire into Daphne Joy’s latest controversy after she addresses rumors involving Kanye West and Bianca Censori.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -245,7 +212,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/50-cent-wastes-no-time-responding-to-rick-ross-battery-arrest/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/50-cent-rick-ross-arrest.jpg" alt="50 Cent Wastes No Time Responding To Rick Ross’ Battery Arrest" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-01T14:54:18+00:00">October 1, 2026</time></div>
         <h2 class="card-title">50 Cent Wastes No Time Responding To Rick Ross’ Battery Arrest</h2>
         <p class="card-excerpt">50 Cent came through with a strong reaction just minutes after Rick Ross was arrested for allegedly batter and domestic violence.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -294,22 +261,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -392,24 +343,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -430,183 +366,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

@@ -91,39 +91,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -132,7 +99,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-fredo-bang-on-tripping-on-edibles-i-thought-i-saw-the-devil-/">
       <img src="https://www.vladtv.com/images/size_fs/video-316669.jpg?ver=1797371870" alt="EXCLUSIVE: Fredo Bang on Tripping on Edibles: I Thought I Saw the Devil &amp; Went to Hell" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T18:30:00+00:00">December 15, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Fredo Bang on Tripping on Edibles: I Thought I Saw the Devil &amp; Went to Hell</h2>
         <p class="card-excerpt">Part 8: Fredo Bang Plays &quot;This or That&quot; with Louisiana Rappers Part 1: Fredo Bang: Boosie Told Concert Promotor to Take Me Off a Show or He Won&#x27;t Perform Fredo</p>
         <span class="card-link">Read More &rarr;</span>
@@ -142,7 +109,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/usher-chris-brown-grossed-an-absurd-amount-of-money-during-their-r-b-t/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/2026-10-29T163406Z_1099174371_MT1USATODAY30217468_RTRMADP_3_WNBA-FINALS-GOLDEN-STATE-VALKYRIES-AT-ATLANTA-DREAM-2-scaled.jpg" alt="Usher &amp; Chris Brown Grossed An Absurd Amount Of Money During Their “R&amp;B Tour”" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T18:22:04+00:00">December 15, 2026</time></div>
         <h2 class="card-title">Usher &amp; Chris Brown Grossed An Absurd Amount Of Money During Their “R&amp;B Tour”</h2>
         <p class="card-excerpt">Usher and Chris Brown&#x27;s &quot;The R&amp;B Tour&quot; was a must-see event this year, and as it turns out, they made a boat load of cash.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -152,7 +119,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/update-newly-released-footage-shows-confrontation-between-jacky-liang-/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/Jacky-Liang-Jie-Cai-new-footage-subway-teens-knock-off-hat-17-year-old-suspect-adult-Naizaya-Gaddist-video.jpg" alt="UPDATE: Newly Released Footage Shows Confrontation Between Jacky Liang &amp; Juveniles On Subway As 17-Year-Old Suspect Pleads Not Guilty (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T17:30:28+00:00">December 15, 2026</time></div>
         <h2 class="card-title">UPDATE: Newly Released Footage Shows Confrontation Between Jacky Liang &amp; Juveniles On Subway As 17-Year-Old Suspect Pleads Not Guilty (VIDEO)</h2>
         <p class="card-excerpt">A newly released video shows the initial confrontation between Jacky Liang and three youths on a New York subway. The additional MTA security footage was releas</p>
         <span class="card-link">Read More &rarr;</span>
@@ -162,7 +129,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/mf-doom-s-all-caps-featured-in-avengers-doomsday-teaser/">
       <img src="https://townsquare.media/site/812/files/2026/12/attachment-mf-doom-avengers-doomsday.jpg?w=1200&amp;format=natural" alt="MF DOOM&#x27;s &#x27;All Caps&#x27; Featured in Avengers: Doomsday Teaser" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T17:29:15+00:00">December 15, 2026</time></div>
         <h2 class="card-title">MF DOOM&#x27;s &#x27;All Caps&#x27; Featured in Avengers: Doomsday Teaser</h2>
         <p class="card-excerpt">Marvel Studios/Instagram/Peter Kramer/Getty Images</p>
         <span class="card-link">Read More &rarr;</span>
@@ -172,7 +139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/okay-lovebirds-new-pic-of-ashanti-nelly-has-social-media-users-thinkin/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/New-Pic-Of-Ashanti-Nelly-Has-Social-Media-Users-Thinkin-They-Clocked-A-Hickey-PHOTO.jpg" alt="Okay, Lovebirds! New Pic Of Ashanti &amp; Nelly Has Social Media Users Thinkin’ They Spotted A Hickey (PHOTO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T17:01:42+00:00">December 15, 2026</time></div>
         <h2 class="card-title">Okay, Lovebirds! New Pic Of Ashanti &amp; Nelly Has Social Media Users Thinkin’ They Spotted A Hickey (PHOTO)</h2>
         <p class="card-excerpt">A new pic of Ashanti and Nelly has social media users thinkin’ they clocked a hickey on the singer. RELATED: Nelly Addresses Diaper Duty, Ashanti’s Last Name &amp;</p>
         <span class="card-link">Read More &rarr;</span>
@@ -182,7 +149,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-charleston-white-on-meek-mill-boosie-lil-durk-yella-beezy-j-/">
       <img src="https://www.vladtv.com/images/size_fs/video-316667.jpg?ver=1797365964" alt="EXCLUSIVE: Charleston White on Meek Mill, Boosie, Lil Durk, Yella Beezy, J Prince (Full Interview)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T17:00:00+00:00">December 15, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Charleston White on Meek Mill, Boosie, Lil Durk, Yella Beezy, J Prince (Full Interview)</h2>
         <p class="card-excerpt">Charleston White returns to VladTV for a wide-ranging conversation on hip-hop, accountability, street politics, and viral controversies. He weighs in on Meek Mi</p>
         <span class="card-link">Read More &rarr;</span>
@@ -192,7 +159,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/lil-tjay-hit-with-backlash-after-defending-13-year-old-charged-with-ja/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/maxresdefault-3.jpg" alt="Lil Tjay Hit With Backlash After Defending 13-Year-Old Charged With Jacky Liang’s Murder" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T16:59:34+00:00">December 15, 2026</time></div>
         <h2 class="card-title">Lil Tjay Hit With Backlash After Defending 13-Year-Old Charged With Jacky Liang’s Murder</h2>
         <p class="card-excerpt">Lil Tjay recently made a song called &quot;Public Figure&quot; where he seemingly defends the 13-year-old charged in Jacky Liang&#x27;s murder.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -202,7 +169,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tmz-nyp-the-low-down-was-jacky-liang-s-killing-a-preventable-tragedy/">
       <img src="https://imagez.tmz.com/image/4d/16by9/2026/12/15/4d3ef23064d1492690697ddcb7666d61_xl.jpg" alt="TMZ, NYP &#x27;The Low Down:&#x27; Was Jacky Liang&#x27;s Killing a Preventable Tragedy?" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T16:56:28+00:00">December 15, 2026</time></div>
         <h2 class="card-title">TMZ, NYP &#x27;The Low Down:&#x27; Was Jacky Liang&#x27;s Killing a Preventable Tragedy?</h2>
         <p class="card-excerpt">Jacky Liang&#x27;s fatal subway beating is raising an uncomfortable question...could the criminal justice system have prevented his death? That&#x27;s the topic of conver</p>
         <span class="card-link">Read More &rarr;</span>
@@ -212,7 +179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/so-sad-mexican-influencer-gunned-down-on-facebook-live-while-showing-o/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/12/img_5250.jpeg" alt="So Sad: Mexican Influencer Gunned Down on Facebook Live While Showing Off Caps in His Own Shop" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T16:44:47+00:00">December 15, 2026</time></div>
         <h2 class="card-title">So Sad: Mexican Influencer Gunned Down on Facebook Live While Showing Off Caps in His Own Shop</h2>
         <p class="card-excerpt">Another content creator in Mexico has been tragically killed in front of his own audience. Authorities said Monday that a Mexican social media personality was s</p>
         <span class="card-link">Read More &rarr;</span>
@@ -222,7 +189,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/lil-tjay-sparks-controversy-with-new-video-public-figure-addressing-ja/">
       <img src="https://thesource.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-11.40.38-AM.jpg" alt="Lil Tjay Sparks Controversy With New Video “Public Figure” Addressing Jacky Liang’s Killing In Brooklyn" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T16:43:55+00:00">December 15, 2026</time></div>
         <h2 class="card-title">Lil Tjay Sparks Controversy With New Video “Public Figure” Addressing Jacky Liang’s Killing In Brooklyn</h2>
         <p class="card-excerpt">Bronx rapper Lil Tjay has inserted himself into the national conversation surrounding the fatal beating of 42-year-old Chinese immigrant Jacky Liang, releasing</p>
         <span class="card-link">Read More &rarr;</span>
@@ -232,7 +199,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-vlad-reacts-to-joe-budden-saying-my-kevonstage-wife-joke-was/">
       <img src="https://www.vladtv.com/images/size_fs/video-316668.jpg?ver=1797367036" alt="EXCLUSIVE: Vlad Reacts to Joe Budden Saying My KevOnStage Wife Joke Was Anti-Black" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T16:37:00+00:00">December 15, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Vlad Reacts to Joe Budden Saying My KevOnStage Wife Joke Was Anti-Black</h2>
         <p class="card-excerpt">DJ Vlad revisits his long history with Joe Budden—from their 2008 digital-media feud to a respectful Manhattan run-in—before addressing a new debate sparked on</p>
         <span class="card-link">Read More &rarr;</span>
@@ -242,7 +209,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/today-in-hip-hop-history-busta-rhymes-released-e-l-e-extinction-level-/">
       <img src="https://thesource.com/wp-content/uploads/2026/12/tumblr_c0b863ffcd5bd4d29059043c418b9882_7909e9db_500.jpg" alt="Today in Hip Hop History: Busta Rhymes Released ‘E.L.E. (Extinction Level Event): The Final World Front’ 28 Years Ago" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T16:06:47+00:00">December 15, 2026</time></div>
         <h2 class="card-title">Today in Hip Hop History: Busta Rhymes Released ‘E.L.E. (Extinction Level Event): The Final World Front’ 28 Years Ago</h2>
         <p class="card-excerpt">On this date in 1998, Flipmode Squad general Busta Rhymes unleashed his third solo studio album, E.L.E. (Extinction Level Event): The Final World Front, on Flip</p>
         <span class="card-link">Read More &rarr;</span>
@@ -285,22 +252,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -383,24 +334,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -421,183 +357,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../app.js?v=fc005808" defer></script>
 </body>
 </html>

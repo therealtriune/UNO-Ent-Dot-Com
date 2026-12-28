@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -135,7 +102,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/diddy-s-yucky-prison-meals-revealed-for-christmas-day/">
       <img src="https://imagez.tmz.com/image/17/16by9/2026/12/16/1722f7850d1e411eb0b856855a253ac4_xl.jpg" alt="Diddy&#x27;s Yucky Prison Meals Revealed For Christmas Day" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-16T21:30:59+00:00">December 16, 2026</time></div>
         <h2 class="card-title">Diddy&#x27;s Yucky Prison Meals Revealed For Christmas Day</h2>
         <p class="card-excerpt">Sean &quot;Diddy&quot; Combs is accustomed to scarfing down expensive meals...but these days the disgraced music mogul has to settle for nauseating prison food...and his</p>
         <span class="card-link">Read More &rarr;</span>
@@ -145,7 +112,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-diddy-s-former-stylist-fights-bid-to-tie-abuse-trial-to-rapp/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/06/Diddy-3.avif" alt="EXCLUSIVE: Diddy’s Former Stylist Fights Bid To Tie Abuse Trial To Rapper’s Prison Release" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-10T11:00:00+00:00">December 10, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Diddy’s Former Stylist Fights Bid To Tie Abuse Trial To Rapper’s Prison Release</h2>
         <p class="card-excerpt">Deonte Nash asks for 90 days to prepare his civil abuse case against Diddy and challenges the defense&#x27;s bid for six months.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -155,7 +122,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/luenell-sets-the-record-straight-on-deep-relationship-with-al-b-sure-t/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/12/Luenell-Sets-The-Record-Straight-On-Deep-Relationship-With-Al-B.-Sure-Talks-Diddy-Donald-Trump-Scamming-Prison-Pillow-Talk-And-More-On-The-Jason-Lee-Show.jpg" alt="Luenell Sets The Record Straight On ‘Deep’ Relationship With Al B. Sure, Talks Diddy, Donald Trump, Shannon Sharpe, Scamming, Prison, Pillow Talk, And More On ‘The Jason Lee Show’" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-09T21:22:22+00:00">December 9, 2026</time></div>
         <h2 class="card-title">Luenell Sets The Record Straight On ‘Deep’ Relationship With Al B. Sure, Talks Diddy, Donald Trump, Shannon Sharpe, Scamming, Prison, Pillow Talk, And More On ‘The Jason Lee Show’</h2>
         <p class="card-excerpt">Luenell is back on ‘The Jason Lee Show‘ and she’s setting the record straight on her “deep” relationship with Al B. Sure!, talking about Diddy, Donald Trump, he</p>
         <span class="card-link">Read More &rarr;</span>
@@ -165,7 +132,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/gta-vi-parodies-diddy-in-dante-fresh-mansion-mission-fresh-evidence/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/2018-11-06T090759Z_313534701_MT1USATODAY11604797_RTRMADP_3_SEAN-DIDDY-COMBS-PERFORMS-AT-THE-BRING-IT-HOME-MIDNIGHT-5-scaled.jpg" alt="“GTA VI” Parodies Diddy In Dante Fresh Mansion Mission “Fresh Evidence”" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-07T21:00:00+00:00">December 7, 2026</time></div>
         <h2 class="card-title">“GTA VI” Parodies Diddy In Dante Fresh Mansion Mission “Fresh Evidence”</h2>
         <p class="card-excerpt">In &quot;GTA VI,&quot; the player gets to infiltrate the mansion of Dante Fresh, a music mogul who is supposed to be a parody of Diddy.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -175,7 +142,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-charleston-white-the-tupac-tapes-divided-the-east-west-coast/">
       <img src="https://www.vladtv.com/images/size_fs/video-316613.jpg?ver=1796665298" alt="EXCLUSIVE: Charleston White: The Tupac Tapes Divided The East &amp; West Coast Again" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-07T17:30:00+00:00">December 7, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Charleston White: The Tupac Tapes Divided The East &amp; West Coast Again</h2>
         <p class="card-excerpt">Part 6: Charleston White &amp; Vlad Argue if It&#x27;s Gay to F*** Your Enemy&#x27;s BM Like 2Pac &amp; Diddy Did Part 1: Charleston White on Making it Popular to Snitch in Hip-H</p>
         <span class="card-link">Read More &rarr;</span>
@@ -185,7 +152,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/diddy-accused-of-forcing-pills-into-male-stripper-s-mouth-sexually-ass/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/08/Diddy-5.jpg" alt="Diddy Accused Of Forcing Pills Into Male Stripper’s Mouth &amp; Sexually Assaulting Him" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-06T20:00:01+00:00">December 6, 2026</time></div>
         <h2 class="card-title">Diddy Accused Of Forcing Pills Into Male Stripper’s Mouth &amp; Sexually Assaulting Him</h2>
         <p class="card-excerpt">Las Vegas dancer Julian Sapp seeks damages from Diddy after a New York judge set aside a ruling on his trafficking claim.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -195,7 +162,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-charleston-white-vlad-argue-if-it-s-gay-to-screw-your-enemy-/">
       <img src="https://www.vladtv.com/images/size_fs/video-316600.jpg?ver=1796409632" alt="EXCLUSIVE: Charleston White &amp; Vlad Argue if It&#x27;s Gay to screw Your Enemy&#x27;s BM Like 2Pac &amp; Diddy Did" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-06T16:29:00+00:00">December 6, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Charleston White &amp; Vlad Argue if It&#x27;s Gay to screw Your Enemy&#x27;s BM Like 2Pac &amp; Diddy Did</h2>
         <p class="card-excerpt">Part 5: Charleston White: They Had to Kill Mo3, He was a Monster! Part 1: Charleston White on Making it Popular to Snitch in Hip-Hop Vlad and Charleston White r</p>
         <span class="card-link">Read More &rarr;</span>
@@ -205,7 +172,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/suge-claims-tupac-tapes-would-ve-led-to-biggie-diddy-peace-talk/">
       <img src="https://townsquare.media/site/812/files/2026/12/attachment-suge-knight-biggie-tupac-tapes.jpg?w=1200&amp;format=natural" alt="Suge Claims Tupac Tapes Would&#x27;ve Led to Biggie, Diddy Peace Talk" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-05T01:06:45+00:00">December 5, 2026</time></div>
         <h2 class="card-title">Suge Claims Tupac Tapes Would&#x27;ve Led to Biggie, Diddy Peace Talk</h2>
         <p class="card-excerpt">Frederick M. Brown/Getty Images/ The Notorious B.I.G./Tupac Shakur/YouTube (2)</p>
         <span class="card-link">Read More &rarr;</span>
@@ -215,7 +182,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/suge-knight-says-he-would-ve-squashed-issues-with-biggie-and-diddy-if-/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/12/IMG_9259.jpeg" alt="Suge Knight Says He Would’ve Squashed Issues With Biggie And Diddy If Angie Martinez’ Full Tupac Tapes Were Released 30 Years Ago" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-04T23:06:34+00:00">December 4, 2026</time></div>
         <h2 class="card-title">Suge Knight Says He Would’ve Squashed Issues With Biggie And Diddy If Angie Martinez’ Full Tupac Tapes Were Released 30 Years Ago</h2>
         <p class="card-excerpt">Suge Knight believes the full Tupac Shakur interview Angie Martinez recorded decades ago could have changed the course of hip-hop history—and might have created</p>
         <span class="card-link">Read More &rarr;</span>
@@ -225,7 +192,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/suge-knight-would-ve-met-with-biggie-diddy-if-tupac-tapes-had-come-out/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/Suge-Knight-Met-Biggie-Diddy-If-Tupac-Tapes-Came-Out-scaled-e1796418078317.jpg" alt="Suge Knight Would’ve Met With Biggie &amp; Diddy If Tupac Tapes Had Come Out In 1996" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-04T23:00:00+00:00">December 4, 2026</time></div>
         <h2 class="card-title">Suge Knight Would’ve Met With Biggie &amp; Diddy If Tupac Tapes Had Come Out In 1996</h2>
         <p class="card-excerpt">Suge Knight reacted to &quot;The Tupac Tapes with Angie Martinez&quot; from behind bars on a &quot;TMZ Live&quot; segment with Big Boy.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -235,7 +202,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/diddy-sued-by-male-stripper-who-claims-he-was-forced-to-have-sex-durin/">
       <img src="https://imagez.tmz.com/image/50/16by9/2026/12/04/50467761efda42789cd208f192c1c2e9_xl.jpg" alt="Diddy Sued By Male Stripper Who Claims He Was Forced To Have Sex During Freak-Offs" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-04T22:30:28+00:00">December 4, 2026</time></div>
         <h2 class="card-title">Diddy Sued By Male Stripper Who Claims He Was Forced To Have Sex During Freak-Offs</h2>
         <p class="card-excerpt">Diddy forced a male exotic dancer to have sex with women during freak-offs...in one instance, even dragging the man by his penis and attempting to force penetra</p>
         <span class="card-link">Read More &rarr;</span>
@@ -245,7 +212,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/diddy-s-projected-prison-release-date-moved-up-to-january-2028/">
       <img src="https://thesource.com/wp-content/uploads/2026/07/chrome-capture-2026-7-24.jpg" alt="Diddy’s Projected Prison Release Date Moved Up to January 2028" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-01T12:30:53+00:00">December 1, 2026</time></div>
         <h2 class="card-title">Diddy’s Projected Prison Release Date Moved Up to January 2028</h2>
         <p class="card-excerpt">Sean “Diddy” Combs could be released from federal prison earlier than previously projected, with federal records now listing January 22, 2028, as his expected r</p>
         <span class="card-link">Read More &rarr;</span>
@@ -294,22 +261,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -392,24 +343,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -430,183 +366,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

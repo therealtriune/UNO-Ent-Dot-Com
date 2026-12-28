@@ -89,39 +89,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -134,7 +101,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/1090-jake-on-boosie-ynw-melly-sauce-walka-lil-durk-yella-beezy-uncenso/">
       <img src="https://www.vladtv.com/images/size_fs/video-316743.jpg?ver=1798064083" alt="1090 Jake on Boosie, YNW Melly, Sauce Walka, Lil Durk, Yella Beezy (Uncensored Full Interview)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>4 days ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-23T18:14:00+00:00">December 23, 2026</time></div>
         <h2 class="card-title">1090 Jake on Boosie, YNW Melly, Sauce Walka, Lil Durk, Yella Beezy (Uncensored Full Interview)</h2>
         <p class="card-excerpt">1090 Jake returns to VladTV with DJ Vlad for a wide-ranging, uncensored conversation on hip-hop’s biggest legal headlines and street-politics debates. The discu</p>
         <span class="card-link">Read More &rarr;</span>
@@ -144,7 +111,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-fredo-bang-doesn-t-think-killers-should-get-life-only-people/">
       <img src="https://www.vladtv.com/images/size_fs/video-316684.jpg?ver=1797543947" alt="EXCLUSIVE: Fredo Bang Doesn&#x27;t Think Killers Should Get Life, Only People Who Touch Kids" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-17T19:30:00+00:00">December 17, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Fredo Bang Doesn&#x27;t Think Killers Should Get Life, Only People Who Touch Kids</h2>
         <p class="card-excerpt">Part 10: Fredo Bang on Why Lil Durk Beat His Case But Yella Beezy Didn&#x27;t Part 1: Fredo Bang: Boosie Told Concert Promotor to Take Me Off a Show or He Won&#x27;t Perf</p>
         <span class="card-link">Read More &rarr;</span>
@@ -154,7 +121,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-fredo-bang-on-why-lil-durk-beat-his-case-but-yella-beezy-did/">
       <img src="https://www.vladtv.com/images/size_fs/video-316674.jpg?ver=1797451939" alt="EXCLUSIVE: Fredo Bang on Why Lil Durk Beat His Case But Yella Beezy Didn&#x27;t" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-16T16:30:00+00:00">December 16, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Fredo Bang on Why Lil Durk Beat His Case But Yella Beezy Didn&#x27;t</h2>
         <p class="card-excerpt">Part 9: Fredo Bang on Tripping on Edibles: I Thought I Saw the Devil &amp; Went to Hell Part 1: Fredo Bang: Boosie Told Concert Promotor to Take Me Off a Show or He</p>
         <span class="card-link">Read More &rarr;</span>
@@ -164,7 +131,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/lil-durk-sends-prayers-to-david-alston-s-family-after-milwaukee-mosque/">
       <img src="https://allhiphop.com/wp-content/uploads/2022/10/Lil-Durk.jpg" alt="Lil Durk Sends Prayers To David Alston’s Family After Milwaukee Mosque Attack" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-16T01:01:00+00:00">December 16, 2026</time></div>
         <h2 class="card-title">Lil Durk Sends Prayers To David Alston’s Family After Milwaukee Mosque Attack</h2>
         <p class="card-excerpt">Lil Durk shares a prayer for David Alston&#x27;s family as Milwaukee prepares to remember the 21-year-old mosque volunteer.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -174,7 +141,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/when-will-lil-durk-be-released-on-bond/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/2023-10-05T032913Z_446587961_MT1USATODAY21575389_RTRMADP_3_MLS-INTER-MIAMI-CF-AT-CHICAGO-FIRE-4-scaled.jpg" alt="When Will Lil Durk Be Released On Bond?" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T21:00:00+00:00">December 15, 2026</time></div>
         <h2 class="card-title">When Will Lil Durk Be Released On Bond?</h2>
         <p class="card-excerpt">Lil Durk was recently granted bond, although he needs to reach certain milestones before he can officially come home.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -184,7 +151,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-wack100-on-boosie-meek-mill-2pac-lil-durk-yella-beezy-maywea/">
       <img src="https://www.vladtv.com/images/size_fs/video-316670.jpg?ver=1797378032" alt="EXCLUSIVE: Wack100 on Boosie, Meek Mill, 2Pac, Lil Durk, Yella Beezy, Mayweather (Full Interview)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T20:00:00+00:00">December 15, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Wack100 on Boosie, Meek Mill, 2Pac, Lil Durk, Yella Beezy, Mayweather (Full Interview)</h2>
         <p class="card-excerpt">Wack 100 sits down with VladTV for a wide-ranging conversation on the biggest hip hop headlines. He breaks down Meek Mill’s dispute with Live Nation, tour strug</p>
         <span class="card-link">Read More &rarr;</span>
@@ -194,7 +161,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/lil-durk-pays-tribute-to-david-alston-the-milwaukee-mosque-hero/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/2022-05-02T204152Z_1689672434_MT1USATODAY18191477_RTRMADP_3_MLB-LOS-ANGELES-ANGELS-AT-CHICAGO-WHITE-SOX-9-scaled.jpg" alt="Lil Durk Pays Tribute To David Alston, The Milwaukee Mosque Hero" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T19:06:48+00:00">December 15, 2026</time></div>
         <h2 class="card-title">Lil Durk Pays Tribute To David Alston, The Milwaukee Mosque Hero</h2>
         <p class="card-excerpt">Lil Durk is weighing in on the tragic passing of David Alston, who will always be regarded as a hero in Milwaukee.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -204,7 +171,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-charleston-white-on-meek-mill-boosie-lil-durk-yella-beezy-j-/">
       <img src="https://www.vladtv.com/images/size_fs/video-316667.jpg?ver=1797365964" alt="EXCLUSIVE: Charleston White on Meek Mill, Boosie, Lil Durk, Yella Beezy, J Prince (Full Interview)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T17:00:00+00:00">December 15, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Charleston White on Meek Mill, Boosie, Lil Durk, Yella Beezy, J Prince (Full Interview)</h2>
         <p class="card-excerpt">Charleston White returns to VladTV for a wide-ranging conversation on hip-hop, accountability, street politics, and viral controversies. He weighs in on Meek Mi</p>
         <span class="card-link">Read More &rarr;</span>
@@ -214,7 +181,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/lil-durk-honors-david-alston-hero-killed-at-milwaukee-mosque/">
       <img src="https://townsquare.media/site/812/files/2026/12/attachment-lil-durk-david-alston-message-mosque-shooting.jpg?w=1200&amp;format=natural" alt="Lil Durk Honors David Alston, Hero Killed at Milwaukee Mosque" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-14T23:54:09+00:00">December 14, 2026</time></div>
         <h2 class="card-title">Lil Durk Honors David Alston, Hero Killed at Milwaukee Mosque</h2>
         <p class="card-excerpt">Kamil Krzaczynski/Gabe Ginsberg/Getty Images (2)</p>
         <span class="card-link">Read More &rarr;</span>
@@ -224,7 +191,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-charleston-white-thinks-yella-beezy-will-get-an-appeal/">
       <img src="https://www.vladtv.com/images/size_fs/video-316653.jpg?ver=1797026989" alt="EXCLUSIVE: Charleston White Thinks Yella Beezy Will Get an Appeal" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-13T18:00:00+00:00">December 13, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Charleston White Thinks Yella Beezy Will Get an Appeal</h2>
         <p class="card-excerpt">Part 12: Charleston White Predicted Lil Durk Wouldn&#x27;t Get Bond Before He Got Bond Part 1: Charleston White on Making it Popular to Snitch in Hip-Hop Charleston</p>
         <span class="card-link">Read More &rarr;</span>
@@ -234,7 +201,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/otf-jam-admits-he-was-mad-at-himself-for-testifying-against-lil-durk/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/OTF-Jam-Mad-At-Himself-Testifying-Against-Lil-Durk.jpg" alt="OTF Jam Admits He Was Mad At Himself For Testifying Against Lil Durk" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-12T20:00:00+00:00">December 12, 2026</time></div>
         <h2 class="card-title">OTF Jam Admits He Was Mad At Himself For Testifying Against Lil Durk</h2>
         <p class="card-excerpt">OTF Jam recently had an interview with Trap Lore Ross where he spoke about testifying during Lil Durk&#x27;s murder-for-hire trial.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -244,7 +211,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-charleston-white-predicted-lil-durk-wouldn-t-get-bond-before/">
       <img src="https://www.vladtv.com/images/size_fs/video-316652.jpg?ver=1797026202" alt="EXCLUSIVE: Charleston White Predicted Lil Durk Wouldn&#x27;t Get Bond Before He Got Bond" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-12T17:00:00+00:00">December 12, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Charleston White Predicted Lil Durk Wouldn&#x27;t Get Bond Before He Got Bond</h2>
         <p class="card-excerpt">Part 11: Charleston White: All Dallas Cowboy Fans Are Mentally R******d Part 1: Charleston White on Making it Popular to Snitch in Hip-Hop In this VladTV interv</p>
         <span class="card-link">Read More &rarr;</span>
@@ -293,22 +260,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -391,24 +342,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -429,183 +365,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../app.js?v=fc005808" defer></script>
 </body>
 </html>

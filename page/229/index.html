@@ -91,39 +91,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -132,7 +99,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ufc-heavyweight-tallison-teixeira-asks-for-easier-matchups/">
       <img src="../../uno-logo.png" alt="UNO Entertainment" loading="lazy" decoding="async" class="card-thumb card-thumb-fallback">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-30T02:11:55+00:00">November 30, 2026</time></div>
         <h2 class="card-title">UFC heavyweight Tallison Teixeira asks for easier matchups</h2>
         <p class="card-excerpt">Tallison Teixeira wants easier matchups to grow as a fighter.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -142,7 +109,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/joe-budden-recalls-getting-four-bars-on-a-jennifer-lopez-record/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/12/Jennifer-Lopez-1.jpg" alt="Joe Budden Recalls Getting Four Bars On A Jennifer Lopez Record" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-30T02:00:00+00:00">November 30, 2026</time></div>
         <h2 class="card-title">Joe Budden Recalls Getting Four Bars On A Jennifer Lopez Record</h2>
         <p class="card-excerpt">Joe Budden says Jennifer Lopez gave him four bars on a beat he considered his and recalls Ben Affleck walking into the studio.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -152,7 +119,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/vanessa-bryant-denies-not-wanting-lebron-james-to-attend-kobe-and-gigi/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/11/IMG_8600.jpeg" alt="Vanessa Bryant Denies Not Wanting LeBron James to Attend Kobe and Gigi’s Celebration of Life" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-30T01:01:45+00:00">November 30, 2026</time></div>
         <h2 class="card-title">Vanessa Bryant Denies Not Wanting LeBron James to Attend Kobe and Gigi’s Celebration of Life</h2>
         <p class="card-excerpt">Vanessa Bryant has pushed back against claims that she was responsible for LeBron James’ absence from the 2020 celebration of life for her husband, Kobe Bryant,</p>
         <span class="card-link">Read More &rarr;</span>
@@ -162,7 +129,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chicago-rapper-killbill-shot-and-killed-in-bronzeville-at-25/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/11/KIllBill.png" alt="Chicago Rapper KillBill Shot And Killed In Bronzeville At 25" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-30T00:03:00+00:00">November 30, 2026</time></div>
         <h2 class="card-title">Chicago Rapper KillBill Shot And Killed In Bronzeville At 25</h2>
         <p class="card-excerpt">Chicago officials identified 25-year-old rapper KillBill as the man fatally shot on South Federal Street on Friday night.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -172,7 +139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/prayers-up-four-reportedly-dead-one-injured-following-colorado-mcdonal/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Two-People-Reportedly-Killed-In-Shooting-At-Colorado-McDonalds-Suspect-Found-Dead.jpg" alt="Prayers Up! Four Reportedly Dead, One Injured Following Colorado McDonald’s Shooting (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-29T23:14:33+00:00">November 29, 2026</time></div>
         <h2 class="card-title">Prayers Up! Four Reportedly Dead, One Injured Following Colorado McDonald’s Shooting (VIDEO)</h2>
         <p class="card-excerpt">A heartbreaking situation is unfolding in Colorado after an overnight incident at a popular fast-food destination left multiple people dead. Authorities are now</p>
         <span class="card-link">Read More &rarr;</span>
@@ -182,7 +149,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/travis-scott-s-next-album-everything-we-know/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2024-02-25T011722Z_1465634688_MT1USATODAY22610791_RTRMADP_3_MLB-SPRING-TRAINING-HOUSTON-ASTROS-AT-WASHINGTON-NATIONALS-scaled.jpg" alt="Travis Scott’s Next Album: Everything We Know" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-29T23:04:00+00:00">November 29, 2026</time></div>
         <h2 class="card-title">Travis Scott’s Next Album: Everything We Know</h2>
         <p class="card-excerpt">Travis Scott has a sixth album in the works but no title or date. Here is what he has said, what he is listening to, and what to watch for next.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -192,7 +159,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/kylie-jenner-opens-up-about-being-called-the-crimson-chin-in-drunk-khl/">
       <img src="https://imagez.tmz.com/image/10/16by9/2026/11/29/103d26e970c543bbbc35da8dd0fee913_xl.png" alt="Kylie Jenner Opens Up About Being Called the &#x27;Crimson Chin&#x27; in &#x27;Drunk&#x27; Khloé Kardashian Makeup Sesh" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-29T23:00:04+00:00">November 29, 2026</time></div>
         <h2 class="card-title">Kylie Jenner Opens Up About Being Called the &#x27;Crimson Chin&#x27; in &#x27;Drunk&#x27; Khloé Kardashian Makeup Sesh</h2>
         <p class="card-excerpt">Kylie Jenner is opening up about how people used to teasingly call her the &quot;Crimson Chin&quot; before she got lip fillers...in a candid, drunken makeup session with</p>
         <span class="card-link">Read More &rarr;</span>
@@ -202,7 +169,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/glorilla-opens-six-city-casting-call-for-her-glam-team/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/02/GloRilla-1.jpg" alt="GloRilla Opens Six-City Casting Call For Her Glam Team" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-29T23:00:00+00:00">November 29, 2026</time></div>
         <h2 class="card-title">GloRilla Opens Six-City Casting Call For Her Glam Team</h2>
         <p class="card-excerpt">GloRilla opens a six-city search for local beauty pros, asking them to put their best work on Instagram for a chance to style her.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -212,7 +179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chrisean-rock-slams-bitter-critics-and-hurt-mad-blueface-after-reveali/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/11/Chrisean-Rock-Slams-‘Bitter-Critics-And-‘Hurt-Mad-Blueface-After-Revealing-Shes-Pregnant-Again-Is-Ready-To-Care-For-Baby-No.-2-On-Her-Own-Like-For-Chrisean-Jr.jpg" alt="Chrisean Rock Slams ‘Bitter’ Critics And ‘Hurt &amp; Mad’ Blueface After Revealing She’s Pregnant Again, Is Ready To Care For Baby No. 2 On Her Own Like For Chrisean Jr: ‘I Don’t Need You, Everybody Adding Their 2 Cents Is Delusional’" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-29T22:59:10+00:00">November 29, 2026</time></div>
         <h2 class="card-title">Chrisean Rock Slams ‘Bitter’ Critics And ‘Hurt &amp; Mad’ Blueface After Revealing She’s Pregnant Again, Is Ready To Care For Baby No. 2 On Her Own Like For Chrisean Jr: ‘I Don’t Need You, Everybody Adding Their 2 Cents Is Delusional’</h2>
         <p class="card-excerpt">Chrisean RocK is slamming “bitter and delusional” critics and her “hurt and mad” ex-fiancée Blueface after realign she is pregnant again with baby number two. R</p>
         <span class="card-link">Read More &rarr;</span>
@@ -222,7 +189,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/meek-mill-and-joe-budden-drag-each-other-after-joe-calls-meek-a-failed/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/11/Meek-Mill-And-Joe-Budden-Drag-Each-Other-After-Joe-Calls-Meek-A-‘Failed-Rapper-Who-Sells-The-Same-Amount-Of-Tickets-As-His-Podcast.jpg" alt="Meek Mill And Joe Budden Drag Each Other After Joe Calls Meek A ‘Failed Rapper’ Who Sells The Same Amount Of Tickets As His Podcast" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-29T22:46:13+00:00">November 29, 2026</time></div>
         <h2 class="card-title">Meek Mill And Joe Budden Drag Each Other After Joe Calls Meek A ‘Failed Rapper’ Who Sells The Same Amount Of Tickets As His Podcast</h2>
         <p class="card-excerpt">Meek Mill and Joe Budden were dragging each other for filth last night after the rapper-turned-podcaster called Meek a “failed rapper” who sells the same amount</p>
         <span class="card-link">Read More &rarr;</span>
@@ -232,7 +199,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/blueface-strongly-denies-being-the-father-of-chrisean-rock-s-second-ch/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/11/Blueface-Strongly-Denies-Being-The-Father-Of-Chrisean-Rocks-Second-Child-Shares-Social-Sleuths-Searching-Slamming-Conception-Details.jpg" alt="Blueface Strongly Denies Being The Father Of Chrisean Rock’s Second Child, Shares Social Sleuths Searching &amp; Slamming Conception Details" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-29T22:39:14+00:00">November 29, 2026</time></div>
         <h2 class="card-title">Blueface Strongly Denies Being The Father Of Chrisean Rock’s Second Child, Shares Social Sleuths Searching &amp; Slamming Conception Details</h2>
         <p class="card-excerpt">While Chrisean Rock is sure Blueface is the father of her second child, the “Thotiana” rapper strongly denies that being the case. Along with his mother Karliss</p>
         <span class="card-link">Read More &rarr;</span>
@@ -242,7 +209,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/loyalty-points-nick-young-sets-the-internet-off-after-saying-men-shoul/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Nick-Young-Sets-The-Internet-OFF-After-Saying-Men-Should-Be-Rewarded-For-Not-Cheating-e1795988320592.jpg" alt="Loyalty Points?! Nick Young Sets The Internet OFF After Saying Men Should Be Rewarded For Not Cheating (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-29T22:37:02+00:00">November 29, 2026</time></div>
         <h2 class="card-title">Loyalty Points?! Nick Young Sets The Internet OFF After Saying Men Should Be Rewarded For Not Cheating (VIDEO)</h2>
         <p class="card-excerpt">Whew, chileeeee! Nick Young has social media popping OFF after sharing his take on cheating. The former NBA player says men should rack up loyalty points for st</p>
         <span class="card-link">Read More &rarr;</span>
@@ -285,22 +252,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -383,24 +334,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -421,183 +357,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../app.js?v=fc005808" defer></script>
 </body>
 </html>

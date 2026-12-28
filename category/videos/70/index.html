@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -131,7 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-anthony-scaramucci-vlad-debate-crypto-vs-stocks/">
       <img src="https://www.vladtv.com/images/size_fs/video-316352.jpg?ver=1793386552" alt="EXCLUSIVE: Anthony Scaramucci &amp; Vlad Debate Crypto vs Stocks" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-31T18:00:00+00:00">October 31, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Anthony Scaramucci &amp; Vlad Debate Crypto vs Stocks</h2>
         <p class="card-excerpt">Anthony Scaramucci sits down with Vlad for a sharp discussion on portfolio strategy, Bitcoin adoption, and the case for crypto alongside traditional equities.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -141,7 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-medellin-cartel-co-founder-carlos-lehder-on-being-released-f/">
       <img src="https://www.vladtv.com/images/size_fs/video-316349.jpg?ver=1793381808" alt="EXCLUSIVE: Medellin Cartel Co-founder Carlos Lehder on Being Released from Prison After 33 Years" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-31T17:30:00+00:00">October 31, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Medellin Cartel Co-founder Carlos Lehder on Being Released from Prison After 33 Years</h2>
         <p class="card-excerpt">Part 11: Medellin Cartel Co-founder Carlos Lehder on Being Depicted in Netflix &quot;Narcos&quot; Series Part 1: Medellin Cartel Co-Founder Carlos Lehder on Meeting Bosto</p>
         <span class="card-link">Read More &rarr;</span>
@@ -151,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/13-disney-world-employees-reportedly-arrested-in-florida-human-traffic/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/10/13-Disney-World-Employees-Among-281-Arrested-In-Florida-Human-Trafficking-And-Child-Predator-Bust-VIDEO.jpg" alt="13 Disney World Employees Reportedly Arrested In Florida Human Trafficking &amp; Child Predator Investigation (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-31T17:25:21+00:00">October 31, 2026</time></div>
         <h2 class="card-title">13 Disney World Employees Reportedly Arrested In Florida Human Trafficking &amp; Child Predator Investigation (VIDEO)</h2>
         <p class="card-excerpt">A major law enforcement operation in Florida is raising serious concerns after authorities revealed some unexpected names and workplaces connected to a sweeping</p>
         <span class="card-link">Read More &rarr;</span>
@@ -161,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/that-s-how-you-feel-kevin-gates-speaks-on-giving-dreka-gates-over-1m-f/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/10/Desjahs-Split-FIs-20.png" alt="That’s How You Feel? Kevin Gates Speaks On Giving Dreka Gates Over $1M From Music Catalog Sale Amid Divorce (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-31T17:09:59+00:00">October 31, 2026</time></div>
         <h2 class="card-title">That’s How You Feel? Kevin Gates Speaks On Giving Dreka Gates Over $1M From Music Catalog Sale Amid Divorce (VIDEO)</h2>
         <p class="card-excerpt">Kevin Gates is making it clear he isn’t sweating the seven-figure payout coming Dreka Gates’ way amid their ongoing divorce. The rapper recently broke his silen</p>
         <span class="card-link">Read More &rarr;</span>
@@ -171,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-memo600-answers-vladtv-s-crip-mac-question/">
       <img src="https://www.vladtv.com/images/size_fs/video-316345.jpg?ver=1793372928" alt="EXCLUSIVE: Memo600 Answers VladTV&#x27;s &quot;Crip Mac Question&quot;" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-31T17:00:00+00:00">October 31, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Memo600 Answers VladTV&#x27;s &quot;Crip Mac Question&quot;</h2>
         <p class="card-excerpt">Part 13: Memo600 on Bloodhound Q50 Killed in Chicago Part 1: Memo600 on His Brother &quot;Lil Steve&quot; Getting Shot &amp; Killed In his first VladTV sit-down, Chicago rapp</p>
         <span class="card-link">Read More &rarr;</span>
@@ -181,7 +148,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-former-death-row-inmate-william-noguera-reacts-to-chicago-s-/">
       <img src="https://www.vladtv.com/images/size_fs/video-316342.jpg?ver=1793371569" alt="EXCLUSIVE: Former Death Row Inmate William Noguera Reacts to Chicago&#x27;s &quot;Savage Life&quot;" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-31T16:30:00+00:00">October 31, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Former Death Row Inmate William Noguera Reacts to Chicago&#x27;s &quot;Savage Life&quot;</h2>
         <p class="card-excerpt">Part 11: William Noguera on Witnessing Killings on Death Row: You Can Smell Blood in the Air Part 1: William Noguera on Killing His Abusive Girlfriend&#x27;s Mother</p>
         <span class="card-link">Read More &rarr;</span>
@@ -191,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-g-dep-on-diddy-returning-his-publishing-while-he-was-in-pris/">
       <img src="https://www.vladtv.com/images/size_fs/video-316334.jpg?ver=1793285440" alt="EXCLUSIVE: G.Dep on Diddy Returning His Publishing While He was In Prison" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-31T16:00:00+00:00">October 31, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: G.Dep on Diddy Returning His Publishing While He was In Prison</h2>
         <p class="card-excerpt">Part 9: G.Dep on Other Prison Inmates Questioning Why He Confessed to Murder Part 1: G.Dep on Growing Up in Harlem During Crack Era, Selling Drugs as a Teen In</p>
         <span class="card-link">Read More &rarr;</span>
@@ -201,7 +168,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/latto-has-fans-questioning-their-productivity-after-showing-how-she-ju/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/10/Latto-Has-Fans-Questioning-Their-Productivity-After-Showing-How-She-Juggles-Motherhood-Tour-Life.jpg" alt="Latto Has Fans Questioning Their Productivity After Showing How She Juggles Motherhood &amp; Tour Life (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-31T15:30:23+00:00">October 31, 2026</time></div>
         <h2 class="card-title">Latto Has Fans Questioning Their Productivity After Showing How She Juggles Motherhood &amp; Tour Life (VIDEO)</h2>
         <p class="card-excerpt">Big Mama stays booked and busy! Latto gave fans a behind-the-scenes look at how she juggles motherhood and life on tour, and it’s safe to say she’s making EVERY</p>
         <span class="card-link">Read More &rarr;</span>
@@ -211,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/a-ap-rocky-arrives-in-fortnite-with-anime-style-and-exclusive-in-game-/">
       <img src="https://thesource.com/wp-content/uploads/2026/10/AAP-Rocky-Fortnite-Shop-Bundle.jpg" alt="A$AP Rocky Arrives in Fortnite with Anime Style and Exclusive In-Game Gear" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-31T06:02:00+00:00">October 31, 2026</time></div>
         <h2 class="card-title">A$AP Rocky Arrives in Fortnite with Anime Style and Exclusive In-Game Gear</h2>
         <p class="card-excerpt">ASAP Rocky is making his debut in Fortnite on November 1, reimagined in an anime aesthetic alongside ONE PIECE’s Straw Hat crew aboard his own battleship. Insid</p>
         <span class="card-link">Read More &rarr;</span>
@@ -221,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/so-precious-jania-meshell-has-fans-in-their-feels-after-sharing-a-swee/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/10/Jania-Meshell-Has-Fans-In-Their-Feels-After-Sharing-A-Sweet-Peek-At-Her-Newborn-Son-e1793411974610.jpg" alt="So Precious! Jania Meshell Has Fans In Their Feels After Sharing A Sweet Peek At Her Newborn Son (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-31T02:42:09+00:00">October 31, 2026</time></div>
         <h2 class="card-title">So Precious! Jania Meshell Has Fans In Their Feels After Sharing A Sweet Peek At Her Newborn Son (VIDEO)</h2>
         <p class="card-excerpt">Jania Meshell has fans catching major baby fever after confirming the arrival of her newborn son. Jania previously shared a video just hours before seemingly we</p>
         <span class="card-link">Read More &rarr;</span>
@@ -231,7 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/it-s-over-deenthegreat-hints-at-going-solo-after-adrien-broner-alleged/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/10/GettyImages-2291243785-e1793401650604.jpg" alt="It’s Over? DeenTheGreat Hints At Going Solo After Adrien Broner Allegedly Leaves Him Behind To Party (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-30T23:56:32+00:00">October 30, 2026</time></div>
         <h2 class="card-title">It’s Over? DeenTheGreat Hints At Going Solo After Adrien Broner Allegedly Leaves Him Behind To Party (VIDEO)</h2>
         <p class="card-excerpt">It looks like DeenTheGreat may be ready to call it quits on his duo with Adrien Broner after seemingly feeling left behind. A viral livestream clip shows Deen e</p>
         <span class="card-link">Read More &rarr;</span>
@@ -241,7 +208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-vladstocks-vlad-buys-more-shares-in-a-major-position-after-y/">
       <img src="https://www.vladtv.com/images/size_fs/video-316363.jpg?ver=1793399946" alt="EXCLUSIVE: VladStocks: Vlad Buys More Shares in a Major Position After Yesterday&#x27;s Bloodbath" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-30T22:39:00+00:00">October 30, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: VladStocks: Vlad Buys More Shares in a Major Position After Yesterday&#x27;s Bloodbath</h2>
         <p class="card-excerpt">Part 40: VladStocks: Nvidia Just Made the Biggest Stock Repurchase of All Time, Time to Buy? Vlad returns with a VladStocks portfolio update after a sharp tech</p>
         <span class="card-link">Read More &rarr;</span>
@@ -291,22 +258,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -389,24 +340,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -427,183 +363,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

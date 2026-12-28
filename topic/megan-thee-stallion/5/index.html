@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -135,7 +102,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/megan-thee-stallion-details-heartbreak-after-klay-thompson-split/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/megan-scaled-e1790721227512.jpg" alt="Megan Thee Stallion Details Heartbreak After Klay Thompson Split" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-29T22:41:52+00:00">September 29, 2026</time></div>
         <h2 class="card-title">Megan Thee Stallion Details Heartbreak After Klay Thompson Split</h2>
         <p class="card-excerpt">Behind the measured breakup statement, Megan Thee Stallion says her split from Klay Thompson left her shocked and struggling.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -145,7 +112,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tina-tuesday-freestyle-song-by-megan-thee-stallion/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/tina-tuesday-freestyle.jpg" alt="Tina Tuesday Freestyle – Song by Megan Thee Stallion" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-29T17:14:10+00:00">September 29, 2026</time></div>
         <h2 class="card-title">Tina Tuesday Freestyle – Song by Megan Thee Stallion</h2>
         <p class="card-excerpt">Megan Thee Stallion is preparing a new album, and on Tuesday, she delivered a fresh freestyle for her fans.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -155,7 +122,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/are-you-here-for-this-megan-thee-stallion-is-performing-and-getting-he/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/09/img_8314-1024x611.jpeg" alt="Are You Here For This?! Megan Thee Stallion Is Performing and Getting Her Wings at the Victoria’s Secret Fashion Show!" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-29T16:46:09+00:00">September 29, 2026</time></div>
         <h2 class="card-title">Are You Here For This?! Megan Thee Stallion Is Performing and Getting Her Wings at the Victoria’s Secret Fashion Show!</h2>
         <p class="card-excerpt">#Socialites, here’s some exciting news to kick off your week. The ultimate Hot Girl is officially hitting the stage at the Victoria&#x27;s Secret Fashion Show, and t</p>
         <span class="card-link">Read More &rarr;</span>
@@ -165,7 +132,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/megan-thee-stallion-says-victoria-s-secret-fashion-show-fulfills-her-d/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/01/Megan-Thee-Stallion-2.jpg" alt="Megan Thee Stallion Says Victoria’s Secret Fashion Show Fulfills Her Dream" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-29T15:38:22+00:00">September 29, 2026</time></div>
         <h2 class="card-title">Megan Thee Stallion Says Victoria’s Secret Fashion Show Fulfills Her Dream</h2>
         <p class="card-excerpt">Megan Thee Stallion celebrates a dream booking at the 2026 Victoria’s Secret show as she revives Tina Snow and prepares new music.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -175,7 +142,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/jason-lee-claims-megan-thee-stallion-has-a-drinking-problem/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/12/Megan-Thee-Stallion-1.jpg" alt="Jason Lee Claims Megan Thee Stallion Has A Drinking Problem" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-22T18:20:00+00:00">September 22, 2026</time></div>
         <h2 class="card-title">Jason Lee Claims Megan Thee Stallion Has A Drinking Problem</h2>
         <p class="card-excerpt">Jason Lee is once again raising questions about Megan Thee Stallion and alcohol based on his observations. Facts or fake news?</p>
         <span class="card-link">Read More &rarr;</span>
@@ -185,7 +152,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tory-lanez-is-going-on-tour-sort-of/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/tory-lanez-tour-scaled.jpg" alt="Tory Lanez Is Going On Tour…Sort Of" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>14 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-16T13:11:28+00:00">September 16, 2026</time></div>
         <h2 class="card-title">Tory Lanez Is Going On Tour…Sort Of</h2>
         <p class="card-excerpt">Tory Lanez is serving a 10-year sentence for shooting Megan Thee Stallion, but now, he is set to host a &quot;Not on Tor, Tour.&quot;</p>
         <span class="card-link">Read More &rarr;</span>
@@ -195,7 +162,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/snoop-dogg-hosts-2026-mtv-vmas-as-cardi-b-drake-and-megan-thee-stallio/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/09/Snoop-Dogg.jpg" alt="Snoop Dogg Hosts 2026 MTV VMAs As Cardi B, Drake And Megan Thee Stallion Compete" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>15 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-10T21:02:00+00:00">September 10, 2026</time></div>
         <h2 class="card-title">Snoop Dogg Hosts 2026 MTV VMAs As Cardi B, Drake And Megan Thee Stallion Compete</h2>
         <p class="card-excerpt">Snoop Dogg hosts the 2026 MTV VMAs as Cardi B, Drake, Megan Thee Stallion and more compete for Best Hip-Hop honors.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -205,7 +172,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/megan-thee-stallion-reveals-why-klay-thompson-relationship-ended/">
       <img src="https://townsquare.media/site/812/files/2026/09/attachment-megan-thee-stallion-klay-thompson.jpg?w=1200&amp;format=natural" alt="Megan Thee Stallion Reveals Why Klay Thompson Relationship Ended" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>15 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-09T21:20:07+00:00">September 9, 2026</time></div>
         <h2 class="card-title">Megan Thee Stallion Reveals Why Klay Thompson Relationship Ended</h2>
         <p class="card-excerpt">Raymond Hall/Getty Images</p>
         <span class="card-link">Read More &rarr;</span>
@@ -215,7 +182,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/whew-megan-thee-stallion-reflects-on-klay-thompson-breakup-how-she-fee/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/09/Megan-Thee-Stallion-Reflects-On-Breakup-With-Klay-Thompson-Instyle-Magazine-copy-e1788980009374.jpg" alt="Whew! Megan Thee Stallion Reflects On Klay Thompson Breakup &amp; How She Feels Months Later" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>15 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-09T19:47:02+00:00">September 9, 2026</time></div>
         <h2 class="card-title">Whew! Megan Thee Stallion Reflects On Klay Thompson Breakup &amp; How She Feels Months Later</h2>
         <p class="card-excerpt">Megan Thee Stallion is finally giving details about her breakup with Klay Thompson, four months after the news shocked the Hotties. At the time, she teased the</p>
         <span class="card-link">Read More &rarr;</span>
@@ -225,7 +192,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/megan-thee-stallion-describes-being-on-edge-during-klay-thompson-relat/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/2023-04-03T021311Z_1216809090_MT1USATODAY20379764_RTRMADP_3_MEGAN-THEE-STALLION-ARRIVES-FOR-THE-CMT-AWARDS-AT-THE-MOODY-1-scaled.jpg" alt="Megan Thee Stallion Describes Being “On Edge” During Klay Thompson Relationship" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>15 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-09T17:26:03+00:00">September 9, 2026</time></div>
         <h2 class="card-title">Megan Thee Stallion Describes Being “On Edge” During Klay Thompson Relationship</h2>
         <p class="card-excerpt">Megan Thee Stallion details the discomfort she felt during her relationship with Klay Thompson.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -235,7 +202,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/megan-thee-stallion-says-relationship-with-klay-thompson-was-like-bein/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/07/Megan-Thee-Stallion-and-Klay-Thompson.jpg" alt="Megan Thee Stallion Says Relationship With Klay Thompson Was Like Being Put Through A Washer &amp; Dryer" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>15 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-09T17:02:25+00:00">September 9, 2026</time></div>
         <h2 class="card-title">Megan Thee Stallion Says Relationship With Klay Thompson Was Like Being Put Through A Washer &amp; Dryer</h2>
         <p class="card-excerpt">Megan Thee Stallion reveals she felt constantly on edge during her relationship with Klay Thompson and is now reclaiming her independence.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -245,7 +212,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/megan-thee-stallion-admits-she-was-losing-myself-in-very-rough-relatio/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/09/img_6080-1024x611.jpeg" alt="Megan Thee Stallion Admits She Was “Losing Myself” In “Very Rough” Relationship With Klay Thompson, Says She’s Now “Finding Me Again”" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>15 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-09T16:47:04+00:00">September 9, 2026</time></div>
         <h2 class="card-title">Megan Thee Stallion Admits She Was “Losing Myself” In “Very Rough” Relationship With Klay Thompson, Says She’s Now “Finding Me Again”</h2>
         <p class="card-excerpt">Five months after she publicly announced the end of her relationship with Dallas Mavericks star Klay Thompson, and just as many months since she accused him of</p>
         <span class="card-link">Read More &rarr;</span>
@@ -294,22 +261,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -392,24 +343,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -430,183 +366,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

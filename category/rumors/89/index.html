@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -131,7 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ken-urker-s-mom-weighs-in-on-daughter-autumn-s-feud-with-gypsy-rose-bl/">
       <img src="https://imagez.tmz.com/image/22/16by9/2026/11/19/22195e1841da4831b899976a726a5b57_xl.png" alt="Ken Urker&#x27;s Mom Weighs in on Daughter Autumn&#x27;s Feud with Gypsy Rose Blanchard" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T23:10:54+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Ken Urker&#x27;s Mom Weighs in on Daughter Autumn&#x27;s Feud with Gypsy Rose Blanchard</h2>
         <p class="card-excerpt">Ken Urker&#x27;s mother says she&#x27;s staying out of her daughter Autumn&#x27;s feud with Gypsy Rose Blanchard...though she thinks they&#x27;d squash the beef if they just sat do</p>
         <span class="card-link">Read More &rarr;</span>
@@ -141,7 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/hailey-bieber-s-dad-stephen-baldwin-sued-for-allegedly-causing-6-milli/">
       <img src="https://imagez.tmz.com/image/88/16by9/2026/11/19/88f15656c0c649c4998318e61b3efb1d_xl.jpg" alt="Hailey Bieber&#x27;s Dad Stephen Baldwin Sued For Allegedly Causing $6 Million In Damages to Fancy Hotel" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T23:00:41+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Hailey Bieber&#x27;s Dad Stephen Baldwin Sued For Allegedly Causing $6 Million In Damages to Fancy Hotel</h2>
         <p class="card-excerpt">Stephen Baldwin&#x27;s in a bit of hot water … he&#x27;s facing a 7-figure lawsuit for allegedly messing with a hotel sprinkler system and causing a ton of damage … TMZ h</p>
         <span class="card-link">Read More &rarr;</span>
@@ -151,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/miley-cyrus-getting-married-this-weekend-to-fianc-maxx-morando/">
       <img src="https://imagez.tmz.com/image/ce/16by9/2026/11/19/ce00d54630c64aa0bfcc9650d5028b9e_xl.jpg" alt="Miley Cyrus Getting Married This Weekend to Fiancé Maxx Morando" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T22:43:43+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Miley Cyrus Getting Married This Weekend to Fiancé Maxx Morando</h2>
         <p class="card-excerpt">Miley Cyrus is about to get the best of both worlds...&#x27;cause she&#x27;s getting married to fiancé Maxx Morando this weekend...TMZ has learned. Sources with direct kn</p>
         <span class="card-link">Read More &rarr;</span>
@@ -161,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/kim-zolciak-sticks-by-kroy-biermann-jr-amid-uncertain-attendance-at-br/">
       <img src="https://imagez.tmz.com/image/36/16by9/2026/11/19/36dca02be4d74a0fa29fdff57c040d34_xl.jpg" alt="Kim Zolciak Sticks By Kroy Biermann Jr. Amid Uncertain Attendance at Brielle&#x27;s Wedding" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T22:35:10+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Kim Zolciak Sticks By Kroy Biermann Jr. Amid Uncertain Attendance at Brielle&#x27;s Wedding</h2>
         <p class="card-excerpt">Kim Zolciak is standing ten toes down behind her son KJ Biermann amid alarming sexual assault allegations against him...even with her daughter Brielle&#x27;s wedding</p>
         <span class="card-link">Read More &rarr;</span>
@@ -171,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ronnie-radke-buys-lavish-malibu-mansion-pays-nearly-10m-in-cash/">
       <img src="https://imagez.tmz.com/image/19/16by9/2026/11/19/19ceb6d24d0f4de4aebd1ff5e642d1ae_xl.jpg" alt="Ronnie Radke Buys Lavish Malibu Mansion, Pays Nearly $10M in Cash" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T22:00:33+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Ronnie Radke Buys Lavish Malibu Mansion, Pays Nearly $10M in Cash</h2>
         <p class="card-excerpt">Ronnie Radke&#x27;s living the luxe life...because he just dropped nearly $10 million on a posh pad in Malibu, TMZ has learned. Real estate sources tell TMZ...the Fa</p>
         <span class="card-link">Read More &rarr;</span>
@@ -181,7 +148,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/busty-babe-lit-up-by-the-christmas-tree-guess-who/">
       <img src="https://imagez.tmz.com/image/6d/16by9/2026/11/19/6db5bd5ec212435d894cd60f5373b998_xl.jpg" alt="Busty Babe Lit Up By The Christmas Tree -- Guess Who!" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T22:00:02+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Busty Babe Lit Up By The Christmas Tree -- Guess Who!</h2>
         <p class="card-excerpt">Step right up to this gift, &#x27;cuz a lady in red-hot lingerie a day keeps the doctor away, and who needs a mistletoe when you&#x27;ve got THIS kind of holiday magic! S</p>
         <span class="card-link">Read More &rarr;</span>
@@ -191,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/patrick-stewart-s-cause-of-death-revealed/">
       <img src="https://imagez.tmz.com/image/16/16by9/2026/10/29/16da307e9b7f45158144f7c7ea6fd8ca_xl.jpg" alt="Patrick Stewart&#x27;s Cause of Death Revealed" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T21:23:12+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Patrick Stewart&#x27;s Cause of Death Revealed</h2>
         <p class="card-excerpt">Sir Patrick Stewart died from Alzheimer&#x27;s disease and Lewy body dementia...TMZ has learned. Stewart&#x27;s death certificate lists cardiopulmonary arrest and a neuro</p>
         <span class="card-link">Read More &rarr;</span>
@@ -201,7 +168,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/cincinnati-zoo-hippo-fiona-dies-after-swallowing-child-s-hat/">
       <img src="https://imagez.tmz.com/image/eb/16by9/2026/11/19/eb96f171b56940a885058e53bdd4da8f_xl.jpg" alt="Cincinnati Zoo Hippo Fiona Dies After Swallowing Child&#x27;s Hat" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T21:20:02+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Cincinnati Zoo Hippo Fiona Dies After Swallowing Child&#x27;s Hat</h2>
         <p class="card-excerpt">Fiona -- a popular hippo at the Cincinnati Zoo and Botanical Gardens -- has died after swallowing a child&#x27;s hat...the zoo announced on Thursday. The zoo posted</p>
         <span class="card-link">Read More &rarr;</span>
@@ -211,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/report-chris-brown-diamond-brown-reach-temporary-child-support-agreeme/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Chris-Brown-Diamond-raises-child-support-12000-fans-.jpg" alt="REPORT: Chris Brown &amp; Diamond Brown Reach Temporary Child Support Agreement Following Her Apparent Request For $45K Per Month" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T20:16:53+00:00">November 19, 2026</time></div>
         <h2 class="card-title">REPORT: Chris Brown &amp; Diamond Brown Reach Temporary Child Support Agreement Following Her Apparent Request For $45K Per Month</h2>
         <p class="card-excerpt">Chris Brown has reportedly agreed to raise Diamond Brown‘s child support for their daughter, Lovely Brown, after she filed to increase his monthly payments from</p>
         <span class="card-link">Read More &rarr;</span>
@@ -221,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/6-must-haves-for-your-cold-weather-wardrobe/">
       <img src="https://imagez.tmz.com/image/73/16by9/2026/11/19/737bc068a2b14240a31ca0882a592cd5_xl.jpg" alt="6 Must-Haves for Your Cold Weather Wardrobe!" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T19:30:03+00:00">November 19, 2026</time></div>
         <h2 class="card-title">6 Must-Haves for Your Cold Weather Wardrobe!</h2>
         <p class="card-excerpt">TMZ may collect a share of sales or other compensation from links on this page. Now that the temps are dropping and you have to say so long to short sleeves, yo</p>
         <span class="card-link">Read More &rarr;</span>
@@ -231,7 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/rod-wave-faces-child-support-petition-after-previously-denying-paterni/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2023-10-22T094718Z_1138029068_MT1USATODAY21709572_RTRMADP_3_ROD-WAVE-PERFORMS-AT-A-SOLD-OUT-FISERV-FORUM-IN-MILWAUKEE-ON-scaled.jpg" alt="Rod Wave Faces Child Support Petition After Previously Denying Paternity Claims" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T19:30:00+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Rod Wave Faces Child Support Petition After Previously Denying Paternity Claims</h2>
         <p class="card-excerpt">Rod Wave faces a child support petition after previously denying paternity claims. Here&#x27;s what we know about the latest legal development.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -241,7 +208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/jackson-5-member-marlon-jackson-reveals-stage-4-prostate-cancer-diagno/">
       <img src="https://imagez.tmz.com/image/ef/16by9/2026/11/19/efae09db2fa74d438a75a5a105b6f20e_xl.jpg" alt="Jackson 5 Member Marlon Jackson Reveals Stage 4 Prostate Cancer Diagnosis" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T17:44:15+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Jackson 5 Member Marlon Jackson Reveals Stage 4 Prostate Cancer Diagnosis</h2>
         <p class="card-excerpt">Jackson 5 member Marlon Jackson has revealed that he&#x27;s been battling prostate cancer for the last four years...and currently it&#x27;s stage 4. He revealed his diagn</p>
         <span class="card-link">Read More &rarr;</span>
@@ -291,22 +258,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -389,24 +340,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -427,183 +363,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

@@ -89,39 +89,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -134,7 +101,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/the-weeknd-michael-mcdonald-team-up-for-incredible-gta-vi-medley-at-th/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/2022-08-31T180028Z_1317615373_MT1USATODAY18957489_RTRMADP_3_THE-WEEKND-PERFORMS-AT-STATE-FARM-STADIUM-IN-GLENDALE-ON-scaled.jpg" alt="The Weeknd &amp; Michael McDonald Team Up For Incredible “GTA VI” Medley At The Game Awards" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T19:12:22+00:00">December 11, 2026</time></div>
         <h2 class="card-title">The Weeknd &amp; Michael McDonald Team Up For Incredible “GTA VI” Medley At The Game Awards</h2>
         <p class="card-excerpt">The Weeknd and Michael McDonald are two of the most iconic contributors to the GTA VI soundtrack, and they graced The Game Awards stage.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -144,7 +111,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/carbon-copy-the-game-s-son-harlem-taylor-has-social-media-seeing-doubl/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/The-Game-Son-Harlem-Taylor-Has-Social-Media-Seeing-Double-After-Sharing-Rare-NEW-Photos-e1796248278699.jpg" alt="Carbon Copy! The Game’s Son Harlem Taylor Has Social Media Seeing Double After Sharing Rare NEW Photos" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-02T23:03:36+00:00">December 2, 2026</time></div>
         <h2 class="card-title">Carbon Copy! The Game’s Son Harlem Taylor Has Social Media Seeing Double After Sharing Rare NEW Photos</h2>
         <p class="card-excerpt">The Game’s eldest son, Harlem Taylor, has the internet seeing double after dropping some rare new photos on social media. Harlem had folks doing a double take a</p>
         <span class="card-link">Read More &rarr;</span>
@@ -154,7 +121,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/the-game-celebrates-47th-birthday-with-kanye-west-in-attendance-today-/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/Screenshot-2026-12-01-at-2.42.31-PM.png" alt="The Game Celebrates 47th Birthday With Kanye West In Attendance: “Today I Celebrate Myself, For Myself”" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-02T00:49:00+00:00">December 2, 2026</time></div>
         <h2 class="card-title">The Game Celebrates 47th Birthday With Kanye West In Attendance: “Today I Celebrate Myself, For Myself”</h2>
         <p class="card-excerpt">The Game celebrated his 47th birthday Sunday with his children and Kanye West at a restaurant.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -164,7 +131,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/charlamagne-tha-god-reveals-what-he-thinks-of-gta-vi-after-appearing-i/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2026-04-14T224647Z_591819875_MT1USATODAY28727847_RTRMADP_3_NCAA-WOMENS-BASKETBALL-FINAL-FOUR-NATIONAL-CHAMPIONSHIP-SOUTH-CAROLINA-AT-UCLA-4-scaled.jpg" alt="Charlamagne Tha God Reveals What He Thinks Of GTA VI After Appearing In The Game" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-26T19:00:00+00:00">November 26, 2026</time></div>
         <h2 class="card-title">Charlamagne Tha God Reveals What He Thinks Of GTA VI After Appearing In The Game</h2>
         <p class="card-excerpt">Charlamagne Tha God is in &quot;GTA VI,&quot; and he believes it might be one of the biggest monocultural events of our lifetime.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -174,7 +141,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/the-game-goes-on-lengthy-conspiracy-theory-filled-rant-following-gramm/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/fresh-album-the-game-the-documentary-iii-v0-0WKyJyUxHVDtqXp3shY1q1MWHsQ1bxVz79z3osguaAI-e1794856605203.webp" alt="The Game Goes On Lengthy &amp; Conspiracy Theory-Filled Rant Following Grammys Snub" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-16T22:00:00+00:00">November 16, 2026</time></div>
         <h2 class="card-title">The Game Goes On Lengthy &amp; Conspiracy Theory-Filled Rant Following Grammys Snub</h2>
         <p class="card-excerpt">The Game&#x27;s new album, &quot;The Documentary III&quot; was not nominated for a Grammy, and now, the artist is giving his take on the situation.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -184,7 +151,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/the-game-blasts-grammy-snub-warns-new-artists-against-selling-out/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/01/Game.jpg" alt="The Game Blasts Grammy Snub &amp; Warns New Artists Against Selling Out" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-16T18:00:00+00:00">November 16, 2026</time></div>
         <h2 class="card-title">The Game Blasts Grammy Snub &amp; Warns New Artists Against Selling Out</h2>
         <p class="card-excerpt">The Game takes his Grammy frustration beyond The Documentary III, calling out industry pressure while saluting fellow rappers.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -194,7 +161,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/unreleased-lost-files-album-by-the-game/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/Unreleased-Lost-Files.jpg" alt="Unreleased Lost Files – Album by The Game" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>8 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-30T13:06:03+00:00">October 30, 2026</time></div>
         <h2 class="card-title">Unreleased Lost Files – Album by The Game</h2>
         <p class="card-excerpt">The Game has unexpectedly come through with a 10-track project featuring songs from a bygone era that were never released.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -204,7 +171,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/awww-original-cast-of-the-game-reunites-for-the-show-s-20th-anniversar/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/10/The-Game-original-cast-reunites-20-Year-anniversary-CW-.jpg" alt="Awww! Original Cast Of ‘The Game’ Reunites For The Show’s 20th Anniversary And Fans React (PHOTOS)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>10 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-13T12:36:45+00:00">October 13, 2026</time></div>
         <h2 class="card-title">Awww! Original Cast Of ‘The Game’ Reunites For The Show’s 20th Anniversary And Fans React (PHOTOS)</h2>
         <p class="card-excerpt">Roomies! Can you believe that it’s been 20 years since ‘The Game’ first premiered on the CW?! The sitcom debuted in October of 2006, and the original cast recen</p>
         <span class="card-link">Read More &rarr;</span>
@@ -214,7 +181,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/the-game-explains-kendrick-lamar-reference-on-the-documentary-iii/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/The-Game-Explains-Kendrick-Lamar-Reference-The-Documentary-III.jpg" alt="The Game Explains Kendrick Lamar Reference On “The Documentary III”" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-03T16:01:22+00:00">October 3, 2026</time></div>
         <h2 class="card-title">The Game Explains Kendrick Lamar Reference On “The Documentary III”</h2>
         <p class="card-excerpt">The Game referenced Kendrick Lamar various times on &quot;The Documentary III,&quot; some of which got him in hot water with fans.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -224,7 +191,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/the-game-sues-umg-for-500k-over-failed-drillmatic-promo-report/">
       <img src="https://townsquare.media/site/812/files/2026/10/attachment-the-game-umg-lawsuit-drillmatic.jpg?w=1200&amp;format=natural" alt="The Game Sues UMG for $500K Over Failed Drillmatic Promo - Report" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-02T21:38:25+00:00">October 2, 2026</time></div>
         <h2 class="card-title">The Game Sues UMG for $500K Over Failed Drillmatic Promo - Report</h2>
         <p class="card-excerpt">The Game/YouTube/100 Entertainment/Virgin Music Label/Sheldon Cooper/SOPA Images/Getty Images</p>
         <span class="card-link">Read More &rarr;</span>
@@ -234,7 +201,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/the-game-s-company-sues-umg-for-500k-over-alleged-album-promotion-fail/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/12/Game.jpg" alt="The Game’s Company Sues UMG For $500K Over Alleged Album Promotion Failures" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-02T16:02:20+00:00">October 2, 2026</time></div>
         <h2 class="card-title">The Game’s Company Sues UMG For $500K Over Alleged Album Promotion Failures</h2>
         <p class="card-excerpt">The Game&#x27;s label seeks damages over its promotional deal as Priscilla Rainey pursues assets tied to her sexual battery award.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -244,7 +211,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/the-game-claims-label-left-six-figures-in-album-marketing-money-unspen/">
       <img src="https://imagez.tmz.com/image/41/16by9/2026/10/01/419d6009ef864ecd83123eb1ecd6acf7_xl.jpg" alt="The Game Claims Label Left Six Figures in Album Marketing Money Unspent And It Hurt Sales" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-01T23:45:26+00:00">October 1, 2026</time></div>
         <h2 class="card-title">The Game Claims Label Left Six Figures in Album Marketing Money Unspent And It Hurt Sales</h2>
         <p class="card-excerpt">The Game&#x27;s company says his record label promised a half-million bucks to push his album &quot;Drillmatic -- Heart vs. Mind&quot;...but claims it left most of that money</p>
         <span class="card-link">Read More &rarr;</span>
@@ -293,22 +260,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -391,24 +342,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -429,183 +365,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../app.js?v=fc005808" defer></script>
 </body>
 </html>

@@ -89,39 +89,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -134,7 +101,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/jay-z-s-spotify-audience-climbs-to-53-7-million-as-halftime-debut-near/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/09/Jay-Z-4.jpg" alt="Jay-Z’s Spotify Audience Climbs To 53.7 Million As Halftime Debut Nears" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>11 hours ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-27T10:00:00+00:00">December 27, 2026</time></div>
         <h2 class="card-title">Jay-Z’s Spotify Audience Climbs To 53.7 Million As Halftime Debut Nears</h2>
         <p class="card-excerpt">Jay-Z reaches 53.7 million Spotify monthly listeners, his highest total in Kworb&#x27;s tracking window since March 2023.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -144,7 +111,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/clint-eastwood-dies-at-96-but-his-influence-runs-deep-in-hip-hop/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/12/clint-eastwood-instar-50249572.jpg" alt="Clint Eastwood Dies At 96, But His Influence Runs Deep In Hip-Hop" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 days ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-25T02:20:16+00:00">December 25, 2026</time></div>
         <h2 class="card-title">Clint Eastwood Dies At 96, But His Influence Runs Deep In Hip-Hop</h2>
         <p class="card-excerpt">Clint Eastwood&#x27;s Westerns inspired generations of Hip-Hop lyrics, from Big Daddy Kane to Jay-Z, Eminem and Gorillaz.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -154,7 +121,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/jay-z-taps-daughter-rumi-carter-to-narrate-super-bowl-lxi-halftime-sho/">
       <img src="https://thesource.com/wp-content/uploads/2026/12/image-24.jpg" alt="Jay-Z Taps Daughter Rumi Carter to Narrate Super Bowl LXI Halftime Show Trailer" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>4 days ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-23T11:43:53+00:00">December 23, 2026</time></div>
         <h2 class="card-title">Jay-Z Taps Daughter Rumi Carter to Narrate Super Bowl LXI Halftime Show Trailer</h2>
         <p class="card-excerpt">Jay-Z has tapped his daughter, Rumi Carter, to narrate the first promotional trailer for his upcoming Super Bowl LXI halftime show. Released Monday, the New Yor</p>
         <span class="card-link">Read More &rarr;</span>
@@ -164,7 +131,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/baby-beyonc-rumi-carter-s-voice-wows-fans-in-promo-for-jay-z-s-upcomin/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/Rumi-Carter-Voice-Fan-Reactions-Commercial-Jay-Z-Super-Bowl-Halftime-Performance-Beyonce.png" alt="Baby Beyoncé? Rumi Carter’s Voice Wows Fans In Promo For Jay-Z’s Upcoming Super Bowl Halftime Performance (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>5 days ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-22T21:15:18+00:00">December 22, 2026</time></div>
         <h2 class="card-title">Baby Beyoncé? Rumi Carter’s Voice Wows Fans In Promo For Jay-Z’s Upcoming Super Bowl Halftime Performance (VIDEO)</h2>
         <p class="card-excerpt">The Carter kids are growin’ up! Beyhive got a chance to see Blue Ivy earn her spot as a dancer on her mother’s tour and even join her father, Jay-Z, during a pe</p>
         <span class="card-link">Read More &rarr;</span>
@@ -174,7 +141,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/joe-budden-stirs-up-kanye-west-jay-z-super-bowl-reunion-rumors/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/10/Copy-of-AllHipHop-78.jpg" alt="Joe Budden Stirs Up Kanye West &amp; Jay-Z Super Bowl Reunion Rumors" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>6 days ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-21T01:10:07+00:00">December 21, 2026</time></div>
         <h2 class="card-title">Joe Budden Stirs Up Kanye West &amp; Jay-Z Super Bowl Reunion Rumors</h2>
         <p class="card-excerpt">Joe Budden revisits JAY-Z’s Super Bowl surprises as speculation about a possible Kanye West reunion continues to intrigue Hip-Hop fans.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -184,7 +151,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/young-thug-says-he-d-rather-be-jay-z-than-nas/">
       <img src="https://townsquare.media/site/812/files/2026/12/attachment-thug-hov-nas.jpg?w=1200&amp;format=natural" alt="Young Thug Says He’d Rather Be Jay-Z Than Nas" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-18T17:13:25+00:00">December 18, 2026</time></div>
         <h2 class="card-title">Young Thug Says He’d Rather Be Jay-Z Than Nas</h2>
         <p class="card-excerpt">Phillip Faraone/Getty Images for GQ/Robin L Marshall/Getty Images/BG048/Bauer-Griffin/GC Images</p>
         <span class="card-link">Read More &rarr;</span>
@@ -194,7 +161,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tap-in-stassie-karanikolaou-beyonc-jay-z-harry-potter-delilah-belle-ha/">
       <img src="https://imagez.tmz.com/image/33/16by9/2026/12/17/33e5db53f54c42deb740d4dad9521083_xl.png" alt="Tap-In: Stassie Karanikolaou, Beyoncé, Jay-Z, &#x27;Harry Potter,&#x27; Delilah Belle Hamlin" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-18T08:45:16+00:00">December 18, 2026</time></div>
         <h2 class="card-title">Tap-In: Stassie Karanikolaou, Beyoncé, Jay-Z, &#x27;Harry Potter,&#x27; Delilah Belle Hamlin</h2>
         <p class="card-excerpt">Calling all you mighty Millennials, ballin&#x27; Boomers, groovy Gen X-ers and everyone else...we&#x27;re tappin&#x27; y&#x27;all into this week&#x27;s hottest stories, packed with sexy</p>
         <span class="card-link">Read More &rarr;</span>
@@ -204,7 +171,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-jay-z-says-roc-nation-lost-80m-deal-after-sexual-assault-all/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/09/Jay-Z-4.jpg" alt="EXCLUSIVE: Jay-Z Says Roc Nation Lost $80M Deal After Sexual Assault Allegations" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-17T18:00:00+00:00">December 17, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Jay-Z Says Roc Nation Lost $80M Deal After Sexual Assault Allegations</h2>
         <p class="card-excerpt">Jay-Z says a Roc Nation deal had a $20 million minimum fee and would have paid $80 million if the contract had gone ahead.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -214,7 +181,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/beyonc-to-perform-with-jay-z-at-super-bowl-halftime-show-report/">
       <img src="https://imagez.tmz.com/image/44/16by9/2026/12/16/4456d3cfa29f43aa87faf05c0e4d3c74_xl.jpg" alt="Beyoncé to Perform With Jay-Z at Super Bowl Halftime Show, Report" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-16T21:13:22+00:00">December 16, 2026</time></div>
         <h2 class="card-title">Beyoncé to Perform With Jay-Z at Super Bowl Halftime Show, Report</h2>
         <p class="card-excerpt">Beyoncé sounds like she will be joining Jay-Z on stage when her husband takes over the halftime show at the upcoming Super Bowl. According to Entertainment Toni</p>
         <span class="card-link">Read More &rarr;</span>
@@ -224,7 +191,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/beyonc-to-reportedly-perform-alongside-ja-z-at-the-super-bowl/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/2020-02-02T224015Z_1987133464_NOCID_RTRMADP_3_NFL-SUPER-BOWL-LIV-SAN-FRANCISCO-49ERS-VS-KANSAS-CITY-CHIEFS-scaled.jpg" alt="Beyoncé To Reportedly Perform Alongside JAŸ-Z At The Super Bowl" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-16T20:52:07+00:00">December 16, 2026</time></div>
         <h2 class="card-title">Beyoncé To Reportedly Perform Alongside JAŸ-Z At The Super Bowl</h2>
         <p class="card-excerpt">A new report suggests that Beyonce will, indeed, be performing with Jay-Z at the Super Bowl in February.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -234,7 +201,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/big-sean-credits-jay-z-with-helping-clear-the-godzilla-sample-on-the-b/">
       <img src="https://allhiphop.com/wp-content/uploads/2024/08/Big-Sean.png" alt="Big Sean Credits Jay-Z With Helping Clear The Godzilla Sample On ‘The Baddest’" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-12T23:30:00+00:00">December 12, 2026</time></div>
         <h2 class="card-title">Big Sean Credits Jay-Z With Helping Clear The Godzilla Sample On ‘The Baddest’</h2>
         <p class="card-excerpt">Big Sean traces a sample on &quot;The Baddest&quot; from a Japanese movie theme to a Detroit dance record and a call from Jay-Z.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -244,7 +211,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/dame-dash-dares-jay-z-to-have-an-interview-with-him-about-roc-a-fella/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/Dame-Dash-Jay-Z-Interview-Roc-A-Fella-scaled.jpg" alt="Dame Dash Dares Jay-Z To Have An Interview With Him About Roc-A-Fella" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-12T17:00:00+00:00">December 12, 2026</time></div>
         <h2 class="card-title">Dame Dash Dares Jay-Z To Have An Interview With Him About Roc-A-Fella</h2>
         <p class="card-excerpt">Dame Dash recently sat down on &quot;The Prince Miller Show&quot; to discuss his longtime beef with Jay-Z and their many disagreements.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -293,22 +260,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -391,24 +342,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -429,183 +365,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../app.js?v=fc005808" defer></script>
 </body>
 </html>

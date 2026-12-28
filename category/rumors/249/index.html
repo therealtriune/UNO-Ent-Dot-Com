@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -131,7 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/christa-pike-made-eerie-noises-after-injections-in-botched-execution/">
       <img src="https://imagez.tmz.com/image/1c/16by9/2026/10/01/1c5136610eae4c0fa94f7bd53a292b95_xl.png" alt="Christa Pike Made Eerie Noises After Injections In Botched Execution" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-01T19:52:54+00:00">October 1, 2026</time></div>
         <h2 class="card-title">Christa Pike Made Eerie Noises After Injections In Botched Execution</h2>
         <p class="card-excerpt">Christa Pike made some horrific noises for nearly an hour during her botched execution...and one local TV news anchor who was there is describing it for us...an</p>
         <span class="card-link">Read More &rarr;</span>
@@ -141,7 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/blueface-cops-rush-to-l-a-home-after-swatting-call-voices-concerns-abo/">
       <img src="https://imagez.tmz.com/image/fe/16by9/2026/10/01/fef01bd35b514e8a9bc32f44fed63a63_xl.png" alt="Blueface: Cops Rush To L.A. Home After Swatting Call Voices Concerns About Child" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-01T19:20:33+00:00">October 1, 2026</time></div>
         <h2 class="card-title">Blueface: Cops Rush To L.A. Home After Swatting Call Voices Concerns About Child</h2>
         <p class="card-excerpt">Cops were called to Blueface&#x27;s Los Angeles-area home twice after multiple swatting attempts...TMZ has learned. Law enforcement sources tell TMZ...when Los Angel</p>
         <span class="card-link">Read More &rarr;</span>
@@ -151,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chris-brown-s-former-housekeeper-accepts-reduced-9-5m-payout-in-dog-bi/">
       <img src="https://imagez.tmz.com/image/e9/16by9/2026/10/01/e96b0473cd6b4a379a5b7f8c9f1dec24_xl.jpg" alt="Chris Brown&#x27;s Former Housekeeper Accepts Reduced $9.5M Payout in Dog Bite Case" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-01T19:11:53+00:00">October 1, 2026</time></div>
         <h2 class="card-title">Chris Brown&#x27;s Former Housekeeper Accepts Reduced $9.5M Payout in Dog Bite Case</h2>
         <p class="card-excerpt">Chris Brown&#x27;s former housekeeper has agreed to accept a lower damages award in her dog bite case against the singer after a judge gave her a choice -- accept th</p>
         <span class="card-link">Read More &rarr;</span>
@@ -161,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/christa-pike-s-ex-tadaryl-shipp-who-helped-murder-colleen-slemmer-rema/">
       <img src="https://imagez.tmz.com/image/eb/16by9/2026/10/01/eb329c6c5f304696b77650db5dbe650d_xl.jpg" alt="Christa Pike&#x27;s Ex Tadaryl Shipp, Who Helped Murder Colleen Slemmer, Remains In Prison" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-01T19:10:31+00:00">October 1, 2026</time></div>
         <h2 class="card-title">Christa Pike&#x27;s Ex Tadaryl Shipp, Who Helped Murder Colleen Slemmer, Remains In Prison</h2>
         <p class="card-excerpt">Christa Pike&#x27;s ex-boyfriend -- who helped her torture and kill a 19-year-old woman -- is still locked up...but he&#x27;s taking steps to change his scenery. Tadaryl</p>
         <span class="card-link">Read More &rarr;</span>
@@ -171,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/christa-pike-s-lawyers-call-for-death-sentence-to-be-commuted-after-fa/">
       <img src="https://imagez.tmz.com/image/6b/16by9/2026/10/01/6b4d1004df3a4f048963e01e1e759d37_xl.png" alt="Christa Pike&#x27;s Lawyers Call for Death Sentence to Be Commuted After Failed Execution" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-01T17:52:17+00:00">October 1, 2026</time></div>
         <h2 class="card-title">Christa Pike&#x27;s Lawyers Call for Death Sentence to Be Commuted After Failed Execution</h2>
         <p class="card-excerpt">Christa Pike&#x27;s attorneys are calling on Tennessee to commute her death sentence after her failed execution...saying Pike was actually helping the execution team</p>
         <span class="card-link">Read More &rarr;</span>
@@ -181,7 +148,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/christa-pike-s-lawyer-says-she-s-critically-ill-in-hospital-not-comato/">
       <img src="https://imagez.tmz.com/image/73/16by9/2026/10/01/7358f05b54f84a8db54f9225aff3fe57_xl.jpg" alt="Christa Pike&#x27;s Lawyer Says She&#x27;s Critically Ill in Hospital, Not Comatose" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-01T17:47:48+00:00">October 1, 2026</time></div>
         <h2 class="card-title">Christa Pike&#x27;s Lawyer Says She&#x27;s Critically Ill in Hospital, Not Comatose</h2>
         <p class="card-excerpt">Christa Pike&#x27;s botched execution attempt took a serious toll on her...with her lawyer saying she&#x27;s in bad shape in the hospital -- but making it clear she&#x27;s not</p>
         <span class="card-link">Read More &rarr;</span>
@@ -191,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chrisean-rock-moves-back-in-with-blueface-and-gets-visited-by-the-poli/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/2023-10-23T001441Z_36419639_MT1USATODAY21713344_RTRMADP_3_NFL-PITTSBURGH-STEELERS-AT-LOS-ANGELES-RAMS-6-scaled.jpg" alt="Chrisean Rock Moves Back In With Blueface And Gets Visited By The Police" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-01T17:46:10+00:00">October 1, 2026</time></div>
         <h2 class="card-title">Chrisean Rock Moves Back In With Blueface And Gets Visited By The Police</h2>
         <p class="card-excerpt">Chrisean Rock and Blueface are living together again, but it didn&#x27;t take long for the police to show up and cause a scene.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -201,7 +168,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/gettin-serious-social-media-reacts-after-tia-mowry-s-boyfriend-shares-/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/10/Social-Media-Reacts-After-Tia-Mowry-Boyfriend-Shares-Clips-From-Their-Apparent-Trip-To-His-Hometown-VIDEO-PHOTOS.jpg" alt="Gettin’ Serious? Social Media Reacts After Tia Mowry’s Boyfriend Shares Clips From Their Apparent Trip To His Hometown" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-01T16:44:42+00:00">October 1, 2026</time></div>
         <h2 class="card-title">Gettin’ Serious? Social Media Reacts After Tia Mowry’s Boyfriend Shares Clips From Their Apparent Trip To His Hometown</h2>
         <p class="card-excerpt">Social media users are reacting after Tia Mowry‘s boyfriend, Javoné Williams, shared clips from their apparent trip to his hometown of Cleveland, Ohio.RELATED:</p>
         <span class="card-link">Read More &rarr;</span>
@@ -211,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tmz-nyp-the-low-down-today-s-gripping-stories-diddy-gets-dinged-over-s/">
       <img src="https://imagez.tmz.com/image/c5/16by9/2026/10/01/c59ad1bf1bbe453da868014c0bbc6d5a_xl.jpg" alt="TMZ, NYP &#x27;The Low Down&#x27; Today&#x27;s Gripping Stories: Diddy Gets Dinged Over Special Treatment Claims" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-01T15:52:09+00:00">October 1, 2026</time></div>
         <h2 class="card-title">TMZ, NYP &#x27;The Low Down&#x27; Today&#x27;s Gripping Stories: Diddy Gets Dinged Over Special Treatment Claims</h2>
         <p class="card-excerpt">Diddy&#x27;s back in solitary confinement amid allegations that he&#x27;s enjoying massages, fancy meals, a contraband phone and booze, and inmates doing his chores in pr</p>
         <span class="card-link">Read More &rarr;</span>
@@ -221,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/congressional-staff-planned-expensive-european-trip-on-taxpayer-s-dime/">
       <img src="https://imagez.tmz.com/image/f5/16by9/2026/10/01/f5dc68c880fc42baba5efc25bc697ddf_xl.jpg" alt="Congressional Staff Planned Expensive European Trip on Taxpayer&#x27;s Dime Before Midterms" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-01T15:43:05+00:00">October 1, 2026</time></div>
         <h2 class="card-title">Congressional Staff Planned Expensive European Trip on Taxpayer&#x27;s Dime Before Midterms</h2>
         <p class="card-excerpt">Working for House Speaker Mike Johnson has its perks...you can plan a wonderful trip to Italy and France on the taxpayers&#x27; dime, and even try to visit a Ferrari</p>
         <span class="card-link">Read More &rarr;</span>
@@ -231,7 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/why-wale-regrets-his-dating-choices-i-lost-the-opportunity-to-love-sit/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/10/Why-Wale-Regrets-His-Dating-Choices-SITSR-Exclusive.png" alt="Why Wale Regrets His Dating Choices: “I Lost The Opportunity To Love” | SITSR (Exclusive)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-01T15:41:50+00:00">October 1, 2026</time></div>
         <h2 class="card-title">Why Wale Regrets His Dating Choices: “I Lost The Opportunity To Love” | SITSR (Exclusive)</h2>
         <p class="card-excerpt">On this episode of ‘Stepping Into The Shade Room,’ artist Wale is sitting down. And getting candid about love, dating, and his music career. Specifically, Wale</p>
         <span class="card-link">Read More &rarr;</span>
@@ -241,7 +208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/donald-trump-curses-out-time-after-being-asked-if-mitch-mcconnell-shou/">
       <img src="https://imagez.tmz.com/image/82/16by9/2026/10/01/82a8fb7c542346ba95abe33a8a5de6cd_xl.jpg" alt="Donald Trump Curses Out TIME After Being Asked If Mitch McConnell Should Resign" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>12 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-01T15:30:52+00:00">October 1, 2026</time></div>
         <h2 class="card-title">Donald Trump Curses Out TIME After Being Asked If Mitch McConnell Should Resign</h2>
         <p class="card-excerpt">President Trump was asked point-blank whether Mitch McConnell should resign over his health...but he never actually answered -- instead, he lit into TIME for as</p>
         <span class="card-link">Read More &rarr;</span>
@@ -291,22 +258,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -389,24 +340,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -427,183 +363,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -135,7 +102,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-wack100-on-boosie-meek-mill-2pac-lil-durk-yella-beezy-maywea/">
       <img src="https://www.vladtv.com/images/size_fs/video-316670.jpg?ver=1797378032" alt="EXCLUSIVE: Wack100 on Boosie, Meek Mill, 2Pac, Lil Durk, Yella Beezy, Mayweather (Full Interview)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T20:00:00+00:00">December 15, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Wack100 on Boosie, Meek Mill, 2Pac, Lil Durk, Yella Beezy, Mayweather (Full Interview)</h2>
         <p class="card-excerpt">Wack 100 sits down with VladTV for a wide-ranging conversation on the biggest hip hop headlines. He breaks down Meek Mill’s dispute with Live Nation, tour strug</p>
         <span class="card-link">Read More &rarr;</span>
@@ -145,7 +112,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-fredo-bang-on-tripping-on-edibles-i-thought-i-saw-the-devil-/">
       <img src="https://www.vladtv.com/images/size_fs/video-316669.jpg?ver=1797371870" alt="EXCLUSIVE: Fredo Bang on Tripping on Edibles: I Thought I Saw the Devil &amp; Went to Hell" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T18:30:00+00:00">December 15, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Fredo Bang on Tripping on Edibles: I Thought I Saw the Devil &amp; Went to Hell</h2>
         <p class="card-excerpt">Part 8: Fredo Bang Plays &quot;This or That&quot; with Louisiana Rappers Part 1: Fredo Bang: Boosie Told Concert Promotor to Take Me Off a Show or He Won&#x27;t Perform Fredo</p>
         <span class="card-link">Read More &rarr;</span>
@@ -155,7 +122,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-charleston-white-on-meek-mill-boosie-lil-durk-yella-beezy-j-/">
       <img src="https://www.vladtv.com/images/size_fs/video-316667.jpg?ver=1797365964" alt="EXCLUSIVE: Charleston White on Meek Mill, Boosie, Lil Durk, Yella Beezy, J Prince (Full Interview)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-15T17:00:00+00:00">December 15, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Charleston White on Meek Mill, Boosie, Lil Durk, Yella Beezy, J Prince (Full Interview)</h2>
         <p class="card-excerpt">Charleston White returns to VladTV for a wide-ranging conversation on hip-hop, accountability, street politics, and viral controversies. He weighs in on Meek Mi</p>
         <span class="card-link">Read More &rarr;</span>
@@ -165,7 +132,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-fredo-bang-plays-this-or-that-with-louisiana-rappers/">
       <img src="https://www.vladtv.com/images/size_fs/video-316662.jpg?ver=1797278132" alt="EXCLUSIVE: Fredo Bang Plays &quot;This or That&quot; with Louisiana Rappers" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-14T20:00:00+00:00">December 14, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Fredo Bang Plays &quot;This or That&quot; with Louisiana Rappers</h2>
         <p class="card-excerpt">Part 7: Fredo Bang: Boosie &amp; I Should Punch Each Other in the Mouth Before Things Escalate Part 1: Fredo Bang: Boosie Told Concert Promotor to Take Me Off a Sho</p>
         <span class="card-link">Read More &rarr;</span>
@@ -175,7 +142,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-jose-bodega-on-how-a-legal-gun-in-his-backpack-turned-into-a/">
       <img src="https://www.vladtv.com/images/size_fs/video-316660.jpg?ver=1797267373" alt="EXCLUSIVE: Jose Bodega on How a Legal Gun in His Backpack Turned into a Federal Case" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-14T15:30:00+00:00">December 14, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Jose Bodega on How a Legal Gun in His Backpack Turned into a Federal Case</h2>
         <p class="card-excerpt">Part 6: Jose Bodega on Kewon White Killing Mo3 &amp; Shooting Boosie Days Later Part 1: Jose Bodega: Rainwater Lied on Vlad TV About Yella Beezy&#x27;s Crew Shooting Roy</p>
         <span class="card-link">Read More &rarr;</span>
@@ -185,7 +152,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-vlad-responds-to-boosie-saying-i-don-t-give-a-damn-about-the/">
       <img src="https://www.vladtv.com/images/size_fs/video-316657.jpg?ver=1797261995" alt="EXCLUSIVE: Vlad Responds to Boosie Saying I Don&#x27;t Give a Damn About the Black Community Supporting Me" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-14T11:26:00+00:00">December 14, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Vlad Responds to Boosie Saying I Don&#x27;t Give a Damn About the Black Community Supporting Me</h2>
         <p class="card-excerpt">DJ Vlad addresses Boosie Badazz’s claim that he disrespected Black supporters, clarifying the tweet at the center of their latest VladTV feud and emphasizing hi</p>
         <span class="card-link">Read More &rarr;</span>
@@ -195,7 +162,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-fredo-bang-boosie-i-should-punch-each-other-in-the-mouth-bef/">
       <img src="https://www.vladtv.com/images/size_fs/video-316647.jpg?ver=1797018876" alt="EXCLUSIVE: Fredo Bang: Boosie &amp; I Should Punch Each Other in the Mouth Before Things Escalate" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-13T17:00:00+00:00">December 13, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Fredo Bang: Boosie &amp; I Should Punch Each Other in the Mouth Before Things Escalate</h2>
         <p class="card-excerpt">Part 6: Fredo Bang on Detectives Harassing Him to Testify in YNW Melly Murder Trial Part 1: Fredo Bang: Boosie Told Concert Promotor to Take Me Off a Show or He</p>
         <span class="card-link">Read More &rarr;</span>
@@ -205,7 +172,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-jose-bodega-on-kewon-white-killing-mo3-shooting-boosie-days-/">
       <img src="https://www.vladtv.com/images/size_fs/video-316644.jpg?ver=1797014340" alt="EXCLUSIVE: Jose Bodega on Kewon White Killing Mo3 &amp; Shooting Boosie Days Later" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-13T16:30:00+00:00">December 13, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Jose Bodega on Kewon White Killing Mo3 &amp; Shooting Boosie Days Later</h2>
         <p class="card-excerpt">Part 5: Jose Bodega on Mo3 Posting Pictures With His Opp&#x27;s Kids Part 1: Jose Bodega: Rainwater Lied on Vlad TV About Yella Beezy&#x27;s Crew Shooting Roy Lee Jose Bo</p>
         <span class="card-link">Read More &rarr;</span>
@@ -215,7 +182,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-fredo-bang-on-detectives-harassing-him-to-testify-in-ynw-mel/">
       <img src="https://www.vladtv.com/images/size_fs/video-316646.jpg?ver=1797014285" alt="EXCLUSIVE: Fredo Bang on Detectives Harassing Him to Testify in YNW Melly Murder Trial" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-12T16:30:00+00:00">December 12, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Fredo Bang on Detectives Harassing Him to Testify in YNW Melly Murder Trial</h2>
         <p class="card-excerpt">Part 5: Fredo Bang: I Handle My Own Business, Boosie Needs a Manager Part 1: Fredo Bang: Boosie Told Concert Promotor to Take Me Off a Show or He Won&#x27;t Perform</p>
         <span class="card-link">Read More &rarr;</span>
@@ -225,7 +192,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-fredo-bang-i-handle-my-own-business-boosie-needs-a-manager/">
       <img src="https://www.vladtv.com/images/size_fs/video-316645.jpg?ver=1797013603" alt="EXCLUSIVE: Fredo Bang: I Handle My Own Business, Boosie Needs a Manager" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T17:30:00+00:00">December 11, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Fredo Bang: I Handle My Own Business, Boosie Needs a Manager</h2>
         <p class="card-excerpt">Part 4: Fredo Bang on Boosie &amp; Vlad Beef: Boosie&#x27;s a Scavenger Part 1: Fredo Bang: Boosie Told Concert Promotor to Take Me Off a Show or He Won&#x27;t Perform Fredo</p>
         <span class="card-link">Read More &rarr;</span>
@@ -235,7 +202,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-fredo-bang-on-boosie-vlad-beef-boosie-s-a-scavenger/">
       <img src="https://www.vladtv.com/images/size_fs/video-316637.jpg?ver=1796940504" alt="EXCLUSIVE: Fredo Bang on Boosie &amp; Vlad Beef: Boosie&#x27;s a Scavenger" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-10T21:08:00+00:00">December 10, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Fredo Bang on Boosie &amp; Vlad Beef: Boosie&#x27;s a Scavenger</h2>
         <p class="card-excerpt">Fredo Bang sits down with DJ Vlad to react to Vlad’s public fallout with Boosie Badazz, offering his take on the dispute over interview money and calling Boosie</p>
         <span class="card-link">Read More &rarr;</span>
@@ -245,7 +212,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-fredo-bang-on-dissing-boosie-on-they-hate-my-youngboy-dissin/">
       <img src="https://www.vladtv.com/images/size_fs/video-316628.jpg?ver=1796841748" alt="EXCLUSIVE: Fredo Bang on Dissing Boosie on &quot;They Hate My&quot;, YoungBoy Dissing Boosie&#x27;s Dead Homies" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-09T18:00:00+00:00">December 9, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Fredo Bang on Dissing Boosie on &quot;They Hate My&quot;, YoungBoy Dissing Boosie&#x27;s Dead Homies</h2>
         <p class="card-excerpt">In this VladTV interview, Fredo Bang breaks down the release of “They Hate My” and the video’s layered references, as DJ Vlad presses him on whether certain bar</p>
         <span class="card-link">Read More &rarr;</span>
@@ -294,22 +261,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -392,24 +343,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -430,183 +366,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>
