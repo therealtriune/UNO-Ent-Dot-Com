@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -131,7 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/megan-fox-flashes-sexy-stare-in-first-look-at-exclusive-paid-content-p/">
       <img src="https://imagez.tmz.com/image/c0/16by9/2026/10/09/c01ad7648dc44731b24105314849e058_xl.jpg" alt="Megan Fox Flashes Sexy Stare in First Look at Exclusive Paid-Content Page" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T18:21:50+00:00">October 9, 2026</time></div>
         <h2 class="card-title">Megan Fox Flashes Sexy Stare in First Look at Exclusive Paid-Content Page</h2>
         <p class="card-excerpt">Megan Fox has been a Hollywood heartthrob for years...and now she&#x27;s going to make beaucoup bucks on it -- announcing she&#x27;ll be posting sexy snaps on her exclusi</p>
         <span class="card-link">Read More &rarr;</span>
@@ -141,7 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/adam-sandler-gets-an-eyeful-filming-grown-ups-3-on-nude-beach/">
       <img src="https://imagez.tmz.com/image/19/16by9/2026/10/09/191827435ae9407a9f43c8179a0c5565_xl.jpg" alt="Adam Sandler Gets an Eyeful Filming &#x27;Grown Ups 3&#x27; on Nude Beach" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T17:45:38+00:00">October 9, 2026</time></div>
         <h2 class="card-title">Adam Sandler Gets an Eyeful Filming &#x27;Grown Ups 3&#x27; on Nude Beach</h2>
         <p class="card-excerpt">Adam Sandler&#x27;s used to busting balls with his comedy...but now it&#x27;s getting literal...because the funny man found himself getting an eyeful of a dude&#x27;s junk on</p>
         <span class="card-link">Read More &rarr;</span>
@@ -151,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/jane-doe-defendant-wants-letitia-james-removed-from-cornell-investigat/">
       <img src="https://imagez.tmz.com/image/89/16by9/2026/10/08/89541ce5da61427a9129c8932460c554_xl.jpg" alt="Jane Doe Defendant Wants Letitia James Removed From Cornell Investigation" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T17:07:31+00:00">October 9, 2026</time></div>
         <h2 class="card-title">Jane Doe Defendant Wants Letitia James Removed From Cornell Investigation</h2>
         <p class="card-excerpt">Teny Geragos, who is representing Winston Lee, one of the Cornell frat bros accused in the Jane Doe case, is calling foul and wants New York Attorney General Le</p>
         <span class="card-link">Read More &rarr;</span>
@@ -161,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ben-affleck-gets-in-fights-with-kids-who-taunt-him-over-online-video-g/">
       <img src="https://imagez.tmz.com/image/72/16by9/2026/10/09/72cc202aebcd44e7913be87a6d8f715d_xl.png" alt="Ben Affleck Gets in Fights with Kids Who Taunt Him Over Online Video Games" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T16:57:59+00:00">October 9, 2026</time></div>
         <h2 class="card-title">Ben Affleck Gets in Fights with Kids Who Taunt Him Over Online Video Games</h2>
         <p class="card-excerpt">Maybe Ben Affleck needs to turn off his proximity chat...because he gets in fights with kids when he&#x27;s gaming. Ben admitted to Jason and Travis Kelce on their &quot;</p>
         <span class="card-link">Read More &rarr;</span>
@@ -171,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/south-carolina-personal-trainer-elena-moore-s-cause-of-death-revealed/">
       <img src="https://imagez.tmz.com/image/8e/16by9/2026/10/09/8eac0314260e45869a9f9da3790888ad_xl.png" alt="South Carolina Personal Trainer Elena Moore&#x27;s Cause of Death Revealed" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T16:55:01+00:00">October 9, 2026</time></div>
         <h2 class="card-title">South Carolina Personal Trainer Elena Moore&#x27;s Cause of Death Revealed</h2>
         <p class="card-excerpt">Elena Katherine Moore&#x27;s died from complications of cardiac dysrhythmia and premature ventricular contractions...the officials announced. The Lexington County Co</p>
         <span class="card-link">Read More &rarr;</span>
@@ -181,7 +148,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/braveone-jones-allegedly-shot-two-people-during-fight-before-trippie-r/">
       <img src="https://imagez.tmz.com/image/3e/16by9/2026/10/09/3eb897fa14164ddaa97838360fdb35d9_xl.jpg" alt="Braveone Jones Allegedly Shot Two People During Fight Before Trippie Redd Raid" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T16:41:42+00:00">October 9, 2026</time></div>
         <h2 class="card-title">Braveone Jones Allegedly Shot Two People During Fight Before Trippie Redd Raid</h2>
         <p class="card-excerpt">Braveone Jones -- the attempted murder suspect arrested in a dramatic police raid at rapper Trippie Redd&#x27;s home in South Florida -- allegedly opened fire on two</p>
         <span class="card-link">Read More &rarr;</span>
@@ -191,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/cornell-concluded-defendant-newell-had-sex-with-jane-doe-without-conse/">
       <img src="https://imagez.tmz.com/image/3f/16by9/2026/10/09/3f27a72995494fb5abc43a28cc30a7f9_xl.jpg" alt="Cornell Concluded Defendant Newell Had Sex with Jane Doe Without Consent" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T16:39:19+00:00">October 9, 2026</time></div>
         <h2 class="card-title">Cornell Concluded Defendant Newell Had Sex with Jane Doe Without Consent</h2>
         <p class="card-excerpt">The Cornell University disciplinary committee expelled Jonathan Newell, a defendant in Jane Doe&#x27;s civil lawsuit, because he had sex with her without her consent</p>
         <span class="card-link">Read More &rarr;</span>
@@ -201,7 +168,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/wale-stat-quo-get-into-it-after-stat-calls-rapper-a-buster/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/wale-rapper-roots-picnic-2024-5.webp" alt="Wale &amp; Stat Quo Get Into It After Stat Calls Rapper A “Buster”" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T16:08:35+00:00">October 9, 2026</time></div>
         <h2 class="card-title">Wale &amp; Stat Quo Get Into It After Stat Calls Rapper A “Buster”</h2>
         <p class="card-excerpt">Stat Quo and Wale clapped back at each other online after Stat and Justin Hunte discussed Wale&#x27;s &quot;everything is a lot&quot; album.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -211,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tmz-nyp-the-low-down-today-s-gripping-stories-frontier-airlines-alterc/">
       <img src="https://imagez.tmz.com/image/3d/16by9/2026/10/09/3dc68b7766b04d919034a6d6d874d0e9_xl.jpg" alt="TMZ, NYP &#x27;The Low Down&#x27; Today&#x27;s Gripping Stories: Frontier Airlines Altercation on Video" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T15:59:51+00:00">October 9, 2026</time></div>
         <h2 class="card-title">TMZ, NYP &#x27;The Low Down&#x27; Today&#x27;s Gripping Stories: Frontier Airlines Altercation on Video</h2>
         <p class="card-excerpt">A Frontier Airlines flight turned into a wrestling match when a mechanical issue prevented tired passengers from getting off the plane...and a male flight atten</p>
         <span class="card-link">Read More &rarr;</span>
@@ -221,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/nfl-legend-mike-ditka-dead-at-86/">
       <img src="https://imagez.tmz.com/image/b1/16by9/2026/10/09/b189cf736dfb4678ba1bc8364e0b6623_xl.jpg" alt="NFL Legend Mike Ditka Dead At 86" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T15:21:22+00:00">October 9, 2026</time></div>
         <h2 class="card-title">NFL Legend Mike Ditka Dead At 86</h2>
         <p class="card-excerpt">Mike Ditka -- one of the most legendary figures in NFL history -- is dead. The Pro Football Hall of Famer&#x27;s family announced his death Friday, saying in a state</p>
         <span class="card-link">Read More &rarr;</span>
@@ -231,7 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/dj-akademiks-calls-kendrick-lamar-a-mood-killer-due-to-drake-playboi-c/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/DJ-Akademiks-Kendrick-Lamar-Mood-Killer-Drake-Playboi-Carti-Collab-scaled.jpg" alt="DJ Akademiks Calls Kendrick Lamar A “Mood Killer” Due To Drake &amp; Playboi Carti Collab" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T14:21:01+00:00">October 9, 2026</time></div>
         <h2 class="card-title">DJ Akademiks Calls Kendrick Lamar A “Mood Killer” Due To Drake &amp; Playboi Carti Collab</h2>
         <p class="card-excerpt">DJ Akademiks claims Kendrick Lamar&#x27;s influence on Playboi Carti&#x27;s &quot;MUSIC&quot; led to a Carti and Drake collab getting scrapped from the tracklist.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -241,7 +208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/plane-crashes-in-ecuador-after-skidding-off-runway-in-harrowing-video/">
       <img src="https://imagez.tmz.com/image/ae/16by9/2026/10/09/ae5b316dcda8445fbc0b2aa035a86d38_xl.png" alt="Plane Crashes In Ecuador After Skidding Off Runway In Harrowing Video" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>11 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-09T14:19:51+00:00">October 9, 2026</time></div>
         <h2 class="card-title">Plane Crashes In Ecuador After Skidding Off Runway In Harrowing Video</h2>
         <p class="card-excerpt">A plane in Ecuador skidded off a runway, fell over the side of a hill, and crashed onto the road below...and the shocking moment was caught on video. Wild foota</p>
         <span class="card-link">Read More &rarr;</span>
@@ -291,22 +258,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -389,24 +340,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -427,183 +363,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

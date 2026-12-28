@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -131,7 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/big-sean-keeps-detroit-entertainment-project-in-motion/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/01/Big-Sean.jpg" alt="Big Sean Keeps Detroit Entertainment Project In Motion" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T05:02:30+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Big Sean Keeps Detroit Entertainment Project In Motion</h2>
         <p class="card-excerpt">Big Sean pursues another Detroit entertainment venture as his hometown creative push draws interest from Jocelyn Benson.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -141,7 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/massive-2027-live-music-lineup-unveiled-featuring-over-50-full-length-/">
       <img src="https://thesource.com/wp-content/uploads/2026/11/1800x900-Summer-Concerts_Hero.webp" alt="Massive 2027 Live Music Lineup Unveiled Featuring Over 50 Full-Length Concerts Nationwide" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T05:00:00+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Massive 2027 Live Music Lineup Unveiled Featuring Over 50 Full-Length Concerts Nationwide</h2>
         <p class="card-excerpt">SeaWorld is turning up the volume for 2027 with an expanded, coast-to-coast live music series spanning more than 50 full-length shows across its parks in Orland</p>
         <span class="card-link">Read More &rarr;</span>
@@ -151,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/woman-accused-of-stealing-nurse-s-identity-earned-131k-as-director-of-/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/11/Woman-Accused-of-Stealing-Nurses-Identity-Earned-131K-as-Director-of-Nursing.png" alt="Woman Accused of Stealing Nurse’s Identity Earned $131K as Director of Nursing" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T04:53:17+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Woman Accused of Stealing Nurse’s Identity Earned $131K as Director of Nursing</h2>
         <p class="card-excerpt">A woman in Wisconsin is accused of stealing another nurse’s identity by falsely claiming to be a registered nurse. According to the Daily Mail, Angel Jacobson,</p>
         <span class="card-link">Read More &rarr;</span>
@@ -161,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ynw-melly-faces-prosecutors-challenge-to-alibi-notice-rap-evidence-mot/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/11/YNW-Melly-942x628.png" alt="YNW Melly Faces Prosecutors’ Challenge To Alibi Notice &amp; Rap Evidence Motions" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T03:30:20+00:00">November 19, 2026</time></div>
         <h2 class="card-title">YNW Melly Faces Prosecutors’ Challenge To Alibi Notice &amp; Rap Evidence Motions</h2>
         <p class="card-excerpt">YNW Melly&#x27;s pretrial calendar fills with fights over witnesses, digital records and attempts to exclude rap evidence.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -171,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/back-to-her-program-tiffanie-ray-flexes-her-luxurious-lifestyle-after-/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Stefon-Diggs-Accused-Of-Abuse-Neglect-Posts-Influencer-Tiffanie-Ray-Suspected-Coparents-Baby-Rumors-2-e1795063358917.jpg" alt="Back To Her Program? Tiffanie Ray Flexes Her Luxurious Lifestyle After Abuse Allegations Against Stefon Diggs" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T02:55:24+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Back To Her Program? Tiffanie Ray Flexes Her Luxurious Lifestyle After Abuse Allegations Against Stefon Diggs</h2>
         <p class="card-excerpt">Just one day after accusing Stefon Diggs of abuse and neglect, Tiffanie Ray appears to be enjoying her luxurious lifestyle. Meanwhile, the NFL player has yet to</p>
         <span class="card-link">Read More &rarr;</span>
@@ -181,7 +148,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/georgia-foster-mom-alleges-teacher-shaved-her-nonverbal-teen-s-pubic-h/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Georgia-Foster-Mom-Stylish-Littles-Teacher-Mercer-Middle-School-Shaved-Nonverbal-Teen-Pubic-Hair-e1795057472601.jpg" alt="Georgia Foster Mom Alleges Teacher Shaved Her Nonverbal Teen’s Pubic Hair Without Her Knowledge Or Consent" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T02:23:26+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Georgia Foster Mom Alleges Teacher Shaved Her Nonverbal Teen’s Pubic Hair Without Her Knowledge Or Consent</h2>
         <p class="card-excerpt">A Georgia woman is accusing a teacher of going too far while allegedly looking after her foster son. Stylish Littles said the educator shaved her nonverbal teen</p>
         <span class="card-link">Read More &rarr;</span>
@@ -191,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/isaiah-rashad-opens-up-about-isolation-after-touring/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/11/Isaiah-Rashad-Instar-1200x800-1.jpg" alt="Isaiah Rashad Opens Up About Isolation After Touring" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T02:02:52+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Isaiah Rashad Opens Up About Isolation After Touring</h2>
         <p class="card-excerpt">Isaiah Rashad describes the struggle of going from packed shows to quiet days at home in a candid conversation about touring.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -201,7 +168,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/update-rod-wave-indicted-on-drug-gun-reckless-driving-charges-followin/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/IMG_7367.jpeg" alt="UPDATE: Rod Wave Indicted On Drug, Gun &amp; Reckless Driving Charges Following His 2025 Atlanta Arrest" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T01:50:15+00:00">November 19, 2026</time></div>
         <h2 class="card-title">UPDATE: Rod Wave Indicted On Drug, Gun &amp; Reckless Driving Charges Following His 2025 Atlanta Arrest</h2>
         <p class="card-excerpt">Rod Wave has celebrated many wins since releasing his latest album, ‘Don’t Look Down,’ in August. The 27-track project features songs like ‘Dope Girl,’ ‘Take Ca</p>
         <span class="card-link">Read More &rarr;</span>
@@ -211,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/zendaya-tom-holland-s-new-london-home-has-fans-saying-they-got-moneyyy/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Zendaya-Tom-Hollands-NEW-London-Home-Has-Fans-Saying-They-Got-MONEYYYY-PHOTO.jpg" alt="Zendaya &amp; Tom Holland’s NEW London Home Has Fans Saying They Got MONEYYYY! (PHOTO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T01:16:58+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Zendaya &amp; Tom Holland’s NEW London Home Has Fans Saying They Got MONEYYYY! (PHOTO)</h2>
         <p class="card-excerpt">Zendaya and Tom Holland are reportedly taking their love nest to the next level! The newlyweds are said to be making another major real estate move in London, a</p>
         <span class="card-link">Read More &rarr;</span>
@@ -221,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/kia-shine-reveals-the-shave-and-secrecy-behind-his-gta-vi-role/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/11/Kia-Shine-Instar-1200x800-1.jpg" alt="Kia Shine Reveals The Shave And Secrecy Behind His GTA VI Role" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-19T00:00:34+00:00">November 19, 2026</time></div>
         <h2 class="card-title">Kia Shine Reveals The Shave And Secrecy Behind His GTA VI Role</h2>
         <p class="card-excerpt">Kia Shine describes the recording process that brought him into Rockstar&#x27;s next game, with a surprising assist from his son.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -231,7 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/yikes-florida-pastor-convicted-of-charges-related-to-the-assassination/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Florida-pastor-Christian-Emmanuel-Sanon-convicted-assassination-Haitian-President-Jovenel-Moise.jpg" alt="Yikes! Florida Pastor Convicted Of Charges Related To The Assassination Of Haitian President Jovenel Moïse In 2021" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-18T23:57:36+00:00">November 18, 2026</time></div>
         <h2 class="card-title">Yikes! Florida Pastor Convicted Of Charges Related To The Assassination Of Haitian President Jovenel Moïse In 2021</h2>
         <p class="card-excerpt">A Florida pastor was convicted Wednesday of U.S. charges arising from the 2021 assassination of Haitian President Jovenel Moïse. The pastor, Christian Emmanuel</p>
         <span class="card-link">Read More &rarr;</span>
@@ -241,7 +208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/travis-scott-wnba-end-their-fight-over-rapper-s-trademark-idea/">
       <img src="https://townsquare.media/site/812/files/2026/11/attachment-travis-scott-trademark-houston-comets-name.jpg?w=1200&amp;format=natural" alt="Travis Scott, WNBA End Their Fight Over Rapper&#x27;s Trademark Idea" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>5 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-18T23:08:51+00:00">November 18, 2026</time></div>
         <h2 class="card-title">Travis Scott, WNBA End Their Fight Over Rapper&#x27;s Trademark Idea</h2>
         <p class="card-excerpt">TheStewartofNY/Erica Denhoff/Getty Images (2)</p>
         <span class="card-link">Read More &rarr;</span>
@@ -291,22 +258,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -389,24 +340,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -427,183 +363,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

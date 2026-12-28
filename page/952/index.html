@@ -91,39 +91,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -132,7 +99,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/hypocrite-daniel-cormier-reacts-to-own-post-loss-footage-after-gable-s/">
       <img src="../../uno-logo.png" alt="UNO Entertainment" loading="lazy" decoding="async" class="card-thumb card-thumb-fallback">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-22T22:00:12+00:00">September 22, 2026</time></div>
         <h2 class="card-title">Hypocrite? Daniel Cormier reacts to own post-loss footage after Gable Steveson criticism</h2>
         <p class="card-excerpt">Daniel Cormier went hard on Gable Steveson for not giving Sean Sharaf his moment at UFC 331. Turns out he once did something similar.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -142,7 +109,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/dead-kennedys-east-bay-ray-diagnosed-with-parkinson-s/">
       <img src="https://imagez.tmz.com/image/91/16by9/2026/09/22/912abb7d48224deab5c39b6bdf0b4c74_xl.jpg" alt="Dead Kennedys&#x27; East Bay Ray Diagnosed With Parkinson&#x27;s" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-22T21:59:02+00:00">September 22, 2026</time></div>
         <h2 class="card-title">Dead Kennedys&#x27; East Bay Ray Diagnosed With Parkinson&#x27;s</h2>
         <p class="card-excerpt">Dead Kennedys guitarist East Bay Ray has been diagnosed with Parkinson&#x27;s Disease...the band announced. The group&#x27;s manager announced Tuesday, &quot;Ray says he plans</p>
         <span class="card-link">Read More &rarr;</span>
@@ -152,7 +119,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/nba-division-rivals-make-a-deal-who-the-hawks-hornets-traded/">
       <img src="https://s.yimg.com/lo/mysterio/api/8cfeff58b47988efb8a1f7cc9260e8ea22888b19c4c49b55379c8ba7e5d48c2d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F76f057756bd692002dad5db6cc88c32c.jpg" alt="NBA division rivals make a deal. Who the Hawks, Hornets traded" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-22T21:52:26+00:00">September 22, 2026</time></div>
         <h2 class="card-title">NBA division rivals make a deal. Who the Hawks, Hornets traded</h2>
         <p class="card-excerpt">Just days before training camps are set to open, the Charlotte Hornets and Atlanta Hawks completed a rare, intra-division trade.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -162,7 +129,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tyra-banks-says-video-shows-antm-netflix-documentary-twisted-her-words/">
       <img src="https://imagez.tmz.com/image/76/16by9/2026/09/22/76f3c87590054fc48cb6a1f44b3bbdab_xl.jpg" alt="Tyra Banks Says Video Shows &#x27;ANTM&#x27; Netflix Documentary Twisted Her Words" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-22T21:45:40+00:00">September 22, 2026</time></div>
         <h2 class="card-title">Tyra Banks Says Video Shows &#x27;ANTM&#x27; Netflix Documentary Twisted Her Words</h2>
         <p class="card-excerpt">Tyra Banks believes she finally has the receipts to clear her name after getting dragged in Netflix&#x27;s &quot;America&#x27;s Next Top Model&quot; docuseries...pointing to a coup</p>
         <span class="card-link">Read More &rarr;</span>
@@ -172,7 +139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/dorit-kemsley-s-ex-pk-alleges-rhobh-star-denied-him-custody-time-on-fa/">
       <img src="https://imagez.tmz.com/image/1e/16by9/2026/09/22/1e62bf6425bc4735b0ae24c4c7e03f32_xl.jpg" alt="Dorit Kemsley&#x27;s Ex PK Alleges &#x27;RHOBH&#x27; Star Denied Him Custody Time on Father&#x27;s Day" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-22T21:45:12+00:00">September 22, 2026</time></div>
         <h2 class="card-title">Dorit Kemsley&#x27;s Ex PK Alleges &#x27;RHOBH&#x27; Star Denied Him Custody Time on Father&#x27;s Day</h2>
         <p class="card-excerpt">Dorit Kemsley’s estranged husband, PK Kemsley, is firing back at &quot;The Real Housewives of Beverly Hills&quot; star’s “disheartening and bizarre” claims in court...TMZ</p>
         <span class="card-link">Read More &rarr;</span>
@@ -182,7 +149,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/george-clooney-wife-amal-meet-with-cindy-crawford-rande-gerber-after-p/">
       <img src="https://imagez.tmz.com/image/b9/16by9/2026/09/22/b947d89db7494415abc7785404b2c330_xl.jpg" alt="George Clooney, Wife Amal Meet With Cindy Crawford, Rande Gerber After Presley’s Death" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-22T21:30:37+00:00">September 22, 2026</time></div>
         <h2 class="card-title">George Clooney, Wife Amal Meet With Cindy Crawford, Rande Gerber After Presley’s Death</h2>
         <p class="card-excerpt">George Clooney and wife Amal Clooney are standing by close friends Cindy Crawford and Rande Gerber following the death of their son Presley...paying a quiet vis</p>
         <span class="card-link">Read More &rarr;</span>
@@ -192,7 +159,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ryan-clark-turns-espn-exit-into-major-media-power-move-with-howard-sch/">
       <img src="https://thesource.com/wp-content/uploads/2026/09/Screenshot-2026-09-22-at-2.24.32-PM.jpg" alt="Ryan Clark Turns ESPN Exit Into Major Media Power Move With Howard Schultz" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-22T21:24:39+00:00">September 22, 2026</time></div>
         <h2 class="card-title">Ryan Clark Turns ESPN Exit Into Major Media Power Move With Howard Schultz</h2>
         <p class="card-excerpt">Ryan Clark’s abrupt ESPN exit has quickly become the starting point for a much larger media play. Former Starbucks CEO Howard Schultz has made a strategic inves</p>
         <span class="card-link">Read More &rarr;</span>
@@ -202,7 +169,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/surrogate-mckenna-west-shut-down-by-supreme-court-in-battle-over-baby-/">
       <img src="https://imagez.tmz.com/image/de/16by9/2026/08/14/def51576bcc146648e1a583a5bfb5bae_xl.jpg" alt="Surrogate McKenna West Shut Down By Supreme Court In Battle Over Baby Boy" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-22T21:19:41+00:00">September 22, 2026</time></div>
         <h2 class="card-title">Surrogate McKenna West Shut Down By Supreme Court In Battle Over Baby Boy</h2>
         <p class="card-excerpt">Surrogate McKenna West lost her bid to have the Supreme Court review her battle with the biological parents of the child she gave birth to, TMZ has learned. On</p>
         <span class="card-link">Read More &rarr;</span>
@@ -212,7 +179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/giants-jaxson-dart-faces-possible-season-ending-surgery-after-brutal-k/">
       <img src="https://thesource.com/wp-content/uploads/2026/09/Screenshot-2026-09-22-at-2.18.46-PM.jpg" alt="Giants’ Jaxson Dart Faces Possible Season-Ending Surgery After Brutal Knee Injury" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-22T21:18:54+00:00">September 22, 2026</time></div>
         <h2 class="card-title">Giants’ Jaxson Dart Faces Possible Season-Ending Surgery After Brutal Knee Injury</h2>
         <p class="card-excerpt">The New York Giants may have lost their franchise quarterback just two games into the season. Jaxson Dart suffered a serious left knee injury during the opening</p>
         <span class="card-link">Read More &rarr;</span>
@@ -222,7 +189,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/kevin-durant-enters-year-20-carrying-houston-s-championship-expectatio/">
       <img src="https://thesource.com/wp-content/uploads/2026/09/Screenshot-2026-09-22-at-2.12.43-PM.jpg" alt="Kevin Durant Enters Year 20 Carrying Houston’s Championship Expectations" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-22T21:12:53+00:00">September 22, 2026</time></div>
         <h2 class="card-title">Kevin Durant Enters Year 20 Carrying Houston’s Championship Expectations</h2>
         <p class="card-excerpt">Sheesh, Kevin Durant is about to be 20 years in the Association? Easy Money Sniper is entering territory reserved for basketball’s most durable legends. The Hou</p>
         <span class="card-link">Read More &rarr;</span>
@@ -232,7 +199,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/j-cole-bets-on-himself-with-hometown-launch-of-indie-5000-sneaker/">
       <img src="https://thesource.com/wp-content/uploads/2026/09/Screenshot-2026-09-22-at-2.07.29-PM.jpg" alt="J. Cole Bets on Himself With Hometown Launch of Indie 5000 Sneaker" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-22T21:07:37+00:00">September 22, 2026</time></div>
         <h2 class="card-title">J. Cole Bets on Himself With Hometown Launch of Indie 5000 Sneaker</h2>
         <p class="card-excerpt">J. Cole is bringing his independent mindset to footwear, and Fayetteville gets the first look. The North Carolina rapper will release his new INDIE 5000 sneaker</p>
         <span class="card-link">Read More &rarr;</span>
@@ -242,7 +209,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ye-unveils-street-renaming-for-mother-donda-west-in-chicago/">
       <img src="https://townsquare.media/site/812/files/2026/09/attachment-ye-donda-west-street-renaming.jpg?w=1200&amp;format=natural" alt="Ye Unveils Street Renaming for Mother Donda West in Chicago" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>13 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-22T21:07:28+00:00">September 22, 2026</time></div>
         <h2 class="card-title">Ye Unveils Street Renaming for Mother Donda West in Chicago</h2>
         <p class="card-excerpt">ABC 7 Chicago/YouTube/Kevin Winter/Getty Images</p>
         <span class="card-link">Read More &rarr;</span>
@@ -285,22 +252,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -383,24 +334,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -421,183 +357,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../app.js?v=fc005808" defer></script>
 </body>
 </html>

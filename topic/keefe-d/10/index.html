@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -135,7 +102,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/keefe-d-melts-down-in-court-says-prosecutors-cops-target-him-for-beati/">
       <img src="https://allhiphop.com/wp-content/uploads/2023/10/Tupac-Shakur.jpg" alt="Keefe D Melts Down In Court, Says Prosecutors &amp; Cops Target Him For Beatings" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>18 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-22T15:03:00+00:00">August 22, 2026</time></div>
         <h2 class="card-title">Keefe D Melts Down In Court, Says Prosecutors &amp; Cops Target Him For Beatings</h2>
         <p class="card-excerpt">Keefe D loses it in court, accusing prosecutors and cops of targeting him with beatings and endangering his entire family during the Tupac trial.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -145,7 +112,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/keefe-d-accuses-prosecutors-of-putting-family-in-danger/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/08/tupac1-2-scaled-e1787352989530.jpg" alt="Keefe D Accuses Prosecutors Of Putting Family In Danger" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>18 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-22T00:15:00+00:00">August 22, 2026</time></div>
         <h2 class="card-title">Keefe D Accuses Prosecutors Of Putting Family In Danger</h2>
         <p class="card-excerpt">The Tupac murder trial took a personal turn when Keefe D told the court his family was being endangered.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -155,7 +122,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tupac-s-family-accuses-keefe-d-of-ordering-crew-to-keep-murder-quiet/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/08/Tupac-Family-Keefe-D-Ordered-Crew-Keep-Murder-Quiet-scaled-e1787348157782.jpg" alt="Tupac’s Family Accuses Keefe D Of Ordering Crew To Keep Murder Quiet" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>18 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-21T21:51:43+00:00">August 21, 2026</time></div>
         <h2 class="card-title">Tupac’s Family Accuses Keefe D Of Ordering Crew To Keep Murder Quiet</h2>
         <p class="card-excerpt">These allegations reportedly appear in Tupac&#x27;s brother Mopreme Shakur&#x27;s wrongful death lawsuit against Keefe D.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -165,7 +132,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-charleston-white-on-getting-shot-at-j-prince-boosie-keefe-d-/">
       <img src="https://www.vladtv.com/images/size_fs/video-315833.jpg?ver=1787346517" alt="EXCLUSIVE: Charleston White on Getting Shot At, J Prince, Boosie, Keefe D, Shaq, Pooh Shiesty (Full Interview)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>18 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-21T21:30:00+00:00">August 21, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Charleston White on Getting Shot At, J Prince, Boosie, Keefe D, Shaq, Pooh Shiesty (Full Interview)</h2>
         <p class="card-excerpt">Watch the FULL uncensored interview early — become a VladTV YouTube Member now: https://www.youtube.com/vladtv/join ⸻ Charleston White returns to VladTV to disc</p>
         <span class="card-link">Read More &rarr;</span>
@@ -175,7 +142,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/the-surreal-story-behind-the-last-image-ever-taken-of-tupac-finally-re/">
       <img src="https://allhiphop.com/wp-content/uploads/2023/06/Tupac-2Pac-Shakur.jpg" alt="The Surreal Story Behind The Last Image Ever Taken Of Tupac Finally Revealed" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>18 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-21T21:02:00+00:00">August 21, 2026</time></div>
         <h2 class="card-title">The Surreal Story Behind The Last Image Ever Taken Of Tupac Finally Revealed</h2>
         <p class="card-excerpt">Leonard Jefferson testifies about snapping the last photo of Tupac alive at a red light, then hearing gunshots moments later during the Keefe D trial.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -185,7 +152,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-keefe-d-fbi-told-me-eric-von-zip-kept-my-1m-from-diddy-for-2/">
       <img src="https://www.vladtv.com/images/size_fs/video-315819.jpg?ver=1787327348" alt="EXCLUSIVE: Keefe D: FBI Told Me Eric Von Zip Kept My $1M from Diddy for 2Pac&#x27;s Murder (Flashback)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>18 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-21T20:00:00+00:00">August 21, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Keefe D: FBI Told Me Eric Von Zip Kept My $1M from Diddy for 2Pac&#x27;s Murder (Flashback)</h2>
         <p class="card-excerpt">In this flashback, we revisit Keefe D as Vlad brings up a rumor that Eric Von Zip took the $1 million Diddy allegedly gave him to pass along to Keefe D followin</p>
         <span class="card-link">Read More &rarr;</span>
@@ -195,7 +162,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-keefe-d-on-him-orlando-anderson-pulling-up-to-2pac-s-car-sho/">
       <img src="https://www.vladtv.com/images/size_fs/video-315818.jpg?ver=1787326649" alt="EXCLUSIVE: Keefe D on Him &amp; Orlando Anderson Pulling Up to 2Pac&#x27;s Car, Shots Fired (Flashback)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>18 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-21T19:30:00+00:00">August 21, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Keefe D on Him &amp; Orlando Anderson Pulling Up to 2Pac&#x27;s Car, Shots Fired (Flashback)</h2>
         <p class="card-excerpt">In this flashback clip, we revisit Keefe D as he shares details surrounding the Las Vegas shooting that left 2Pac critically injured and ultimately led to his d</p>
         <span class="card-link">Read More &rarr;</span>
@@ -205,7 +172,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-tony-yayo-on-g-unit-still-performing-after-someone-got-stabb/">
       <img src="https://www.vladtv.com/images/size_fs/video-315817.jpg?ver=1787325768" alt="EXCLUSIVE: Tony Yayo on G-Unit Still Performing After Someone Got Stabbed in the Neck at Club Speed" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>18 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-21T19:00:00+00:00">August 21, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Tony Yayo on G-Unit Still Performing After Someone Got Stabbed in the Neck at Club Speed</h2>
         <p class="card-excerpt">Part 11: Tony Yayo on Raising Kanan Finale: 50 Cent is as Big as Tyler Perry Now Part 1: Tony Yayo: Keefe D is Getting Life in Prison for Killing 2Pac Without T</p>
         <span class="card-link">Read More &rarr;</span>
@@ -215,7 +182,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-brian-glaze-gibbs-on-mob-james-taking-stand-at-keefe-d-trial/">
       <img src="https://www.vladtv.com/images/size_fs/video-315815.jpg?ver=1787324339" alt="EXCLUSIVE: Brian Glaze Gibbs on Mob James Taking Stand at Keefe D Trial, Asked About 2Pac KO&#x27;ing Him" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>18 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-21T18:00:00+00:00">August 21, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Brian Glaze Gibbs on Mob James Taking Stand at Keefe D Trial, Asked About 2Pac KO&#x27;ing Him</h2>
         <p class="card-excerpt">Brian “Glaze” Gibbs returns to VladTV to weigh in on major hip-hop legal headlines, including Duane “Keefe D” Davis’ Las Vegas trial in the 1996 killing of Tupa</p>
         <span class="card-link">Read More &rarr;</span>
@@ -225,7 +192,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/sources-close-to-diddy-react-to-tupac-murder-allegations/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/08/Sources-Close-Diddy-React-Tupac-Murder-Allegations-scaled.jpg" alt="Sources Close To Diddy React To Tupac Murder Allegations" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>18 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-21T15:41:13+00:00">August 21, 2026</time></div>
         <h2 class="card-title">Sources Close To Diddy React To Tupac Murder Allegations</h2>
         <p class="card-excerpt">A former LAPD detective testified during Keefe D&#x27;s trial for the Tupac murder, claiming Keefe pointed to Diddy as the culprit.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -235,7 +202,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/keefe-d-says-diddy-used-navy-seals-as-death-row-feud-turned-violent/">
       <img src="https://allhiphop.com/wp-content/uploads/2024/09/Diddy-7.jpg" alt="Keefe D Says Diddy Used Navy SEALs As Death Row Feud Turned Violent" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>18 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-21T14:18:57+00:00">August 21, 2026</time></div>
         <h2 class="card-title">Keefe D Says Diddy Used Navy SEALs As Death Row Feud Turned Violent</h2>
         <p class="card-excerpt">Keefe D’s old police interview reaches jurors with claims about Diddy, Suge Knight, armed security and an alleged $1 million offer.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -245,7 +212,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tupac-told-police-we-ll-take-care-of-it-after-1996-shooting-officer-sa/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/08/tupac4-scaled-e1787266843208.jpg" alt="Tupac Told Police ‘We’ll Take Care Of It’ After 1996 Shooting, Officer Says" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>18 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-08-20T23:17:59+00:00">August 20, 2026</time></div>
         <h2 class="card-title">Tupac Told Police ‘We’ll Take Care Of It’ After 1996 Shooting, Officer Says</h2>
         <p class="card-excerpt">New testimony in Keefe D’s trial details what Tupac told police while being rushed to the hospital after the Las Vegas shooting.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -294,22 +261,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -392,24 +343,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -430,183 +366,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

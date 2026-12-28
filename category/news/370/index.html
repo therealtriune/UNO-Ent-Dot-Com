@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -131,7 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/b-g-proposes-to-his-lady-on-stage-in-new-orleans/">
       <img src="https://thesource.com/wp-content/uploads/2023/08/121091526_211582463660103_4729622892459850557_n.jpg" alt="B.G. Proposes to His Lady on Stage in New Orleans" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>14 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-14T11:24:11+00:00">September 14, 2026</time></div>
         <h2 class="card-title">B.G. Proposes to His Lady on Stage in New Orleans</h2>
         <p class="card-excerpt">Salute to B.G. who proposed to his queen, Brooke Jones, during the NOLA pull up of the Cash Money and No Limit Records arena tour. Video shows B.G. and Brooke…</p>
         <span class="card-link">Read More &rarr;</span>
@@ -141,7 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chicago-rapper-bloodhound-q50-murdered-in-gas-station-shooting/">
       <img src="https://thesource.com/wp-content/uploads/2026/09/chrome-capture-2026-9-14.jpg" alt="Chicago Rapper Bloodhound Q50 Murdered in Gas Station Shooting" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>14 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-14T11:17:18+00:00">September 14, 2026</time></div>
         <h2 class="card-title">Chicago Rapper Bloodhound Q50 Murdered in Gas Station Shooting</h2>
         <p class="card-excerpt">Chicago rapper Bloodhound Q50 was killed in a shooting on Sunday in the Fuller Park neighborhood of the city. He was ambushed at a gas station. Surveillance cam</p>
         <span class="card-link">Read More &rarr;</span>
@@ -151,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/p-valley-sets-final-season-as-katori-hall-says-goodbye-to-the-pynk-pos/">
       <img src="https://thesource.com/wp-content/uploads/2026/09/unnamed-2-1-scaled.jpg" alt="‘P-Valley’ Sets Final Season as Katori Hall Says Goodbye to the Pynk Posse" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>14 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-14T11:02:38+00:00">September 14, 2026</time></div>
         <h2 class="card-title">‘P-Valley’ Sets Final Season as Katori Hall Says Goodbye to the Pynk Posse</h2>
         <p class="card-excerpt">STARZ is bringing P-Valley back for one final dance. The critically acclaimed drama from creator, executive producer and Pulitzer Prize-winner Katori Hall will</p>
         <span class="card-link">Read More &rarr;</span>
@@ -161,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/21-savage-brings-star-power-to-new-york-fashion-week/">
       <img src="https://thesource.com/wp-content/uploads/2026/09/unnamed-1-1.jpg" alt="21 Savage Brings Star Power to New York Fashion Week" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>14 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-14T10:55:27+00:00">September 14, 2026</time></div>
         <h2 class="card-title">21 Savage Brings Star Power to New York Fashion Week</h2>
         <p class="card-excerpt">GRAMMY Award-winning artist, Time 100 philanthropist and cultural force 21 Savage made appearances at two major New York Fashion Week events, attending the Tomm</p>
         <span class="card-link">Read More &rarr;</span>
@@ -171,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ja-z30-tour-concludes-european-leg-in-paris-with-star-studded-celebrat/">
       <img src="https://thesource.com/wp-content/uploads/2026/09/DSC06813.jpeg" alt="JAŸ-Z30 Tour Concludes European Leg in Paris With Star-Studded Celebration" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>14 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-14T10:52:26+00:00">September 14, 2026</time></div>
         <h2 class="card-title">JAŸ-Z30 Tour Concludes European Leg in Paris With Star-Studded Celebration</h2>
         <p class="card-excerpt">GRAMMY Award-winning icon and D’USSÉ Cognac founder JAŸ-Z closed the European leg of his milestone JAŸ-Z30 tour this week at Stade de France in Paris, celebrati</p>
         <span class="card-link">Read More &rarr;</span>
@@ -181,7 +148,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/timothee-chalamet-rocks-a-supreme-x-wu-tang-clan-camp-cap/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/2026-06-14T051251Z_143628358_MT1USATODAY29195445_RTRMADP_3_NBA-FINALS-NEW-YORK-KNICKS-AT-SAN-ANTONIO-SPURS-scaled.jpg" alt="Timothee Chalamet Rocks A Supreme x Wu-Tang Clan Camp Cap" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>14 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-14T03:12:00+00:00">September 14, 2026</time></div>
         <h2 class="card-title">Timothee Chalamet Rocks A Supreme x Wu-Tang Clan Camp Cap</h2>
         <p class="card-excerpt">Timothee Chalamet wore the Supreme x Wu-Tang Clan GORE-TEX Camp Cap that also features artwork from Triumph.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -191,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/lil-durk-s-mom-blames-herself-for-rapper-s-legal-troubles-d-thang-s-de/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/09/Lil-Durk-Escorted-Out-Of-Court.png" alt="Lil Durk’s Mom Blames Herself For Rapper’s Legal Troubles &amp; D-Thang’s Death" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>14 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-14T02:25:20+00:00">September 14, 2026</time></div>
         <h2 class="card-title">Lil Durk’s Mom Blames Herself For Rapper’s Legal Troubles &amp; D-Thang’s Death</h2>
         <p class="card-excerpt">LaShawnda Woodard opens up about blaming herself for her son&#x27;s death and Lil Durk&#x27;s legal troubles in emotional interview.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -201,7 +168,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/lamar-jackson-rocks-rare-all-supreme-outfit-for-week-1/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/2026-09-13T202744Z_1004539696_MT1USATODAY29813761_RTRMADP_3_NFL-BALTIMORE-RAVENS-AT-INDIANAPOLIS-COLTS-scaled.jpg" alt="Lamar Jackson Rocks Rare All-Supreme Outfit For Week 1" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>14 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-14T01:59:27+00:00">September 14, 2026</time></div>
         <h2 class="card-title">Lamar Jackson Rocks Rare All-Supreme Outfit For Week 1</h2>
         <p class="card-excerpt">Lamar Jackson wore the 2015 Supreme x Air Jordan 5 and Supreme&#x27;s famous Arabic Box Logo tee for his Week 1 game.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -211,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-eminem-s-stolen-music-case-takes-major-turn-with-new-felony-/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/03/Eminem.png" alt="EXCLUSIVE: Eminem’s Stolen Music Case Takes Major Turn With New Felony Filing" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>14 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-14T00:02:42+00:00">September 14, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Eminem’s Stolen Music Case Takes Major Turn With New Felony Filing</h2>
         <p class="card-excerpt">Joseph Strange moves toward a guilty plea and possible forfeiture after prosecutors accuse him of selling Eminem’s private recordings.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -221,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-diddy-eyes-possible-massive-payout-as-banfield-producers-con/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/07/Diddy-9.avif" alt="EXCLUSIVE: Diddy Eyes Possible Massive Payout As “Banfield” Producers Consider Settlement" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>14 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-13T22:02:10+00:00">September 13, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Diddy Eyes Possible Massive Payout As “Banfield” Producers Consider Settlement</h2>
         <p class="card-excerpt">Nexstar considers mediation with Diddy after a judge preserves his claim involving statements aired on NewsNation’s Banfield.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -231,7 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/texas-congresswoman-jasmine-crockett-presents-chris-brown-and-usher-wi/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/09/Texas-Congresswoman-Jasmine-Crockett-Presents-Chris-Brown-And-Usher-With-Congressional-Record-During-RB-Tour-Stop-Recognizes-Decades-Long-Careers-And-Contributions.jpg" alt="Texas Congresswoman Jasmine Crockett Presents Chris Brown And Usher With Congressional Record During R&amp;B Tour Stop, Recognizes Decades-Long Careers And Contributions" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>14 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-13T21:38:38+00:00">September 13, 2026</time></div>
         <h2 class="card-title">Texas Congresswoman Jasmine Crockett Presents Chris Brown And Usher With Congressional Record During R&amp;B Tour Stop, Recognizes Decades-Long Careers And Contributions</h2>
         <p class="card-excerpt">MAJOR! Texas Congresswoman Jasmine Crockett joined Chris Brown on stage during last night’s ‘R&amp;B Tour’ stop, where she presented CB and Usher with a Congression</p>
         <span class="card-link">Read More &rarr;</span>
@@ -241,7 +208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/pretty-ricky-s-spectacular-smith-sued-for-sexual-assault-and-battery-a/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/09/Pretty-Rickys-Spectacular-Smith-Sued-For-Sexual-Assault-And-Battery-Arizona-Woman-Alleges-He-Choked-Her-During-Nonconsensual-Sex-And-Also-Filmed-Without-Her-Consent.jpg" alt="Pretty Ricky’s Spectacular Smith Sued For Sexual Assault And Battery, Arizona Woman Alleges He Choked Her During Nonconsensual Sex And Also Filmed Without Her Consent" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>15 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-09-13T21:25:47+00:00">September 13, 2026</time></div>
         <h2 class="card-title">Pretty Ricky’s Spectacular Smith Sued For Sexual Assault And Battery, Arizona Woman Alleges He Choked Her During Nonconsensual Sex And Also Filmed Without Her Consent</h2>
         <p class="card-excerpt">Pretty Ricky’s Spectacular Smith, 40, is facing a sexual assault and battery lawsuit as an Arizona woman sues him, alleging he choked her during sex and also fi</p>
         <span class="card-link">Read More &rarr;</span>
@@ -291,22 +258,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -389,24 +340,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -427,183 +363,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

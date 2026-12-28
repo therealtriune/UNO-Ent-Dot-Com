@@ -91,39 +91,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -132,7 +99,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/benjamin-netanyahu-offers-rival-first-turn-as-israeli-prime-minister-i/">
       <img src="https://imagez.tmz.com/image/b7/16by9/2026/11/28/b72d2ec1e4c5461ba2a5e604aafd7c14_xl.jpg" alt="Benjamin Netanyahu Offers Rival First Turn as Israeli Prime Minister in Unity Pitch" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T22:54:06+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Benjamin Netanyahu Offers Rival First Turn as Israeli Prime Minister in Unity Pitch</h2>
         <p class="card-excerpt">Benjamin Netanyahu has shockingly announced that he would step aside temporarily to become alternate prime minister of Israel...and allow his rival, Gadi Eisenk</p>
         <span class="card-link">Read More &rarr;</span>
@@ -142,7 +109,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/agit-kabayel-retains-wbc-heavyweight-title-after-early-injury-to-nelso/">
       <img src="https://s.yimg.com/lo/mysterio/api/dfe627de40bc3cce4a8b88c5f9c4063ff3985d34639c2f534b3e1246f01263a5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Feb5da53b276f039a5301a2965298943d.jpg" alt="Agit Kabayel retains WBC heavyweight title after early injury to Nelson Hysa" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Sports</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T22:40:23+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Agit Kabayel retains WBC heavyweight title after early injury to Nelson Hysa</h2>
         <p class="card-excerpt">DUESSELDORF, Germany (AP) — Agit Kabayel&#x27;s first defense of his WBC heavyweight title was brief and bizarre when challenger Nelson Hysa&#x27;s corner threw in the to</p>
         <span class="card-link">Read More &rarr;</span>
@@ -152,7 +119,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/jahmyr-gibbs-gf-nicole-anderson-split-after-more-than-3-years-of-datin/">
       <img src="https://imagez.tmz.com/image/16/16by9/2026/11/28/1631ca53ff67489ba9f10eca0fd723d7_xl.jpg" alt="Jahmyr Gibbs &amp; GF Nicole Anderson Split After More Than 3 Years of Dating" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T22:40:15+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Jahmyr Gibbs &amp; GF Nicole Anderson Split After More Than 3 Years of Dating</h2>
         <p class="card-excerpt">Jahmyr Gibbs and his girlfriend Nicole Anderson -- who also goes by Nicole Madisyn on her social handles -- have parted ways after more than three years of dati</p>
         <span class="card-link">Read More &rarr;</span>
@@ -162,7 +129,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/it-s-getting-real-chrisean-rock-reveals-how-far-along-she-is-after-adm/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Chrisean-Rock-Reveals-How-Far-Along-She-Is-After-Admitting-She-Didnt-Believe-She-Was-Pregnant-e1795900394714.jpg" alt="It’s Getting Real! Chrisean Rock Reveals How Far Along She Is After Admitting She Didn’t Initially Believe She Was Pregnant (VIDEOS)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T22:20:56+00:00">November 28, 2026</time></div>
         <h2 class="card-title">It’s Getting Real! Chrisean Rock Reveals How Far Along She Is After Admitting She Didn’t Initially Believe She Was Pregnant (VIDEOS)</h2>
         <p class="card-excerpt">Chrisean Rock’s pregnancy announcement has taken over the internet, but chile, things are just getting started! Now, as the boxer gears up to welcome her second</p>
         <span class="card-link">Read More &rarr;</span>
@@ -172,7 +139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/lax-ceiling-springs-major-leak-after-5-0-quake-rocks-los-angeles/">
       <img src="https://imagez.tmz.com/image/dd/16by9/2026/11/28/dd3fa95165a74517a8dca0acc0b2e3a3_xl.png" alt="LAX Ceiling Springs Major Leak After 5.0 Quake Rocks Los Angeles" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T22:06:35+00:00">November 28, 2026</time></div>
         <h2 class="card-title">LAX Ceiling Springs Major Leak After 5.0 Quake Rocks Los Angeles</h2>
         <p class="card-excerpt">Los Angeles residents have not only seen flames spout into the sky as a result of today&#x27;s 5.0-magnitude earthquake, but they&#x27;ve also witnessed water rain down f</p>
         <span class="card-link">Read More &rarr;</span>
@@ -182,7 +149,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/gta-vi-hits-an-estimated-4-7-billion-53-million-copies-in-its-first-we/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/11/Grand-Theft-Auto.jpg" alt="GTA VI Hits An Estimated $4.7 Billion &amp; 53 Million Copies In Its First Week" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T22:02:00+00:00">November 28, 2026</time></div>
         <h2 class="card-title">GTA VI Hits An Estimated $4.7 Billion &amp; 53 Million Copies In Its First Week</h2>
         <p class="card-excerpt">Alinea Analytics estimates Grand Theft Auto VI sold 53 million copies and generated $4.7 billion in its first week.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -192,7 +159,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/kelly-osbourne-breaks-silence-on-split-from-ex-fianc-sid-wilson/">
       <img src="https://imagez.tmz.com/image/79/16by9/2026/11/28/79ab4a6c17e3463e834bdf35928fc859_xl.jpg" alt="Kelly Osbourne Breaks Silence on Split From Ex-Fiancé Sid Wilson" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T21:42:02+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Kelly Osbourne Breaks Silence on Split From Ex-Fiancé Sid Wilson</h2>
         <p class="card-excerpt">Kelly Osbourne is speaking out after her split from former fiancé Sid Wilson...calling their former romance unhealthy. Speaking with The Telegraph, Kelly briefl</p>
         <span class="card-link">Read More &rarr;</span>
@@ -202,7 +169,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/queen-naija-clarence-white-welcome-their-son-chosen/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/11/Queen-Naija.jpg" alt="Queen Naija &amp; Clarence White Welcome Their Son Chosen" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T21:30:00+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Queen Naija &amp; Clarence White Welcome Their Son Chosen</h2>
         <p class="card-excerpt">Queen Naija and Clarence White welcomed their son Chosen and shared the first moments after his birth on YouTube.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -212,7 +179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/jordon-hudson-seen-with-mystery-man-at-unc-game-coached-by-ex-bill-bel/">
       <img src="https://imagez.tmz.com/image/6d/16by9/2026/11/28/6da9f8b8a2dd47f1ac33ba76e56c7349_xl.jpg" alt="Jordon Hudson Seen With Mystery Man at UNC Game Coached by Ex Bill Belichick" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T21:17:33+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Jordon Hudson Seen With Mystery Man at UNC Game Coached by Ex Bill Belichick</h2>
         <p class="card-excerpt">Jordon Hudson was spotted with a mystery man on the sidelines of today&#x27;s UNC game coached by her ex Bill Belichick. In addition to watching the game right next</p>
         <span class="card-link">Read More &rarr;</span>
@@ -222,7 +189,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/clock-it-michael-b-jordan-makes-surprise-thanksgiving-livestream-appea/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Clock-It-Michael-B.-Jordan-Makes-Surprise-Thanksgiving-Live-Appearance-amp-Fans-Are-Going-OFF-Over-Whats-In-The-Background-VIDEO.jpg" alt="Clock It! Michael B. Jordan Makes Surprise Thanksgiving Livestream Appearance &amp; Fans Are Going OFF Over What’s In The Background (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T21:13:48+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Clock It! Michael B. Jordan Makes Surprise Thanksgiving Livestream Appearance &amp; Fans Are Going OFF Over What’s In The Background (VIDEO)</h2>
         <p class="card-excerpt">Michael B. Jordan gave social media a little Thanksgiving surprise, but it wasn’t just his unexpected appearance that had viewers talking. The actor popped up d</p>
         <span class="card-link">Read More &rarr;</span>
@@ -232,7 +199,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/lizzo-gets-houston-s-key-to-the-city-and-reunites-with-her-old-marchin/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/04/Lizzo.jpg" alt="Lizzo Gets Houston’s Key To The City And Reunites With Her Old Marching Band" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T21:00:00+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Lizzo Gets Houston’s Key To The City And Reunites With Her Old Marching Band</h2>
         <p class="card-excerpt">Lizzo brings her flute back to Houston&#x27;s Elsik marching band as the city recognizes her at its Thanksgiving parade.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -242,7 +209,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/prayers-up-apple-watts-reveals-hand-numbness-following-baptism-at-las-/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Prayers-Up-Apple-Watts-Reveals-Hand-Numbness-Following-Baptism-At-Las-Vegas-Church-VIDEOS.jpg" alt="Prayers Up! Apple Watts Reveals Hand Numbness Following Baptism At Las Vegas Church (VIDEOS)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T20:59:49+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Prayers Up! Apple Watts Reveals Hand Numbness Following Baptism At Las Vegas Church (VIDEOS)</h2>
         <p class="card-excerpt">Apple Watts recently gave her fans life updates about her relationship with God and her health. She took to Instagram ahead of Thanksgiving Day to share her ann</p>
         <span class="card-link">Read More &rarr;</span>
@@ -285,22 +252,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -383,24 +334,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -421,183 +357,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../app.js?v=fc005808" defer></script>
 </body>
 </html>

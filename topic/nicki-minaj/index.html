@@ -89,39 +89,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -134,7 +101,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/mona-scott-young-talks-cardi-b-nicki-minaj-missy-elliott-spice-erica-m/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/12/Mona-Scott-Young-Talks-Cardi-B-Nicki-Minaj-Missy-Elliott-Spice-Erica-Mena-Love-Hip-Hop-And-More-On-The-Jason-Lee-Show.jpg" alt="Mona Scott-Young Talks Cardi B, Nicki Minaj, Missy Elliott, Spice, Erica Mena, ‘Love &amp; Hip Hop,’ And More On ‘The Jason Lee Show’" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 days ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-24T01:24:18+00:00">December 24, 2026</time></div>
         <h2 class="card-title">Mona Scott-Young Talks Cardi B, Nicki Minaj, Missy Elliott, Spice, Erica Mena, ‘Love &amp; Hip Hop,’ And More On ‘The Jason Lee Show’</h2>
         <p class="card-excerpt">Mona Scott-Young is the latest guest on ‘The Jason Lee Show,’ where she goes unfiltered on Cardi B, Nicki Minaj, Missy Elliott, Spice, Erica Mena, ‘Love &amp; Hip-H</p>
         <span class="card-link">Read More &rarr;</span>
@@ -144,7 +111,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-nicki-minaj-s-former-lawyers-drop-suit-over-unpaid-legal-fee/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/05/Nicki-Minaj-5.png" alt="EXCLUSIVE: Nicki Minaj’s Former Lawyers Drop Suit Over Unpaid Legal Fees" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>6 days ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-21T20:00:15+00:00">December 21, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Nicki Minaj’s Former Lawyers Drop Suit Over Unpaid Legal Fees</h2>
         <p class="card-excerpt">Nicki Minaj&#x27;s ex-law firm ends its California case without prejudice after asking for nearly $296,000 in a default judgment.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -154,7 +121,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/universal-music-sues-ryze-over-nicki-minaj-and-snoop-dogg-songs-in-cof/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/08/Nicki-Minaj-3.jpg" alt="Universal Music Sues Ryze Over Nicki Minaj And Snoop Dogg Songs In Coffee Ads" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>6 days ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-21T04:30:00+00:00">December 21, 2026</time></div>
         <h2 class="card-title">Universal Music Sues Ryze Over Nicki Minaj And Snoop Dogg Songs In Coffee Ads</h2>
         <p class="card-excerpt">Universal Music wants Ryze to pull social media ads set to hit songs and seeks up to $150,000 for each eligible work.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -164,7 +131,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/nicki-minaj-s-ex-assistant-claims-rapper-s-playing-games-in-legal-war-/">
       <img src="https://imagez.tmz.com/image/f3/16by9/2026/12/18/f330eef0f27843bb908e5d8aab9e758e_xl.jpg" alt="Nicki Minaj&#x27;s Ex-Assistant Claims Rapper&#x27;s Playing Games In Legal War Over Alleged Assault" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-18T17:10:10+00:00">December 18, 2026</time></div>
         <h2 class="card-title">Nicki Minaj&#x27;s Ex-Assistant Claims Rapper&#x27;s Playing Games In Legal War Over Alleged Assault</h2>
         <p class="card-excerpt">Nicki Minaj&#x27;s ex-assistant says the rapper is giving him the runaround when it comes to answering questions about an alleged assault, TMZ has learned. According</p>
         <span class="card-link">Read More &rarr;</span>
@@ -174,7 +141,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/nicki-minaj-hot-shots-for-her-44th-birthday/">
       <img src="https://imagez.tmz.com/image/42/16by9/2026/12/07/42701413c43942eca13e091eb2962d18_xl.jpg" alt="Nicki Minaj Hot Shots for Her 44th Birthday" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-08T08:45:43+00:00">December 8, 2026</time></div>
         <h2 class="card-title">Nicki Minaj Hot Shots for Her 44th Birthday</h2>
         <p class="card-excerpt">Nicki Minaj has done another 360 around the sun...so that means it&#x27;s time to put &quot;all eyes on&quot; this &quot;super bass.&quot; We&#x27;ve rounded up some of Nicki&#x27;s hottest shots</p>
         <span class="card-link">Read More &rarr;</span>
@@ -184,7 +151,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/donald-trump-names-u-n-ambassador-mike-waltz-as-white-house-press-secr/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/12/Donald-Trump-Names-U.N.-Ambassador-Mike-Waltz-As-White-House-Press-Secretary-He-Vows-To-Bring-‘Fighter-Mentality-To-Briefing-Room-As-Former-5-Day-Secretary-Katie-Zacharia-Nicki-Minaj-React.jpg" alt="Donald Trump Names U.N. Ambassador Mike Waltz As White House Press Secretary, He Vows To Bring ‘Fighter’ Mentality To Briefing Room As Former 5-Day Secretary Katie Zacharia &amp; Nicki Minaj React" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-06T21:41:38+00:00">December 6, 2026</time></div>
         <h2 class="card-title">Donald Trump Names U.N. Ambassador Mike Waltz As White House Press Secretary, He Vows To Bring ‘Fighter’ Mentality To Briefing Room As Former 5-Day Secretary Katie Zacharia &amp; Nicki Minaj React</h2>
         <p class="card-excerpt">President Donald Trump has named Michael “Mike” Waltz, current United States Ambassador to the United Nations, as the new White House Press Secretary. As Waltz</p>
         <span class="card-link">Read More &rarr;</span>
@@ -194,7 +161,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/nicki-minaj-citizenship-rumor-leads-to-questions-about-her-political-c/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/11/Copy-of-AllHipHop-95.jpg" alt="Nicki Minaj Citizenship Rumor Leads To Questions About Her Political Career" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-03T15:10:00+00:00">December 3, 2026</time></div>
         <h2 class="card-title">Nicki Minaj Citizenship Rumor Leads To Questions About Her Political Career</h2>
         <p class="card-excerpt">Nicki Minaj’s rumored citizenship approval has sparked talk about her future, while confirmation of a swearing-in stays in Rumorville.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -204,7 +171,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/nicki-minaj-replies-to-peter-obi-after-deadly-nigerian-campaign-attack/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/08/Nicki-Minaj-3.jpg" alt="Nicki Minaj Replies To Peter Obi After Deadly Nigerian Campaign Attack" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-29T20:30:00+00:00">November 29, 2026</time></div>
         <h2 class="card-title">Nicki Minaj Replies To Peter Obi After Deadly Nigerian Campaign Attack</h2>
         <p class="card-excerpt">Nicki Minaj replies to Peter Obi with two emojis after he condemns a deadly attack on campaign supporters in Delta State.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -214,7 +181,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/nicki-minaj-calls-elon-musk-a-hero-over-spacex-stock-pledge-for-childr/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/05/Elon-Musk-and-Nicki-Minaj.jpg" alt="Nicki Minaj Calls Elon Musk A ‘Hero’ Over SpaceX Stock Pledge For Children" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-28T13:00:00+00:00">November 28, 2026</time></div>
         <h2 class="card-title">Nicki Minaj Calls Elon Musk A ‘Hero’ Over SpaceX Stock Pledge For Children</h2>
         <p class="card-excerpt">Nicki Minaj called Elon Musk a hero after he said he and SpaceX would give children shares through Trump Accounts.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -224,7 +191,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-nicki-minaj-hires-new-lawyer-who-eyes-counterclaims-in-275k-/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/02/Nicki-Minaj.jpg" alt="EXCLUSIVE: Nicki Minaj Hires New Lawyer Who Eyes Counterclaims In $275K Jingle Ball Fight" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-27T23:00:00+00:00">November 27, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Nicki Minaj Hires New Lawyer Who Eyes Counterclaims In $275K Jingle Ball Fight</h2>
         <p class="card-excerpt">Nicki Minaj&#x27;s new attorney asks for more time and says her possible counterclaims could top the $275,149.62 demand.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -234,7 +201,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/joy-reid-doubles-down-on-nicki-minaj-criticism-after-calling-her-maga-/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/11/Joy-Reid-Doubles-Down-On-Nicki-Minaj-Criticism-After-Calling-Her-MAGAs-‘House-Pet-Says-Rapper-Allows-Donald-Trump-To-Treat-Her-Like-Sarah-Baartman-And-‘Hottentot-Venus-Her.jpg" alt="Joy Reid Doubles Down On Nicki Minaj Criticism After Calling Her MAGA’s ‘House Pet,’ Says Rapper Allows Donald Trump To Treat Her Like Sarah Baartman And ‘Hottentot Venus Her’" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-27T06:15:20+00:00">November 27, 2026</time></div>
         <h2 class="card-title">Joy Reid Doubles Down On Nicki Minaj Criticism After Calling Her MAGA’s ‘House Pet,’ Says Rapper Allows Donald Trump To Treat Her Like Sarah Baartman And ‘Hottentot Venus Her’</h2>
         <p class="card-excerpt">Joy Reid is doubling down on her criticism of Nicki Minaj and comments calling the rapper Donald Trump and MAGA’s “house pet.” Reid also now claims Minaj is wil</p>
         <span class="card-link">Read More &rarr;</span>
@@ -244,7 +211,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/joy-reid-reignites-nicki-minaj-feud-with-sarah-baartman-comparison/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/02/Joy-Reid-and-Nicki-Minaj.jpg" alt="Joy Reid Reignites Nicki Minaj Feud With Sarah Baartman Comparison" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>4 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-26T13:30:00+00:00">November 26, 2026</time></div>
         <h2 class="card-title">Joy Reid Reignites Nicki Minaj Feud With Sarah Baartman Comparison</h2>
         <p class="card-excerpt">Joy Reid questions what Nicki Minaj gains from backing Trump and draws a distinction between the rapper and Sarah Baartman.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -293,22 +260,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -391,24 +342,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -429,183 +365,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../app.js?v=fc005808" defer></script>
 </body>
 </html>

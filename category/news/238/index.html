@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -131,7 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/lil-baby-calls-on-future-young-thug-for-fresh/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/06/Lil-Baby-3.png" alt="Lil Baby Calls On Future &amp; Young Thug For “FRESH”" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>9 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-21T14:00:00+00:00">October 21, 2026</time></div>
         <h2 class="card-title">Lil Baby Calls On Future &amp; Young Thug For “FRESH”</h2>
         <p class="card-excerpt">Lil Baby lined up Future, Young Thug and Rylo Rodriguez for &quot;FRESH,&quot; his 17-track album set to arrive on November 6.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -141,7 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/funkmaster-flex-involved-in-alleged-altercation-at-msg-during-knicks-c/">
       <img src="https://thesource.com/wp-content/uploads/2026/10/Screenshot-2026-10-21-at-9.48.12-AM.jpg" alt="Funkmaster Flex Involved In Alleged Altercation At MSG During Knicks Championship Banner Night" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>9 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-21T13:52:02+00:00">October 21, 2026</time></div>
         <h2 class="card-title">Funkmaster Flex Involved In Alleged Altercation At MSG During Knicks Championship Banner Night</h2>
         <p class="card-excerpt">What was supposed to be a historic celebration for the New York Knicks at Madison Square Garden took an unexpected turn Tuesday night when legendary Hot 97 DJ F</p>
         <span class="card-link">Read More &rarr;</span>
@@ -151,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/nicki-minaj-donald-trump-double-down-on-their-love-for-one-another/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/2012-02-06T075444Z_1443302681_MT1USATODAY5966114_RTRMADP_3_NFL-SUPER-BOWL-XLVI-HALFTIME-SHOW-scaled.jpg" alt="Nicki Minaj &amp; Donald Trump Double Down On Their Love For One Another" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>9 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-21T13:37:46+00:00">October 21, 2026</time></div>
         <h2 class="card-title">Nicki Minaj &amp; Donald Trump Double Down On Their Love For One Another</h2>
         <p class="card-excerpt">Nicki Minaj and Donald Turmp have a great admiration for one another, and the President continues to invite her to the White House.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -161,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-diddy-may-represent-himself-as-lawyers-exit-civil-case/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/02/Diddy-2.jpg" alt="EXCLUSIVE: Diddy May Represent Himself As Lawyers Exit Civil Case" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>9 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-21T12:00:00+00:00">October 21, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Diddy May Represent Himself As Lawyers Exit Civil Case</h2>
         <p class="card-excerpt">Diddy faced the prospect of handling his $100 million suit alone as his lawyers sought to quit over disputed bills and lack of contact.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -171,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/spotify-s-ai-remix-push-gives-indie-artists-two-chances-to-say-no/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/11/spotify.jpg" alt="Spotify’s AI Remix Push Gives Indie Artists Two Chances To Say No" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>9 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-21T11:00:00+00:00">October 21, 2026</time></div>
         <h2 class="card-title">Spotify’s AI Remix Push Gives Indie Artists Two Chances To Say No</h2>
         <p class="card-excerpt">Spotify&#x27;s Believe deal would let indie acts opt into paid AI remixes, while leaving artists a separate choice on whether to join.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -181,7 +148,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/702-learns-to-sing-through-grief-after-irish-grinstead-s-death/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/10/702-startraks-1200x800-1.jpg" alt="702 Learns To Sing Through Grief After Irish Grinstead’s Death" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>9 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-21T10:00:00+00:00">October 21, 2026</time></div>
         <h2 class="card-title">702 Learns To Sing Through Grief After Irish Grinstead’s Death</h2>
         <p class="card-excerpt">702&#x27;s LeMisha Fields and Meelah Williams opened up about performing without Irish Grinstead and finding new meaning in old hits.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -191,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tia-kemp-claims-simp-rear-tender-rat-50-cent-sent-cease-and-desist-aft/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/10/Tia-Kemp-Claims-Simp-A-Tender-Rat-50-Cent-Sent-Cease-And-Desist-After-Mentioning-His-Son-Sire-Jackson-In-Response-To-Him-Trolling-Her-And-Rick-Ross-Son-Who-Was-Allegedly-Pistol-Whipped.jpg" alt="Tia Kemp Claims ’Simp rear Tender Rat’ 50 Cent Sent Cease And Desist After Mentioning His Minor Son Sire Jackson In Response To Him Trolling Her And Rick Ross’ Adult Son Who Was Allegedly Pistol-Whipped" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>9 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-21T06:16:43+00:00">October 21, 2026</time></div>
         <h2 class="card-title">Tia Kemp Claims ’Simp rear Tender Rat’ 50 Cent Sent Cease And Desist After Mentioning His Minor Son Sire Jackson In Response To Him Trolling Her And Rick Ross’ Adult Son Who Was Allegedly Pistol-Whipped</h2>
         <p class="card-excerpt">Oop! Tia Kemp claims 50 Cent sent her a cease and desist letter after she mentioned his minor son, Sire Jackson, in response to his post trolling her and Rick R</p>
         <span class="card-link">Read More &rarr;</span>
@@ -201,7 +168,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/val-chmerkovskiy-benched-from-dancing-with-the-stars-over-fresh-prince/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/10/val-56079222-1200x800-1.jpg" alt="Val Chmerkovskiy Benched From “Dancing With The Stars” Over “Fresh Prince” Post" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>9 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-21T06:00:00+00:00">October 21, 2026</time></div>
         <h2 class="card-title">Val Chmerkovskiy Benched From “Dancing With The Stars” Over “Fresh Prince” Post</h2>
         <p class="card-excerpt">Val Chmerkovskiy was benched from &quot;DWTS&quot; after a &quot;Fresh Prince&quot; post drew backlash over its link to Will Smith&#x27;s Oscars slap.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -211,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/donald-trump-calls-nicki-minaj-his-favorite-person-and-she-says-she-s-/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/10/Donald-Trump-Calls-Nicki-Minaj-His-‘Favorite-Person-And-She-Says-Shes-‘Not-Going-Anywhere.jpg" alt="Donald Trump Calls Nicki Minaj His ‘Favorite’ Person And She Says She’s ‘Not Going Anywhere’" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>9 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-21T05:32:24+00:00">October 21, 2026</time></div>
         <h2 class="card-title">Donald Trump Calls Nicki Minaj His ‘Favorite’ Person And She Says She’s ‘Not Going Anywhere’</h2>
         <p class="card-excerpt">President Donald Trump has dubbed rapper Nicki Minaj his “favorite” person and she in-turn claims she “not going anywhere.” RELATED: Nicki Minaj Speaks Out Afte</p>
         <span class="card-link">Read More &rarr;</span>
@@ -221,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/golden-globes-awards-committee-rejects-michael-jackson-biopic-s-musica/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/04/image-19.png" alt="Golden Globes Awards Committee Rejects Michael Jackson Biopic’s Musical Classification" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>9 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-21T05:30:00+00:00">October 21, 2026</time></div>
         <h2 class="card-title">Golden Globes Awards Committee Rejects Michael Jackson Biopic’s Musical Classification</h2>
         <p class="card-excerpt">Michael Jackson&#x27;s screen portrayal is tested as Golden Globes officials questioned its musical genre eligibility.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -231,7 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/gunna-joins-100-hit-club-with-pop-it-chart-debut/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/11/Gunna.jpg" alt="Gunna Joins 100-Hit Club With “Pop It” Chart Debut" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>9 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-21T05:00:28+00:00">October 21, 2026</time></div>
         <h2 class="card-title">Gunna Joins 100-Hit Club With “Pop It” Chart Debut</h2>
         <p class="card-excerpt">Gunna reached 100 career Hot 100 entries with &quot;Pop It,&quot; adding a chart milestone after he launched his own record label.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -241,7 +208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/pastor-jamal-bryant-condemns-tap-dancing-negroes-who-renounced-their-d/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/10/Pastor-Jamal-Bryant-Slams-Christians-Who-Renounced-Divine-Nine-Affiliations-But-Have-Yet-To-Renounce-Donald-Trump-Policies-‘None-Of-You-Tap-Dancing-Negros-Asked-Anyone-To-Denounce-Him.jpg" alt="Pastor Jamal Bryant Condemns ‘Tap-Dancing Negroes’ Who Renounced Their Divine Nine Affiliations For Christianity But Have Yet To Renounce Donald Trump’s Policies" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>9 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-10-21T04:23:07+00:00">October 21, 2026</time></div>
         <h2 class="card-title">Pastor Jamal Bryant Condemns ‘Tap-Dancing Negroes’ Who Renounced Their Divine Nine Affiliations For Christianity But Have Yet To Renounce Donald Trump’s Policies</h2>
         <p class="card-excerpt">Pastor Jamal Bryant is calling out Christians who have renounced their Divine Nine (D9) fraternity and sorority affiliations, but still have yet to renounce Pre</p>
         <span class="card-link">Read More &rarr;</span>
@@ -291,22 +258,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -389,24 +340,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -427,183 +363,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -131,7 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/gotye-suing-doechii-for-10-million-over-sampling-somebody-that-i-used-/">
       <img src="https://imagez.tmz.com/image/c6/16by9/2026/12/11/c66415cc4ccb425eb70e840b364b3cec_xl.jpg" alt="Gotye Suing Doechii For $10 Million Over Sampling &#x27;Somebody That I Used to Know&#x27;" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T21:36:48+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Gotye Suing Doechii For $10 Million Over Sampling &#x27;Somebody That I Used to Know&#x27;</h2>
         <p class="card-excerpt">Gotye is suing Doechii and her labels for at least $10 million for sampling &quot;Somebody That I Used to Know&quot; in her hit song &quot;Anxiety&quot; … claiming she didn&#x27;t get h</p>
         <span class="card-link">Read More &rarr;</span>
@@ -141,7 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/jimmy-kimmel-could-score-new-abc-deal-as-disney-looks-to-slash-costs/">
       <img src="https://imagez.tmz.com/image/c2/16by9/2026/12/11/c291d3f13b5f4624b414b63c7ad7890c_xl.jpg" alt="Jimmy Kimmel Could Score New ABC Deal as Disney Looks to Slash Costs" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T20:48:30+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Jimmy Kimmel Could Score New ABC Deal as Disney Looks to Slash Costs</h2>
         <p class="card-excerpt">Jimmy Kimmel could be sticking around at ABC for another year...but Disney apparently wants him to do more with less. According to The Wall Street Journal, Disn</p>
         <span class="card-link">Read More &rarr;</span>
@@ -151,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/taylor-swift-attends-brittany-mahomes-wag-christmas-party-amid-pregnan/">
       <img src="https://imagez.tmz.com/image/65/16by9/2026/12/11/65af811ecb5d42d182d4388a048e3538_xl.png" alt="Taylor Swift Attends Brittany Mahomes&#x27; WAG Christmas Party Amid Pregnancy Rumors" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T20:45:40+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Taylor Swift Attends Brittany Mahomes&#x27; WAG Christmas Party Amid Pregnancy Rumors</h2>
         <p class="card-excerpt">Taylor Swift is getting into the holiday spirit...cutting loose at Brittany Mahomes&#x27; annual Christmas party for wives and girlfriends of Kansas City Chiefs play</p>
         <span class="card-link">Read More &rarr;</span>
@@ -161,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/mass-shooting-at-milwaukee-islamic-center-leaves-1-dead-1-injured-gunm/">
       <img src="https://imagez.tmz.com/image/c6/16by9/2026/12/11/c6123cc20b0f4b22ac38a1c8548b4d50_xl.png" alt="Mass Shooting At Milwaukee Islamic Center Leaves 1 Dead, 1 Injured &amp; Gunman Killed" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T20:36:23+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Mass Shooting At Milwaukee Islamic Center Leaves 1 Dead, 1 Injured &amp; Gunman Killed</h2>
         <p class="card-excerpt">2:48 PM PT -- Local Sheriff&#x27;s announced body armor bearing a swastika along with multiple rifles and magazines were recovered. A shooter opened fire at an Islam</p>
         <span class="card-link">Read More &rarr;</span>
@@ -171,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/2pac-biggie-battle-again-in-unofficial-death-row-vs-bad-boy-video-game/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/12/WITHOUT-A-PAUSE-YOUTUBE-77.jpg" alt="2Pac &amp; Biggie Battle Again In Unofficial Death Row Vs. Bad Boy Video Game" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T20:20:52+00:00">December 11, 2026</time></div>
         <h2 class="card-title">2Pac &amp; Biggie Battle Again In Unofficial Death Row Vs. Bad Boy Video Game</h2>
         <p class="card-excerpt">2Pac and Biggie entered the world of browser gaming as an unauthorized-looking arcade creation revisited their notorious coastal feud.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -181,7 +148,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/dwyane-wade-s-son-zaire-must-surrender-french-bulldogs-after-animal-cr/">
       <img src="https://imagez.tmz.com/image/f8/16by9/2026/12/11/f834e54ee802403c882a296f77f64948_xl.jpg" alt="Dwyane Wade&#x27;s Son Zaire Must Surrender French Bulldogs After Animal Cruelty, Attempted Murder Charges" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T17:52:15+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Dwyane Wade&#x27;s Son Zaire Must Surrender French Bulldogs After Animal Cruelty, Attempted Murder Charges</h2>
         <p class="card-excerpt">Dwyane Wade&#x27;s son Zaire has been ordered to surrender his French bulldogs to his mom...amid his animal cruelty and attempted murder case. According to court rec</p>
         <span class="card-link">Read More &rarr;</span>
@@ -191,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tiktoker-chad-comstock-known-as-stay-at-home-chad-dead-at-41/">
       <img src="https://imagez.tmz.com/image/34/16by9/2026/12/11/3404cd1c7dfc4d1e98d28d523ccd8058_xl.jpg" alt="TikToker Chad Comstock, Known as Stay at Home Chad, Dead at 41" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T17:01:35+00:00">December 11, 2026</time></div>
         <h2 class="card-title">TikToker Chad Comstock, Known as Stay at Home Chad, Dead at 41</h2>
         <p class="card-excerpt">TikToker Chad Comstock -- who went by the moniker Stay at Home Chad on social media -- is dead...TMZ has learned. Chad&#x27;s widow, Lucy, tells TMZ...&quot;Chad’s sudden</p>
         <span class="card-link">Read More &rarr;</span>
@@ -201,7 +168,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ray-j-s-girlfriend-claims-he-s-in-the-closet-following-physical-alterc/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/2015-02-07T101548Z_1579033745_MT1USATODAY8370782_RTRMADP_3_NBA-DENVER-NUGGETS-AT-DETROIT-PISTONS-1-scaled.jpg" alt="Ray J’s Girlfriend Claims He’s In The Closet Following Physical Altercation" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T16:56:28+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Ray J’s Girlfriend Claims He’s In The Closet Following Physical Altercation</h2>
         <p class="card-excerpt">Ray J and his girlfriend Shila got into a physical argument this week, and now, she is saying he is in the closet.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -211,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chile-moroccan-cannon-puts-mom-mariah-carey-s-tiktok-shopping-on-blast/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/Chile-Moroccan-Cannon-Puts-Mom-Mariah-Careys-TikTok-Shop-Shopping-On-Blast-Fans-Have-Jokes-VIDEO.jpg" alt="Chile! Moroccan Cannon Puts Mom Mariah Carey’s TikTok Shopping On Blast &amp; Fans Have Jokes (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T15:30:21+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Chile! Moroccan Cannon Puts Mom Mariah Carey’s TikTok Shopping On Blast &amp; Fans Have Jokes (VIDEO)</h2>
         <p class="card-excerpt">Mariah Carey serves glamour and diva energy, but her son Moroccan Cannon just caught her in a relatable moment! The teen playfully put his famous mom on blast o</p>
         <span class="card-link">Read More &rarr;</span>
@@ -221,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/dj-akademiks-isn-t-so-sure-rihanna-is-the-breadwinner-in-relationship-/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/DJ-Akademiks-OVO-Chain-Drake-Slide-In-DMs.jpg" alt="DJ Akademiks Isn’t So Sure Rihanna Is The Breadwinner In Relationship With A$AP Rocky" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T14:58:02+00:00">December 11, 2026</time></div>
         <h2 class="card-title">DJ Akademiks Isn’t So Sure Rihanna Is The Breadwinner In Relationship With A$AP Rocky</h2>
         <p class="card-excerpt">DJ Akademiks couldn&#x27;t help but weigh in on the relationship discourse surrounding Rihanna and A$AP Rocky.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -231,7 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/always-be-my-baby-nick-cannon-keeps-it-real-about-the-possibility-of-r/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/Nick-Cannon-Keeps-It-Real-About-The-Possibility-Of-Rekindling-His-Romance-With-Mariah-Carey.png" alt="Always Be My Baby?! Nick Cannon Keeps It Real About The Possibility Of Rekindling His Romance With Mariah Carey (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T04:29:08+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Always Be My Baby?! Nick Cannon Keeps It Real About The Possibility Of Rekindling His Romance With Mariah Carey (VIDEO)</h2>
         <p class="card-excerpt">Nick Cannon is spilling a lil’ tea about his love for Mariah Carey! During a recent interview, the entertainer found himself in the HOT SEAT when asked if he wo</p>
         <span class="card-link">Read More &rarr;</span>
@@ -241,7 +208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/hayden-panettiere-s-ex-milo-ventimiglia-breaks-silence-on-her-death/">
       <img src="https://imagez.tmz.com/image/a1/16by9/2026/12/11/a1aa93a64e944b7ba5b80ac4e93dffb8_xl.jpg" alt="Hayden Panettiere&#x27;s Ex Milo Ventimiglia Breaks Silence on Her Death" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T03:00:33+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Hayden Panettiere&#x27;s Ex Milo Ventimiglia Breaks Silence on Her Death</h2>
         <p class="card-excerpt">It&#x27;s been nearly four months since Hayden Panettiere passed away...and her former costar and ex Milo Ventimiglia is now speaking out on her tragic death. Speaki</p>
         <span class="card-link">Read More &rarr;</span>
@@ -291,22 +258,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -389,24 +340,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -427,183 +363,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

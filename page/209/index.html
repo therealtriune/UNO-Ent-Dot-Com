@@ -91,39 +91,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -132,7 +99,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/cardi-b-confirms-she-s-single-and-buys-herself-something-when-she-s-ho/">
       <img src="https://thesource.com/wp-content/uploads/2025/09/unnamed-48.jpg" alt="Cardi B Confirms She’s Single and Buys Herself Something When She’s Horny" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-03T07:42:00+00:00">December 3, 2026</time></div>
         <h2 class="card-title">Cardi B Confirms She’s Single and Buys Herself Something When She’s Horny</h2>
         <p class="card-excerpt">A wise man named Future once said “You do what you want when you poppin&#x27;” And a wise woman named Cardi B once said “what’s Poppin?” She is. Living in…</p>
         <span class="card-link">Read More &rarr;</span>
@@ -142,7 +109,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/spotify-unveils-2026-wrapped-top-u-s-artists-songs-and-albums/">
       <img src="https://thesource.com/wp-content/uploads/2026/05/Drake-Janice-STFU-0-16-screenshot.jpg" alt="Spotify Unveils 2026 Wrapped Top U.S. Artists, Songs, and Albums" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-03T07:30:00+00:00">December 3, 2026</time></div>
         <h2 class="card-title">Spotify Unveils 2026 Wrapped Top U.S. Artists, Songs, and Albums</h2>
         <p class="card-excerpt">Spotify has rolled out its 2026 Wrapped campaign and personalized user experience, gathering every play, episode, and chapter of the year into a custom soundtra</p>
         <span class="card-link">Read More &rarr;</span>
@@ -152,7 +119,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/fanatics-appoints-liz-coddington-as-cfo-of-fanatics-betting-gaming/">
       <img src="https://thesource.com/wp-content/uploads/2026/12/Liz-Coddington-headshot-CFO-1.jpg" alt="Fanatics Appoints Liz Coddington as CFO of Fanatics Betting &amp; Gaming" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-03T07:23:00+00:00">December 3, 2026</time></div>
         <h2 class="card-title">Fanatics Appoints Liz Coddington as CFO of Fanatics Betting &amp; Gaming</h2>
         <p class="card-excerpt">Fanatics has named Liz Coddington Chief Financial Officer of Fanatics Betting &amp; Gaming, its online sports betting and iGaming arm. Starting after the new year a</p>
         <span class="card-link">Read More &rarr;</span>
@@ -162,7 +129,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/bad-bunny-makes-spotify-history-as-2026-global-top-artist-for-fifth-ti/">
       <img src="https://thesource.com/wp-content/uploads/2025/01/bad-bunny-2024-eric-rojas-billboard-1548.webp" alt="Bad Bunny Makes Spotify History as 2026 Global Top Artist for Fifth Time" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-03T07:21:00+00:00">December 3, 2026</time></div>
         <h2 class="card-title">Bad Bunny Makes Spotify History as 2026 Global Top Artist for Fifth Time</h2>
         <p class="card-excerpt">Bad Bunny has become the first artist named Spotify’s Global Top Artist five times, surpassing 19.5 billion global streams in 2026 after prior wins in 2020, 202</p>
         <span class="card-link">Read More &rarr;</span>
@@ -172,7 +139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/source-sports-49ers-headline-week-13-nfl-playoff-clinching-scenarios/">
       <img src="https://thesource.com/wp-content/uploads/2021/03/1290180135.0.jpg" alt="SOURCE SPORTS: 49ers Headline Week 13 NFL Playoff Clinching Scenarios" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-03T07:21:00+00:00">December 3, 2026</time></div>
         <h2 class="card-title">SOURCE SPORTS: 49ers Headline Week 13 NFL Playoff Clinching Scenarios</h2>
         <p class="card-excerpt">The 10-1 San Francisco 49ers can clinch a postseason berth in Week 13 when they visit the 7-3-1 New York Giants on Sunday at noon CT (1 p.m. ET) on…</p>
         <span class="card-link">Read More &rarr;</span>
@@ -182,7 +149,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/dwight-howard-addresses-sexual-assault-and-gay-rumors-if-i-was-to-indu/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/12/Dwight-Howard-Addresses-Sexual-Assault-And-Gay-Rumors-‘If-I-Was-To-Indulge-In-Those-Things-I-Would-Come-Out-And-Say-I-Did-It.png" alt="Dwight Howard Addresses Sexual Assault And Gay Rumors: ‘If I Was To Indulge In Those Things, I Would Come Out And Say I Did It’" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-03T06:37:34+00:00">December 3, 2026</time></div>
         <h2 class="card-title">Dwight Howard Addresses Sexual Assault And Gay Rumors: ‘If I Was To Indulge In Those Things, I Would Come Out And Say I Did It’</h2>
         <p class="card-excerpt">Retired NBA star Dwight Howard is addressing rumors calling him gay and accusing him of sexual assault. While recently appearing on ‘The Jay Hill Podcast,’ Howa</p>
         <span class="card-link">Read More &rarr;</span>
@@ -192,7 +159,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/blueface-arrested-in-los-angeles-after-alleged-domestic-violence-incid/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/12/Blueface-Arrested-In-Los-Angeles-After-Alleged-Domestic-Violence-Incident-Accuser-Sent-To-Hospital-Manager-Wack-100-Secures-Bail-Bondsman.png" alt="Blueface Arrested In Los Angeles After Alleged Domestic Violence Incident, Accuser Sent To Hospital; Manager Wack 100 Secures Bail Bondsman" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-03T05:54:55+00:00">December 3, 2026</time></div>
         <h2 class="card-title">Blueface Arrested In Los Angeles After Alleged Domestic Violence Incident, Accuser Sent To Hospital; Manager Wack 100 Secures Bail Bondsman</h2>
         <p class="card-excerpt">Blueface has been arrested in Los Angeles after an alleged domestic violence incident sent the rapper’s accuser to the hospital. Meanwhile, his manager Wack 100</p>
         <span class="card-link">Read More &rarr;</span>
@@ -202,7 +169,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/houston-rapper-sauce-walka-arrested-in-texas-u-s-marshals-place-him-on/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/12/Houston-Rapper-Sauce-Walka-Arrested-In-Texas-U.S.-Marshals-Place-Him-On-Federal-Hold.jpg" alt="Houston Rapper Sauce Walka Arrested In Texas, U.S. Marshals Place Him On Federal Hold" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-03T05:41:27+00:00">December 3, 2026</time></div>
         <h2 class="card-title">Houston Rapper Sauce Walka Arrested In Texas, U.S. Marshals Place Him On Federal Hold</h2>
         <p class="card-excerpt">Houston rapper Sauce Walka, whose real name is Albert Walker Mondane, has been arrested in Texas and placed on federal hold by the U.S. Marshals Service. RELATE</p>
         <span class="card-link">Read More &rarr;</span>
@@ -212,7 +179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/floyd-mayweather-continues-addressing-175m-fraud-lawsuit-against-ex-bu/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/12/Floyd-Mayweather-Continues-Addressing-175M-Fraud-Lawsuit-Against-Ex-Business-Manager-Jona-Rechnitz-‘Trusting-Someone-Is-Not-The-Crime-Betraying-That-Trust-Is.jpg" alt="Floyd Mayweather Continues Addressing $175M Fraud Lawsuit Against Ex Business Manager Jona Rechnitz: ‘Trusting Someone Is Not The Crime, Betraying That Trust Is’" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-03T04:03:56+00:00">December 3, 2026</time></div>
         <h2 class="card-title">Floyd Mayweather Continues Addressing $175M Fraud Lawsuit Against Ex Business Manager Jona Rechnitz: ‘Trusting Someone Is Not The Crime, Betraying That Trust Is’</h2>
         <p class="card-excerpt">Boxing champion Floyd Mayweather Jr. continues to speak out on his $175 million federal fraud lawsuit against his ex business manager Jona Rechnitz. RELATED: Fl</p>
         <span class="card-link">Read More &rarr;</span>
@@ -222,7 +189,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/rapper-blueface-arrested-in-l-a-over-alleged-domestic-violence/">
       <img src="https://imagez.tmz.com/image/bc/16by9/2026/12/03/bce08de71df3498d9b390c6988513598_xl.png" alt="Rapper Blueface Arrested in L.A. Over Alleged Domestic Violence" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-03T03:39:19+00:00">December 3, 2026</time></div>
         <h2 class="card-title">Rapper Blueface Arrested in L.A. Over Alleged Domestic Violence</h2>
         <p class="card-excerpt">10:13 PM PT -- Blueface has been released. 7:51 PM PT -- Law enforcement sources tell TMZ...Blueface was arrested on domestic violence charges. We&#x27;re told cops</p>
         <span class="card-link">Read More &rarr;</span>
@@ -232,7 +199,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/music-video-for-metro-boomin-s-trance-arrives-on-the-fourth-anniversar/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/Screenshot-2026-12-02-at-2.11.48-PM-scaled.png" alt="Music Video For Metro Boomin’s “Trance” Arrives On The Fourth Anniversary Of “Heroes &amp; Villains”" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-03T01:58:00+00:00">December 3, 2026</time></div>
         <h2 class="card-title">Music Video For Metro Boomin’s “Trance” Arrives On The Fourth Anniversary Of “Heroes &amp; Villains”</h2>
         <p class="card-excerpt">Metro Boomin&#x27;s &quot;Trance,&quot; featuring Travis Scott and Young Thug, arrives four years later.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -242,7 +209,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/prayers-up-roll-bounce-and-boston-public-actor-chi-mcbride-passes-away/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/Prayers-Up-Actor-Chi-McBride-Dies-At-65-As-Bow-Wow-amp-Michelle-Hurd-Share-Heartfelt-Tributes-PHOTOS.jpg" alt="Prayers Up! ‘Roll Bounce’ And ‘Boston Public’ Actor Chi McBride Passes Away At Age 65" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>3 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-03T01:33:19+00:00">December 3, 2026</time></div>
         <h2 class="card-title">Prayers Up! ‘Roll Bounce’ And ‘Boston Public’ Actor Chi McBride Passes Away At Age 65</h2>
         <p class="card-excerpt">Hollywood is mourning the loss of another familiar face, as news of a beloved television star’s passing has left fans reflecting on the many roles that made him</p>
         <span class="card-link">Read More &rarr;</span>
@@ -285,22 +252,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -383,24 +334,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -421,183 +357,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../app.js?v=fc005808" defer></script>
 </body>
 </html>

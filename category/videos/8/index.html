@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -131,7 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/today-in-hip-hop-history-red-and-meth-s-how-high-debuted-in-theaters-2/">
       <img src="https://thesource.com/wp-content/uploads/2014/03/redman_method_man_how_high_002.jpg" alt="Today in Hip-Hop History: Red and Meth’s ‘How High’ Debuted in Theaters 25 Years Ago" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>6 days ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-21T14:59:25+00:00">December 21, 2026</time></div>
         <h2 class="card-title">Today in Hip-Hop History: Red and Meth’s ‘How High’ Debuted in Theaters 25 Years Ago</h2>
         <p class="card-excerpt">On this date in 2001, Hip Hop’s most notoriously smoke-friendly duo, Method Man and Redman, brought their undeniable chemistry to the silver screen as the leadi</p>
         <span class="card-link">Read More &rarr;</span>
@@ -141,7 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-big-hit-on-refusing-to-snitch-after-his-aunt-set-him-up-in-a/">
       <img src="https://www.vladtv.com/images/size_fs/video-316712.jpg?ver=1797870502" alt="EXCLUSIVE: Big Hit on Refusing to Snitch After His Aunt Set Him Up In a Drug Bust at 19" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>6 days ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-21T14:00:00+00:00">December 21, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Big Hit on Refusing to Snitch After His Aunt Set Him Up In a Drug Bust at 19</h2>
         <p class="card-excerpt">In this VladTV interview, Big Hit revisits the federal drug case that changed his life at 19. Speaking with Vlad, he explains how a woman he knew allegedly coop</p>
         <span class="card-link">Read More &rarr;</span>
@@ -151,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-jose-bodega-responds-to-rainwater-saying-yella-beezy-should-/">
       <img src="https://www.vladtv.com/images/size_fs/video-316711.jpg?ver=1797868454" alt="EXCLUSIVE: Jose Bodega Responds to Rainwater Saying Yella Beezy Should&#x27;ve Snitched on Trap Boy Freddy" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>6 days ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-21T13:30:00+00:00">December 21, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Jose Bodega Responds to Rainwater Saying Yella Beezy Should&#x27;ve Snitched on Trap Boy Freddy</h2>
         <p class="card-excerpt">Part 13: Jose Bodega on Why He Said &quot;F*** Yella Beezy&quot; Part 1: Jose Bodega: Rainwater Lied on Vlad TV About Yella Beezy&#x27;s Crew Shooting Roy Lee Jose Bodega sits</p>
         <span class="card-link">Read More &rarr;</span>
@@ -161,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-michael-jai-white-reveals-the-1-street-fight-technique-the-a/">
       <img src="https://www.vladtv.com/images/size_fs/video-316708.jpg?ver=1797867536" alt="EXCLUSIVE: Michael Jai White Reveals the #1 Street Fight Technique the Average Man Should Know" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>6 days ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-21T13:00:00+00:00">December 21, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Michael Jai White Reveals the #1 Street Fight Technique the Average Man Should Know</h2>
         <p class="card-excerpt">Part 5: Michael Jai White on Fighting 30 Black Belts One After Another Part 1: Michael Jai White Calls Joshua vs Fury the Worst Heavyweight Fight Ever Actor, ma</p>
         <span class="card-link">Read More &rarr;</span>
@@ -171,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/prayers-up-bozoma-saint-john-shares-emotional-update-following-3-story/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/Prayers-Up-Bozoma-Saint-Johns-Reveals-3-Story-Fall-During-Honeymoon-Amid-Recovery-Post-VIDEO.jpg" alt="Prayers Up! Bozoma Saint John Shares Emotional Update Following 3-Story Fall During Honeymoon (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>6 days ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-20T23:18:59+00:00">December 20, 2026</time></div>
         <h2 class="card-title">Prayers Up! Bozoma Saint John Shares Emotional Update Following 3-Story Fall During Honeymoon (VIDEO)</h2>
         <p class="card-excerpt">What was supposed to be a romantic getaway filled with newlywed bliss has taken an unexpected and frightening turn for Bozoma “Boz” Saint John and her husband,</p>
         <span class="card-link">Read More &rarr;</span>
@@ -181,7 +148,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/nyc-doctor-fired-after-allegedly-performing-an-unauthorized-medical-ex/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/NYC-Doctor-Fired-After-Alleged-Nonconsensual-Experiment-Involving-Pregnant-Women-VIDEO.jpg" alt="NYC Doctor Fired After Allegedly Performing An Unauthorized Medical Experiment On Pregnant Women (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>6 days ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-20T22:29:27+00:00">December 20, 2026</time></div>
         <h2 class="card-title">NYC Doctor Fired After Allegedly Performing An Unauthorized Medical Experiment On Pregnant Women (VIDEO)</h2>
         <p class="card-excerpt">A disturbing situation involving Dr. Daniel Martingano at a New York hospital is raising serious questions about patient safety, medical oversight and the treat</p>
         <span class="card-link">Read More &rarr;</span>
@@ -191,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/grandma-s-baby-taina-williams-has-fans-gushing-over-emmy-wright-emily-/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/Taina-Williams-Has-Fans-Gushing-Over-Emmy-Wright-Emily-Bs-Adorable-Twinning-Moment-e1797797931981.jpg" alt="Grandma’s Baby! Taina Williams Has Fans Gushing Over Emmy Wright &amp; Emily B’s Adorable Twinning Moment (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>6 days ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-20T22:13:09+00:00">December 20, 2026</time></div>
         <h2 class="card-title">Grandma’s Baby! Taina Williams Has Fans Gushing Over Emmy Wright &amp; Emily B’s Adorable Twinning Moment (VIDEO)</h2>
         <p class="card-excerpt">Get into this double dose of cuteness, Roomies! Taina Williams has the internet dropping heart eye emojis after sharing the sweetest twinning moment between her</p>
         <span class="card-link">Read More &rarr;</span>
@@ -201,7 +168,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-jose-bodega-on-why-he-said-screw-yella-beezy/">
       <img src="https://www.vladtv.com/images/size_fs/video-316707.jpg?ver=1797634052" alt="EXCLUSIVE: Jose Bodega on Why He Said &quot;screw Yella Beezy&quot;" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-20T16:47:00+00:00">December 20, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Jose Bodega on Why He Said &quot;screw Yella Beezy&quot;</h2>
         <p class="card-excerpt">Part 12: Jose Bodega on Yella Beezy Fainting After Being Found Guilty in Mo3 Murder Case Part 1: Jose Bodega: Rainwater Lied on Vlad TV About Yella Beezy&#x27;s Crew</p>
         <span class="card-link">Read More &rarr;</span>
@@ -211,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-fredo-bang-reacts-to-vlad-trolling-meek-mill-with-ai-bunny-s/">
       <img src="https://www.vladtv.com/images/size_fs/video-316706.jpg?ver=1797633918" alt="EXCLUSIVE: Fredo Bang Reacts to Vlad Trolling Meek Mill With AI Bunny Suit Video" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-20T16:00:00+00:00">December 20, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Fredo Bang Reacts to Vlad Trolling Meek Mill With AI Bunny Suit Video</h2>
         <p class="card-excerpt">Part 13: Fredo Bang on Rumor Vlad Contacting Marlo Mike for an Interview Part 1: Fredo Bang: Boosie Told Concert Promotor to Take Me Off a Show or He Won&#x27;t Perf</p>
         <span class="card-link">Read More &rarr;</span>
@@ -221,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-michael-jai-white-on-fighting-30-black-belts-one-after-anoth/">
       <img src="https://www.vladtv.com/images/size_fs/video-316705.jpg?ver=1797633470" alt="EXCLUSIVE: Michael Jai White on Fighting 30 Black Belts One After Another" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-20T15:30:00+00:00">December 20, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Michael Jai White on Fighting 30 Black Belts One After Another</h2>
         <p class="card-excerpt">Part 4: Michael Jai White Thinks Floyd Mayweather can Beat Ryan Garcia Even With Age Difference Part 1: Michael Jai White Calls Joshua vs Fury the Worst Heavywe</p>
         <span class="card-link">Read More &rarr;</span>
@@ -231,7 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-big-hit-i-had-hit-boy-at-14-got-caught-with-half-a-kilo-guns/">
       <img src="https://www.vladtv.com/images/size_fs/video-316703.jpg?ver=1797633111" alt="EXCLUSIVE: Big Hit: I Had Hit Boy at 14, Got Caught With Half a Kilo &amp; Guns at 17, Went on the Run" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-20T15:00:00+00:00">December 20, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Big Hit: I Had Hit Boy at 14, Got Caught With Half a Kilo &amp; Guns at 17, Went on the Run</h2>
         <p class="card-excerpt">Big Hit sits down with Vlad to revisit the years that shaped both his life and his family’s story. He recalls becoming a father at just 14 when his son, Grammy-</p>
         <span class="card-link">Read More &rarr;</span>
@@ -241,7 +208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-swamp-willie-on-getting-3-life-sentences-at-15-locked-up-wit/">
       <img src="https://www.vladtv.com/images/size_fs/video-316698.jpg?ver=1797632110" alt="EXCLUSIVE: Swamp Willie on Getting 3 Life Sentences at 15, Locked Up With Predators" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>1 week ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-20T14:00:00+00:00">December 20, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Swamp Willie on Getting 3 Life Sentences at 15, Locked Up With Predators</h2>
         <p class="card-excerpt">In this VladTV interview, Swamp Willie recounts being a child facing adult charges, represented by public defenders and advised by attorney Raymond Russell duri</p>
         <span class="card-link">Read More &rarr;</span>
@@ -291,22 +258,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -389,24 +340,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -427,183 +363,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

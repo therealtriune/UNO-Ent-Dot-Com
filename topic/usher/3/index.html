@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -135,7 +102,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/smooth-moves-usher-fans-credit-singer-for-his-seamless-disrobing-durin/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Usher-Atlanta-concert-The-RB-Tour-fans-disrobe-undressing-U-Got-It-Bad-video-.jpg" alt="Smooth Moves! Usher Fans Credit Singer For His Seamless Disrobing During Atlanta Concert While Others Cut Up (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>6 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-12T23:40:43+00:00">November 12, 2026</time></div>
         <h2 class="card-title">Smooth Moves! Usher Fans Credit Singer For His Seamless Disrobing During Atlanta Concert While Others Cut Up (VIDEO)</h2>
         <p class="card-excerpt">Usher has his fans singing his praises after a recent performance in Atlanta on ‘The R&amp;B Tour.’ The singer was in town for a 5-night run beginning on Thursday,</p>
         <span class="card-link">Read More &rarr;</span>
@@ -145,7 +112,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/there-goes-my-baby-usher-fulfills-89-year-old-granny-s-dream-of-meetin/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/There-Goes-My-Baby-Usher-Fulfills-89-Year-Old-Grannys-Dream-Of-Meeting-Him-Fans-Say-She-Still-Got-It-VIDEO-.jpg" alt="There Goes My Baby! Usher Fulfills 89-Year-Old Granny’s Dream Of Meeting Him &amp; Fans Say She’s Still Got It (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>6 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-12T23:06:04+00:00">November 12, 2026</time></div>
         <h2 class="card-title">There Goes My Baby! Usher Fulfills 89-Year-Old Granny’s Dream Of Meeting Him &amp; Fans Say She’s Still Got It (VIDEO)</h2>
         <p class="card-excerpt">Listen, 89 is clearly not too old to shoot your shot at meeting your favorite heartthrob! Laverne Tucker had one wish, and somehow, she ended up getting the ful</p>
         <span class="card-link">Read More &rarr;</span>
@@ -155,7 +122,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/ebro-suggests-usher-chris-brown-beef-is-a-grift-bolstered-by-low-ticke/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2026-02-05T222955Z_433996713_MT1USATODAY28164082_RTRMADP_3_NFL-SUPER-BOWL-LX-HALFTIME-SHOW-PRESS-CONFERENCE-4-scaled.jpg" alt="Ebro Suggests Usher &amp; Chris Brown Beef Is A Grift Bolstered By Low Ticket Sales" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>6 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-12T15:45:00+00:00">November 12, 2026</time></div>
         <h2 class="card-title">Ebro Suggests Usher &amp; Chris Brown Beef Is A Grift Bolstered By Low Ticket Sales</h2>
         <p class="card-excerpt">Ebro was on his show this week, where he weighed in on the Usher and Chris Brown beef, and how it could just be a grift.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -165,7 +132,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chris-brown-usher-s-teams-are-working-extra-hard-to-get-them-back-on-g/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2024-01-15T015432Z_1643600790_MT1USATODAY22294507_RTRMADP_3_NCAA-WOMENS-BASKETBALL-UCLA-AT-SOUTHERN-CALIFORNIA-1-scaled.jpg" alt="Chris Brown &amp; Usher’s Teams Are Working Extra Hard To Get Them Back On Good Terms" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>6 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-11T20:30:00+00:00">November 11, 2026</time></div>
         <h2 class="card-title">Chris Brown &amp; Usher’s Teams Are Working Extra Hard To Get Them Back On Good Terms</h2>
         <p class="card-excerpt">Chris Brown and Usher are reportedly going through a rough patch, and reports suggest their teams are involved.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -175,7 +142,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/usher-chris-brown-cancel-december-6-miami-show-as-two-dates-remain/">
       <img src="https://allhiphop.com/wp-content/uploads/2024/02/usher.jpg" alt="Usher &amp; Chris Brown Cancel December 6 Miami Show As Two Dates Remain" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>6 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-11T18:00:00+00:00">November 11, 2026</time></div>
         <h2 class="card-title">Usher &amp; Chris Brown Cancel December 6 Miami Show As Two Dates Remain</h2>
         <p class="card-excerpt">Usher and Chris Brown canceled a Miami date after earlier cuts, despite a reported $284.7 million gross through October 3.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -185,7 +152,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/usher-chris-brown-scrap-november-16-sofi-show-as-refund-notices-arrive/">
       <img src="https://allhiphop.com/wp-content/uploads/2025/04/Chris-brown-2.png" alt="Usher &amp; Chris Brown Scrap November 16 SoFi Show As Refund Notices Arrive" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>6 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-11T14:33:00+00:00">November 11, 2026</time></div>
         <h2 class="card-title">Usher &amp; Chris Brown Scrap November 16 SoFi Show As Refund Notices Arrive</h2>
         <p class="card-excerpt">Usher and Chris Brown lose their second SoFi date as ticket buyers receive refund notices, but Sunday&#x27;s show stays listed.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -195,7 +162,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/usher-and-chris-brown-s-los-angeles-concert-canceled-amid-ongoing-feud/">
       <img src="https://imagez.tmz.com/image/7c/16by9/2026/11/11/7c794d79e80a46af8dc8aa14adb120fd_xl.jpg" alt="Usher and Chris Brown&#x27;s Los Angeles Concert Canceled Amid Ongoing Feud" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>6 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-11T01:17:21+00:00">November 11, 2026</time></div>
         <h2 class="card-title">Usher and Chris Brown&#x27;s Los Angeles Concert Canceled Amid Ongoing Feud</h2>
         <p class="card-excerpt">Usher and Chris Brown appear to have hit another snag on their joint tour...with one of their upcoming Los Angeles concerts being scrapped amid their ongoing fe</p>
         <span class="card-link">Read More &rarr;</span>
@@ -205,7 +172,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/usher-chris-brown-subjected-to-petition-from-fans-demanding-refunds-fo/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2026-10-29T163406Z_1099174371_MT1USATODAY30217468_RTRMADP_3_WNBA-FINALS-GOLDEN-STATE-VALKYRIES-AT-ATLANTA-DREAM-1-scaled.jpg" alt="Usher &amp; Chris Brown Subjected To Petition From Fans Demanding Refunds For Hectic Atlanta Show" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>6 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-10T20:43:37+00:00">November 10, 2026</time></div>
         <h2 class="card-title">Usher &amp; Chris Brown Subjected To Petition From Fans Demanding Refunds For Hectic Atlanta Show</h2>
         <p class="card-excerpt">Usher and Chris Brown sparked outrage following their tardiness at an Atlanta show, and now, fans are taking to change.org.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -215,7 +182,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/uh-oh-fans-share-mixed-opinions-after-tank-speaks-on-what-went-wrong-d/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Uh-Oh-Fans-Share-Mixed-Opinions-After-Tank-Speaks-On-What-Went-Wrong-During-Usher-Chris-Brown-First-Tour-Stop-In-Atlanta-VIDEO.jpg" alt="Uh-Oh! Fans Share Mixed Opinions After Tank Speaks On What Went Wrong During Usher &amp; Chris Brown’s First Night In Atlanta (VIDEO)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>6 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-10T19:57:05+00:00">November 10, 2026</time></div>
         <h2 class="card-title">Uh-Oh! Fans Share Mixed Opinions After Tank Speaks On What Went Wrong During Usher &amp; Chris Brown’s First Night In Atlanta (VIDEO)</h2>
         <p class="card-excerpt">Fans are sharing mixed opinions after Tank spoke about what went wrong during Usher and Chris Brown‘s first tour stop in Atlanta, Georgia.RELATED: Petty Boots?</p>
         <span class="card-link">Read More &rarr;</span>
@@ -225,7 +192,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/usher-chris-brown-face-refund-petition-after-atlanta-concert-falls-sho/">
       <img src="https://allhiphop.com/wp-content/uploads/2024/02/USHER-3.jpg" alt="Usher &amp; Chris Brown Face Refund Petition After Atlanta Concert Falls Short" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>6 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-10T17:45:00+00:00">November 10, 2026</time></div>
         <h2 class="card-title">Usher &amp; Chris Brown Face Refund Petition After Atlanta Concert Falls Short</h2>
         <p class="card-excerpt">Usher and Chris Brown face a refund petition as Atlanta ticket holders demand another shot at the concert they paid for.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -235,7 +202,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/chris-brown-invites-woman-on-stage-who-previously-rejected-usher/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/11/2024-01-15T015432Z_1643600790_MT1USATODAY22294507_RTRMADP_3_NCAA-WOMENS-BASKETBALL-UCLA-AT-SOUTHERN-CALIFORNIA-10-scaled.jpg" alt="Chris Brown Invites Woman On Stage Who Previously Rejected Usher" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span>6 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Music</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-09T17:42:21+00:00">November 9, 2026</time></div>
         <h2 class="card-title">Chris Brown Invites Woman On Stage Who Previously Rejected Usher</h2>
         <p class="card-excerpt">The woman who previously curved Usher got her wish.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -245,7 +212,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/petty-boots-fans-react-after-chris-brown-appears-to-serenade-same-woma/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/11/Fans-React-After-Chris-Brown-Appears-To-Serenade-Same-Woman-Who-Went-Viral-For-Curving-Usher-On-Stage-In-July-VIDEOS.jpg" alt="Petty Boots? Fans React After Chris Brown Appears To Serenade Same Woman Who Went Viral For Curving Usher On Stage In July (VIDEOS)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>6 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-11-09T15:20:55+00:00">November 9, 2026</time></div>
         <h2 class="card-title">Petty Boots? Fans React After Chris Brown Appears To Serenade Same Woman Who Went Viral For Curving Usher On Stage In July (VIDEOS)</h2>
         <p class="card-excerpt">Fans are reacting after Chris Brown apparently serenaded Gabrielle Cheyenne, the same woman who went viral for curving Usher on stage in July. RELATED: U Got It</p>
         <span class="card-link">Read More &rarr;</span>
@@ -294,22 +261,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -392,24 +343,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -430,183 +366,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

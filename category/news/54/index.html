@@ -90,39 +90,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -131,7 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/cardi-b-laughs-off-daughter-kulture-s-request-for-birkin-for-christmas/">
       <img src="https://thesource.com/wp-content/uploads/2025/09/unnamed-48.jpg" alt="Cardi B Laughs Off Daughter Kulture’s Request for Birkin for Christmas: ‘Call Your Daddy’" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T09:45:00+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Cardi B Laughs Off Daughter Kulture’s Request for Birkin for Christmas: ‘Call Your Daddy’</h2>
         <p class="card-excerpt">The kids in your house may want new toys for Christmas. Even a iPad, maybe Grand Theft Auto. Carid B’s daughter Kulture wants a Birkin. Kulture let Cardi know s</p>
         <span class="card-link">Read More &rarr;</span>
@@ -141,7 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/bears-defensive-tackle-jeffery-simmons-treats-six-chicago-area-seniors/">
       <img src="https://thesource.com/wp-content/uploads/2026/12/Photo-Dec-08-2026-5-39-03-PM-scaled.jpg" alt="Bears Defensive Tackle Jeffery Simmons Treats Six Chicago-Area Seniors to New Suits" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T08:18:00+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Bears Defensive Tackle Jeffery Simmons Treats Six Chicago-Area Seniors to New Suits</h2>
         <p class="card-excerpt">Chicago Bears defensive tackle Jeffery Simmons is helping young people prepare for their next chapter by giving six high school seniors a confidence boost throu</p>
         <span class="card-link">Read More &rarr;</span>
@@ -151,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/p-valley-returns-with-record-breaking-starz-subscriber-growth-and-370-/">
       <img src="https://thesource.com/wp-content/uploads/2026/12/unnamed-9-1-scaled.jpg" alt="‘P-Valley’ Returns With Record-Breaking STARZ Subscriber Growth and 370 Million Viewing Minutes" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T07:14:00+00:00">December 11, 2026</time></div>
         <h2 class="card-title">‘P-Valley’ Returns With Record-Breaking STARZ Subscriber Growth and 370 Million Viewing Minutes</h2>
         <p class="card-excerpt">P-Valley is making television history with its return. The two-episode premiere of STARZ’s third and final season delivered record-breaking OTT subscriber growt</p>
         <span class="card-link">Read More &rarr;</span>
@@ -161,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/j-keys-brings-bronx-dj-culture-to-broadway-s-new-record-shop-play/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/12/dominique-morisseau-2019-tony-awards-instar-50035230.jpg" alt="J. Keys Brings Bronx DJ Culture To Broadway’s New Record Shop Play" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T06:00:00+00:00">December 11, 2026</time></div>
         <h2 class="card-title">J. Keys Brings Bronx DJ Culture To Broadway’s New Record Shop Play</h2>
         <p class="card-excerpt">J. Keys and Curtis Craig shape the sound of a fictional Bronx record shop as two Tony winners learn to DJ for Broadway.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -171,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/gld-brings-atlanta-collective-way-to-art-basel-with-packed-after-party/">
       <img src="https://thesource.com/wp-content/uploads/2026/12/DSC08622-2-scaled.jpg" alt="GLD Brings Atlanta Collective ØWAY to Art Basel With Packed After-Party and Custom VS1 Chains" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T05:38:00+00:00">December 11, 2026</time></div>
         <h2 class="card-title">GLD Brings Atlanta Collective ØWAY to Art Basel With Packed After-Party and Custom VS1 Chains</h2>
         <p class="card-excerpt">During Art Basel, jewelry powerhouse GLD turned up the energy with an exclusive after-party headlined by rising Atlanta underground hip-hop collective ØWAY, fea</p>
         <span class="card-link">Read More &rarr;</span>
@@ -181,7 +148,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/janet-jackson-revisits-super-bowl-halftime-show-controversy-and-defend/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/12/Janet-Jackson-Revisits-Super-Bowl-Halftime-Show-Controversy-And-Defends-Justin-Timberlake-As-He-Admits-Incident-Was-Planned-‘He-Was-Treated-Unfairly-Is-Still-Going-Through-It.jpg" alt="Janet Jackson Revisits Super Bowl Halftime Show Controversy And Defends Justin Timberlake As He Admits Incident Was Planned: ‘He Was Treated Unfairly &amp; Is Still Going Through It’" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T05:19:00+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Janet Jackson Revisits Super Bowl Halftime Show Controversy And Defends Justin Timberlake As He Admits Incident Was Planned: ‘He Was Treated Unfairly &amp; Is Still Going Through It’</h2>
         <p class="card-excerpt">In Justin Timberlake’s new documentary, Janet Jackson, 60, revisited their 2004 Super Bowl Halftime Show controversy and she defended the *NSYNC alum. RELATED:</p>
         <span class="card-link">Read More &rarr;</span>
@@ -191,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/first-round-nfl-wide-receiver-kc-concepcion-teams-up-with-intake-breat/">
       <img src="https://thesource.com/wp-content/uploads/2026/12/CG-0097-23_edit.jpg" alt="First-Round NFL Wide Receiver KC Concepcion Teams Up With Intake Breathing to Elevate Performance, Sleep, and Recovery" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T05:15:00+00:00">December 11, 2026</time></div>
         <h2 class="card-title">First-Round NFL Wide Receiver KC Concepcion Teams Up With Intake Breathing to Elevate Performance, Sleep, and Recovery</h2>
         <p class="card-excerpt">Fresh off a meteoric rise from college standout to first-round NFL Draft pick, Cleveland wide receiver KC Concepcion is locking in on the everyday details of pr</p>
         <span class="card-link">Read More &rarr;</span>
@@ -201,7 +168,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/jose-mendez-transferred-to-ice-custody-on-immigration-charge-upon-post/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/12/Jose-Mendez-Transferred-To-ICE-Custody-On-Immigration-Charge-Upon-Posting-65K-Bond-After-Crashing-Trucking-Into-San-Antonio-Elementary-School-And-Alleging-Daughter-7-Was-Sexually-Abused.jpg" alt="Jose Mendez Transferred To ICE Custody On Immigration Charge Upon Posting $65K Bond After Crashing Trucking Into San Antonio Elementary School And Alleging Daughter, 7, Was Sexually Abused" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T05:06:00+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Jose Mendez Transferred To ICE Custody On Immigration Charge Upon Posting $65K Bond After Crashing Trucking Into San Antonio Elementary School And Alleging Daughter, 7, Was Sexually Abused</h2>
         <p class="card-excerpt">Jose Mendez — the father who crashed his truck into a San Antonio school, alleging his 7-year-old daughter was sexually abused — has been transferred to ICE cus</p>
         <span class="card-link">Read More &rarr;</span>
@@ -211,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/fyre-festival-promoters-pledge-to-hold-fiji-ticket-deposits-in-escrow/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/07/cropped-AllHipHop-2.jpg" alt="Fyre Festival Promoters Pledge To Hold Fiji Ticket Deposits In Escrow" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T05:00:00+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Fyre Festival Promoters Pledge To Hold Fiji Ticket Deposits In Escrow</h2>
         <p class="card-excerpt">Fyre Festival organizers say they&#x27;ll finance the Fiji event themselves and hold buyers&#x27; deposits in escrow in case they cancel.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -221,7 +188,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/donations-for-jacky-liang-near-11-5-million-after-prosecutors-upgrade-/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/12/Donations-For-Jacky-Liang-Near-11.5-Million-After-Prosecutors-Upgrade-Charges-To-Murder-Following-Passing-From-NYC-Subway-Attack.jpg" alt="Donations For Jacky Liang Near $11.5 Million After Prosecutors Upgrade Charges To Murder Following Passing From NYC Subway Attack" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T04:48:00+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Donations For Jacky Liang Near $11.5 Million After Prosecutors Upgrade Charges To Murder Following Passing From NYC Subway Attack</h2>
         <p class="card-excerpt">Donations for Jacky Liang’s GoFundMe campaign is rapidly nearing $11.5 million as prosecutors upgrade charges to murder following his passing in a viral NYC sub</p>
         <span class="card-link">Read More &rarr;</span>
@@ -231,7 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tamera-mowry-housley-recalls-backlash-over-interracial-marriage-says-s/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/12/Tamera-Mowry-Housley-Recalls-Backlash-Over-Interracial-Marriage-Says-She-Caught-Heat-From-Both-Sides-Also-Recalls-Internet-Joking-About-Tearful-2014-Oprah-Interview.png" alt="Tamera Mowry-Housley Recalls Backlash Over Interracial Marriage, Says She Caught Heat From ‘Both Sides,’ Also Recalls Internet Joking About Tearful 2014 Oprah Interview" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T04:34:00+00:00">December 11, 2026</time></div>
         <h2 class="card-title">Tamera Mowry-Housley Recalls Backlash Over Interracial Marriage, Says She Caught Heat From ‘Both Sides,’ Also Recalls Internet Joking About Tearful 2014 Oprah Interview</h2>
         <p class="card-excerpt">Tamera Mowry-Housley is opening up to recall backlash received over her interracial marriage to Adam Housley, and also recalling her tearful 2014 interview with</p>
         <span class="card-link">Read More &rarr;</span>
@@ -241,7 +208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/king-moore-11-helps-finance-houston-christmas-movie-headed-to-bet/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/12/King-Moore-55633803.jpg" alt="King Moore, 11, Helps Finance Houston Christmas Movie Headed To BET" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-11T04:30:00+00:00">December 11, 2026</time></div>
         <h2 class="card-title">King Moore, 11, Helps Finance Houston Christmas Movie Headed To BET</h2>
         <p class="card-excerpt">King Moore stars in a Christmas comedy he helped finance on a roughly $10,000 budget, with cameos from Paul Wall and Johnny Dang.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -291,22 +258,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -389,24 +340,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -427,183 +363,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../../app.js?v=fc005808" defer></script>
 </body>
 </html>

@@ -91,39 +91,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </button>
   </nav>
 </header>
-<script>
-(function() {
-  // Two toggle buttons exist in the DOM (one styled as a nav pill for
-  // desktop, one styled as a standalone icon button for the mobile header
-  // row) so the control is reachable without opening the hamburger menu on
-  // mobile. Only one is ever visible at a time per the CSS media query, but
-  // both are kept in sync here in case that ever changes.
-  var btns = document.querySelectorAll('.theme-toggle-btn');
-  if (!btns.length) return;
-  function applyLabel() {
-    var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    var label = isLight ? 'Switch to dark mode' : 'Switch to light mode';
-    btns.forEach(function(btn) {
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
-    });
-  }
-  applyLabel();
-  btns.forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.documentElement.removeAttribute('data-theme');
-        try { localStorage.setItem('uno_theme', 'dark'); } catch (e) {}
-      } else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('uno_theme', 'light'); } catch (e) {}
-      }
-      applyLabel();
-    });
-  });
-})();
-</script>
 <main>
   <div class="listing-layout">
     <div class="listing-main">
@@ -132,7 +99,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/mase-calls-out-druski-for-dangerous-netflix-series-collect-praise/">
       <img src="https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/2024-01-19T060910Z_858006630_MT1USATODAY22325633_RTRMADP_3_NBA-PLAYOFFS-DENVER-NUGGETS-AT-PHOENIX-SUNS-1-scaled.jpg" alt="Mase Calls Out Druski For “Dangerous” Netflix Series “Collect &amp; Praise”" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-09T22:00:00+00:00">December 9, 2026</time></div>
         <h2 class="card-title">Mase Calls Out Druski For “Dangerous” Netflix Series “Collect &amp; Praise”</h2>
         <p class="card-excerpt">Mase is not the biggest fan of &quot;Collect and Praise,&quot; which is Druski&#x27;s newest series with Netflix, which already has six episodes.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -142,7 +109,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/vevo-sets-march-shutdown-deadline-but-artists-music-videos-will-stay-o/">
       <img src="https://allhiphop.com/wp-content/uploads/2026/02/Eminem.jpg" alt="Vevo Sets March Shutdown Deadline But Artists’ Music Videos Will Stay On YouTube" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-09T22:00:00+00:00">December 9, 2026</time></div>
         <h2 class="card-title">Vevo Sets March Shutdown Deadline But Artists’ Music Videos Will Stay On YouTube</h2>
         <p class="card-excerpt">Vevo&#x27;s music videos will stay on YouTube as the network winds down after 17 years and two years of losses at its U.K. subsidiary.</p>
         <span class="card-link">Read More &rarr;</span>
@@ -152,7 +119,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/return-of-the-mack-chris-brown-s-night-out-with-jada-wallace-ammika-ha/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/Chris-Browns-Night-Out-With-Jada-Wallace-Ammika-Harris-Has-Fans-Zooming-In-e1796850428538.jpg" alt="Return Of The Mack? Chris Brown’s Night Out With Jada Wallace &amp; Ammika Harris Has Fans Zooming In (PHOTOS)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-09T21:52:35+00:00">December 9, 2026</time></div>
         <h2 class="card-title">Return Of The Mack? Chris Brown’s Night Out With Jada Wallace &amp; Ammika Harris Has Fans Zooming In (PHOTOS)</h2>
         <p class="card-excerpt">Whew, Roomies! Chris Brown’s latest pop-out has the internet cuttin’ UP and zooming IN! Breezy dropped some new flicks on social media from a recent night out o</p>
         <span class="card-link">Read More &rarr;</span>
@@ -162,7 +129,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/carrie-ann-inaba-reveals-private-chat-with-val-chmerkovskiy-after-dwts/">
       <img src="https://imagez.tmz.com/image/54/16by9/2026/12/09/54bc6cac6eba40798a0abdd6929a20b5_xl.jpg" alt="Carrie Ann Inaba Reveals Private Chat With Val Chmerkovskiy After &#x27;DWTS&#x27; Drama" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-09T21:47:01+00:00">December 9, 2026</time></div>
         <h2 class="card-title">Carrie Ann Inaba Reveals Private Chat With Val Chmerkovskiy After &#x27;DWTS&#x27; Drama</h2>
         <p class="card-excerpt">Carrie Ann Inaba is pulling back the curtain on her tense conversation with Val Chmerkovskiy...revealing she gave the pro dancer a reality check about the threa</p>
         <span class="card-link">Read More &rarr;</span>
@@ -172,7 +139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/denise-richards-admits-being-a-drug-mule-for-charlie-sheen-in-plot-to-/">
       <img src="https://imagez.tmz.com/image/c1/16by9/2026/12/09/c147f5b175d240628f4fbbbacb494cac_xl.png" alt="Denise Richards Admits Being a Drug Mule for Charlie Sheen in Plot to Help Him Quit" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-09T21:40:24+00:00">December 9, 2026</time></div>
         <h2 class="card-title">Denise Richards Admits Being a Drug Mule for Charlie Sheen in Plot to Help Him Quit</h2>
         <p class="card-excerpt">Denise Richards is opening up about being a &quot;terrible&quot; drug mule for her ex-husband Charlie Sheen...and that she hid drugs at the secret entrance to his bedroom</p>
         <span class="card-link">Read More &rarr;</span>
@@ -182,7 +149,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/tip-t-i-harris-expands-his-cinematic-footprint-with-premiere-of-new-ro/">
       <img src="https://thesource.com/wp-content/uploads/2026/12/REL08307-scaled.jpg" alt="TIP “T.I.” Harris Expands His Cinematic Footprint With Premiere of New Romantic Comedy ‘Thought She Was The One’" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-09T21:32:34+00:00">December 9, 2026</time></div>
         <h2 class="card-title">TIP “T.I.” Harris Expands His Cinematic Footprint With Premiere of New Romantic Comedy ‘Thought She Was The One’</h2>
         <p class="card-excerpt">Grammy Award-winning artist, actor, and filmmaker TIP “T.I.” Harris is taking his creative evolution to the big screen with the Atlanta premiere of his upcoming</p>
         <span class="card-link">Read More &rarr;</span>
@@ -192,7 +159,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/husband-of-fitness-instructor-killed-in-suspected-murder-suicide-detai/">
       <img src="https://imagez.tmz.com/image/4d/16by9/2026/12/09/4dd659d7c603459992df74606e45fb46_xl.jpg" alt="Husband of Fitness Instructor Killed in Suspected Murder-Suicide Details Last Words to Her" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Rumors</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-09T21:30:57+00:00">December 9, 2026</time></div>
         <h2 class="card-title">Husband of Fitness Instructor Killed in Suspected Murder-Suicide Details Last Words to Her</h2>
         <p class="card-excerpt">The husband of the fitness instructor killed during what cops believe to be a murder-suicide at the gym is speaking out...detailing the last words he ever said</p>
         <span class="card-link">Read More &rarr;</span>
@@ -202,7 +169,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/exclusive-wack-100-suge-knight-used-2pac-as-a-human-shield-when-pac-go/">
       <img src="https://www.vladtv.com/images/size_fs/video-316631.jpg?ver=1796852933" alt="EXCLUSIVE: Wack 100: Suge Knight Used 2Pac as a Human Shield When Pac Got Killed" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-09T21:30:00+00:00">December 9, 2026</time></div>
         <h2 class="card-title">EXCLUSIVE: Wack 100: Suge Knight Used 2Pac as a Human Shield When Pac Got Killed</h2>
         <p class="card-excerpt">Part 6: Wack100 on Vlad Being Left Off the Tupac Tapes Panel Part 1: Wack100 on Meek Mill Threatening to Spit in Vlad&#x27;s Face Wack 100 joins VladTV for a wide-ra</p>
         <span class="card-link">Read More &rarr;</span>
@@ -212,7 +179,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/luenell-sets-the-record-straight-on-deep-relationship-with-al-b-sure-t/">
       <img src="https://hollywoodunlocked.com/wp-content/uploads/2026/12/Luenell-Sets-The-Record-Straight-On-Deep-Relationship-With-Al-B.-Sure-Talks-Diddy-Donald-Trump-Scamming-Prison-Pillow-Talk-And-More-On-The-Jason-Lee-Show.jpg" alt="Luenell Sets The Record Straight On ‘Deep’ Relationship With Al B. Sure, Talks Diddy, Donald Trump, Shannon Sharpe, Scamming, Prison, Pillow Talk, And More On ‘The Jason Lee Show’" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-09T21:22:22+00:00">December 9, 2026</time></div>
         <h2 class="card-title">Luenell Sets The Record Straight On ‘Deep’ Relationship With Al B. Sure, Talks Diddy, Donald Trump, Shannon Sharpe, Scamming, Prison, Pillow Talk, And More On ‘The Jason Lee Show’</h2>
         <p class="card-excerpt">Luenell is back on ‘The Jason Lee Show‘ and she’s setting the record straight on her “deep” relationship with Al B. Sure!, talking about Diddy, Donald Trump, he</p>
         <span class="card-link">Read More &rarr;</span>
@@ -222,7 +189,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/otf-jam-does-first-interview-from-prison-after-lil-durk-trial/">
       <img src="https://townsquare.media/site/812/files/2026/12/attachment-otf-ajm-future-durk.jpg?w=1200&amp;format=natural" alt="OTF Jam Does First Interview From Prison After Lil Durk Trial" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-09T21:15:17+00:00">December 9, 2026</time></div>
         <h2 class="card-title">OTF Jam Does First Interview From Prison After Lil Durk Trial</h2>
         <p class="card-excerpt">Trap Lore Ross/YouTube/Alberto E. Rodriguez/Getty Images for The Recording Academy/Dia Dipasupil/Getty Images</p>
         <span class="card-link">Read More &rarr;</span>
@@ -232,7 +199,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/yfn-lucci-keeps-it-a-buck-on-beef-finances-girl-by-his-side/">
       <img src="https://townsquare.media/site/812/files/2026/12/attachment-yfn-lucci-6.jpg?w=1200&amp;format=natural" alt="YFN Lucci Keeps It a Buck on Beef, Finances &amp; Girl by His Side" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">Videos</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-09T21:14:24+00:00">December 9, 2026</time></div>
         <h2 class="card-title">YFN Lucci Keeps It a Buck on Beef, Finances &amp; Girl by His Side</h2>
         <p class="card-excerpt">XXL</p>
         <span class="card-link">Read More &rarr;</span>
@@ -242,7 +209,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="card" href="/articles/bhad-bhabie-threatens-to-sue-critics-for-defamation-as-she-uses-chatgp/">
       <img src="https://theshaderoom.com/wp-content/uploads/2026/12/IMG_8239-e1796850576746.jpeg" alt="Bhad Bhabie Threatens To Sue Critics For Defamation As She Uses ChatGPT To Back Up Claims That She Doesn’t Want To Be Black (PHOTOS)" loading="lazy" decoding="async" class="card-thumb" onload="this.style.animation='none'">
       <div class="card-body">
-        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span>2 weeks ago</div>
+        <div class="card-meta"><span class="card-category">News</span><span class="card-dot">&middot;</span><time class="rel-time" datetime="2026-12-09T21:10:44+00:00">December 9, 2026</time></div>
         <h2 class="card-title">Bhad Bhabie Threatens To Sue Critics For Defamation As She Uses ChatGPT To Back Up Claims That She Doesn’t Want To Be Black (PHOTOS)</h2>
         <p class="card-excerpt">Bhad Bhabie popped out to show off her latest look for the ‘net. However, her clapback at a critic and explanation of her latest aesthetic inspiration appear to</p>
         <span class="card-link">Read More &rarr;</span>
@@ -285,22 +252,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
       </div>
     </div>
-    <script>
-    (function(){
-      document.querySelectorAll(".ad-slot-flip").forEach(function(rail){
-        var frames = rail.querySelectorAll(".ad-flip-frame");
-        if (frames.length < 2) return;
-        var i = 0;
-        function tick(){
-          frames[i].classList.remove("is-visible");
-          i = (i + 1) % frames.length;
-          frames[i].classList.add("is-visible");
-          setTimeout(tick, 2000 + Math.random() * 3000);
-        }
-        setTimeout(tick, 2000 + Math.random() * 3000);
-      });
-    })();
-    </script>
     <div class="house-ad">
       <h3>Advertise With UNO Ent</h3>
       <p>Reach hip-hop's most engaged audience. Placements available now.</p>
@@ -383,24 +334,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cookie-banner-inner">
     <p>We use Google Analytics, a cookie for house-ad rotation, Klaviyo if you join the
     newsletter, and Disqus if you open comments. Read our <a href="/privacy-policy/">Privacy Policy</a> for details.</p>
-    <button type="button" class="cookie-banner-btn" onclick="unoCookieConsent()">Got It</button>
+    <button type="button" class="cookie-banner-btn" id="uno-cookie-consent-btn">Got It</button>
   </div>
 </div>
-<script>
-(function() {
-  try {
-    if (!localStorage.getItem('uno_cookie_notice_seen')) {
-      var b = document.getElementById('uno-cookie-banner');
-      if (b) b.hidden = false;
-    }
-  } catch (e) {}
-})();
-function unoCookieConsent() {
-  try { localStorage.setItem('uno_cookie_notice_seen', '1'); } catch (e) {}
-  var b = document.getElementById('uno-cookie-banner');
-  if (b) b.hidden = true;
-}
-</script>
 
 <div id="uno-klaviyo-popup" class="klaviyo-modal" hidden>
   <div class="klaviyo-modal-backdrop" data-klaviyo-dismiss></div>
@@ -421,183 +357,6 @@ function unoCookieConsent() {
     </form>
   </div>
 </div>
-<script>
-(function () {
-  var CATEGORY_LABELS = { news: "News", rumors: "Rumors", videos: "Videos", music: "Music", sports: "Sports", opinion: "Opinion" };
-  var indexPromise = null;
-  function loadIndex() { if (!indexPromise) { indexPromise = fetch("/search-index.json").then(function (r) { return r.json(); }); } return indexPromise; }
-  function escapeHtml(s) { return (s || "").replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  function scoreArticle(a, tokens) {
-    var title = (a.title || "").toLowerCase(), excerpt = (a.excerpt || "").toLowerCase(), source = (a.source || "").toLowerCase(), s = 0;
-    for (var i = 0; i < tokens.length; i++) { var t = tokens[i]; if (!t) continue; if (title.indexOf(t) !== -1) s += 3; if (excerpt.indexOf(t) !== -1) s += 1; if (source.indexOf(t) !== -1) s += 1; }
-    return s;
-  }
-  document.querySelectorAll(".search-bar").forEach(function (bar) {
-    var input = bar.querySelector(".search-input");
-    if (!input) return;
-    if (bar.classList.contains("header-search")) {
-      var toggleBtn = bar.querySelector('button[type="submit"]');
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", function (e) {
-          if (window.matchMedia("(max-width: 1500px)").matches && !bar.classList.contains("expanded")) {
-            e.preventDefault();
-            bar.classList.add("expanded");
-            input.focus();
-          }
-        });
-        document.addEventListener("click", function (e) {
-          if (!bar.contains(e.target) && bar.classList.contains("expanded") && !input.value) {
-            bar.classList.remove("expanded");
-          }
-        });
-      }
-    }
-    var panel = document.createElement("div");
-    panel.className = "search-suggest"; panel.hidden = true; bar.appendChild(panel);
-    var debounceTimer = null, activeIndex = -1;
-    function closePanel() { panel.hidden = true; panel.innerHTML = ""; activeIndex = -1; }
-    function highlight(items) {
-      items.forEach(function (it, i) { it.classList.toggle("active", i === activeIndex); });
-      if (activeIndex > -1 && items[activeIndex]) { items[activeIndex].scrollIntoView({ block: "nearest" }); }
-    }
-    function renderSuggestions(items, q) {
-      activeIndex = -1;
-      if (!items.length) { panel.innerHTML = '<div class="search-suggest-empty">No matches for &ldquo;' + escapeHtml(q) + '&rdquo;</div>'; panel.hidden = false; return; }
-      panel.innerHTML = items.map(function (a) {
-        var thumb = a.thumbnail ? '<img src="' + escapeHtml(a.thumbnail) + '" alt="' + escapeHtml(a.title) + '" loading="lazy">' : '<img src="/uno-logo.png" alt="UNO Entertainment" loading="lazy" class="search-suggest-fallback">';
-        var cat = CATEGORY_LABELS[a.category];
-        return '<a href="/articles/' + a.slug + '/" class="search-suggest-item">' + thumb + '<span class="search-suggest-text"><span class="search-suggest-title">' + escapeHtml(a.title) + '</span>' + (cat ? '<span class="search-suggest-cat">' + cat + '</span>' : '') + '</span></a>';
-      }).join("") + '<a href="/search/?q=' + encodeURIComponent(q) + '" class="search-suggest-viewall">See all results for &ldquo;' + escapeHtml(q) + '&rdquo; &rarr;</a>';
-      panel.hidden = false;
-    }
-    function runQuery(q) {
-      loadIndex().then(function (data) {
-        var tokens = q.toLowerCase().split(/\s+/).filter(Boolean), scored = [];
-        for (var i = 0; i < data.length; i++) { var s = scoreArticle(data[i], tokens); if (s > 0) scored.push([s, data[i]]); }
-        scored.sort(function (a, b) { if (b[0] !== a[0]) return b[0] - a[0]; return new Date(b[1].date) - new Date(a[1].date); });
-        renderSuggestions(scored.slice(0, 6).map(function (p) { return p[1]; }), q);
-      }).catch(function () { closePanel(); });
-    }
-    input.addEventListener("input", function () {
-      var q = input.value.trim();
-      clearTimeout(debounceTimer);
-      if (q.length < 2) { closePanel(); return; }
-      debounceTimer = setTimeout(function () { runQuery(q); }, 150);
-    });
-    input.addEventListener("keydown", function (e) {
-      if (panel.hidden) return;
-      var items = panel.querySelectorAll(".search-suggest-item");
-      if (e.key === "ArrowDown") { e.preventDefault(); activeIndex = Math.min(activeIndex + 1, items.length - 1); highlight(items); }
-      else if (e.key === "ArrowUp") { e.preventDefault(); activeIndex = Math.max(activeIndex - 1, -1); highlight(items); }
-      else if (e.key === "Enter") { if (activeIndex > -1 && items[activeIndex]) { e.preventDefault(); window.location.href = items[activeIndex].getAttribute("href"); } }
-      else if (e.key === "Escape") { closePanel(); }
-    });
-    input.addEventListener("blur", function () { setTimeout(closePanel, 150); });
-    document.addEventListener("click", function (e) { if (!bar.contains(e.target)) closePanel(); });
-  });
-})();
-</script>
-<script>
-(function() {
-  var COMPANY_ID = "W6wbWE";
-  var LIST_ID = "WNfXVh";
-  function isValidEmail(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
-  document.querySelectorAll(".klaviyo-signup-form").forEach(function(form) {
-    if (form.dataset.klaviyoBound) return;
-    form.dataset.klaviyoBound = "1";
-    form.addEventListener("submit", function(e) {
-      e.preventDefault();
-      var status = form.querySelector(".klaviyo-signup-status");
-      var btn = form.querySelector(".klaviyo-signup-btn");
-      var emailInput = form.querySelector(".klaviyo-signup-input");
-      var email = (emailInput.value || "").trim();
-      if (!isValidEmail(email)) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "klaviyo-signup-status is-error";
-        return;
-      }
-      btn.disabled = true;
-      var originalLabel = btn.textContent;
-      btn.textContent = "Signing up…";
-      status.textContent = "";
-      status.className = "klaviyo-signup-status";
-      fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + COMPANY_ID, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json",
-          "revision": "2024-10-15"
-        },
-        body: JSON.stringify({
-          data: {
-            type: "subscription",
-            attributes: {
-              custom_source: "unoent.com -- " + (form.getAttribute("data-variant") || "signup"),
-              profile: {
-                data: {
-                  type: "profile",
-                  attributes: { email: email }
-                }
-              }
-            },
-            relationships: {
-              list: { data: { type: "list", id: LIST_ID } }
-            }
-          }
-        })
-      }).then(function(res) {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        if (res.ok) {
-          form.reset();
-          status.textContent = "You're in! Check your inbox to confirm.";
-          status.className = "klaviyo-signup-status is-success";
-          try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-          if (form.getAttribute("data-variant") === "popup") {
-            setTimeout(unoKlaviyoPopupClose, 1400);
-          }
-        } else {
-          status.textContent = "Something went wrong. Please try again.";
-          status.className = "klaviyo-signup-status is-error";
-        }
-      }).catch(function() {
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-        status.textContent = "Something went wrong. Please try again.";
-        status.className = "klaviyo-signup-status is-error";
-      });
-    });
-  });
-
-  // First-visit popup -- shown once per browser, ~4.5s after page load,
-  // for anyone without the uno_klaviyo_popup_seen flag (set on dismiss or
-  // successful signup, same pattern as uno_cookie_notice_seen in
-  // cookie_banner_html()). Wrapped in try/except: localStorage can throw
-  // in private-mode/locked-down browsers and that should never break the
-  // page.
-  var popup = document.getElementById("uno-klaviyo-popup");
-  if (popup) {
-    window.unoKlaviyoPopupClose = function() {
-      popup.hidden = true;
-      document.documentElement.style.overflow = "";
-      try { localStorage.setItem("uno_klaviyo_popup_seen", "1"); } catch (e) {}
-    };
-    popup.querySelectorAll("[data-klaviyo-dismiss]").forEach(function(el) {
-      el.addEventListener("click", window.unoKlaviyoPopupClose);
-    });
-    document.addEventListener("keydown", function(e) {
-      if (e.key === "Escape" && !popup.hidden) window.unoKlaviyoPopupClose();
-    });
-    try {
-      if (!localStorage.getItem("uno_klaviyo_popup_seen")) {
-        setTimeout(function() {
-          popup.hidden = false;
-          document.documentElement.style.overflow = "hidden";
-        }, 4500);
-      }
-    } catch (e) {}
-  }
-})();
-</script>
+<script src="../../app.js?v=fc005808" defer></script>
 </body>
 </html>
