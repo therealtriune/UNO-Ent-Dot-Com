@@ -309,6 +309,47 @@
   },
   {
     "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2023/08/Lin-Manuel-Miranda.jpg",
+    "links": [
+      "https://allhiphop.com/news/lin-manuel-miranda-hamilton-broadway-4-million-christmas-week/",
+      "https://allhiphop.com/news/lin-manuel-mirandas-hamilton-loses-six-planned-china-tour-stops/",
+      "https://allhiphop.com/news/lin-manuel-mirandas-warriors-opens-79-broadway-ticket-lottery/",
+      "https://allhiphop.com/news/hamilton-reaches-500-no-1-weeks-on-billboards-cast-albums-chart/"
+    ],
+    "use_count": 4
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2024/03/Common.jpg",
+    "links": [
+      "https://allhiphop.com/news/common-teams-with-bilt-to-raise-money-for-youth-help-pay-rent/",
+      "https://allhiphop.com/news/common-calls-jennifer-hudson-the-one-explains-why-he-keeps-god-in-their-relationship/",
+      "https://allhiphop.com/news/common-freddie-nole-documentary-peacock/",
+      "https://allhiphop.com/news/common-miami-orchestra-one-night-arsht/",
+      "https://allhiphop.com/news/common-performs-at-el-sayeds-final-detroit-rally-as-eminem-song-scores-campaign-ad/",
+      "https://allhiphop.com/news/common-reveals-kanye-surprise-answer-after-he-quit-tour-for-acting/"
+    ],
+    "use_count": 6
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/09/Lil-Wayne-1.jpg",
+    "links": [
+      "https://allhiphop.com/news/lil-wayne-first-hollywood-walk-of-fame-star-2027/",
+      "https://allhiphop.com/news/lil-wayne-sets-april-date-for-postponed-charleston-concert/",
+      "https://allhiphop.com/news/lil-wayne-2-chainzs-savannah-concert-postponed-over-weather-travel-delays/",
+      "https://allhiphop.com/news/lil-wayne-shows-up-for-his-sons-georgia-football-playoff-finale/",
+      "https://allhiphop.com/news/lil-wayne-puts-phoenixs-nba-all-star-music-festival-on-his-calendar/",
+      "https://allhiphop.com/news/lil-wayne-backs-shedeur-sanders-staying-in-cleveland-after-young-money-deal/",
+      "https://allhiphop.com/news/lil-wayne-concert-derailed-three-hours-before-showtime/",
+      "https://allhiphop.com/news/lil-waynes-no-ceilings-gets-first-vinyl-pressing-with-5000-copy-run/",
+      "https://allhiphop.com/news/lil-wayne-reveals-hes-engaged-again/",
+      "https://allhiphop.com/news/lil-wayne-reveals-his-son-is-training-with-a-legendary-nfl-hall-of-famer/"
+    ],
+    "use_count": 10
+  },
+  {
+    "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/07/Jay-Z-2.jpg",
     "links": [
       "https://allhiphop.com/news/jay-zs-roc-nation-sports-international-wins-best-agency-at-globe-soccer-awards/",
@@ -744,16 +785,6 @@
       "https://allhiphop.com/news/judge-dismisses-fleeing-case-against-kodak-black-over-questionable-evidence/"
     ],
     "use_count": 4
-  },
-  {
-    "issue": "overused_thumbnail",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2023/08/Lin-Manuel-Miranda.jpg",
-    "links": [
-      "https://allhiphop.com/news/lin-manuel-mirandas-hamilton-loses-six-planned-china-tour-stops/",
-      "https://allhiphop.com/news/lin-manuel-mirandas-warriors-opens-79-broadway-ticket-lottery/",
-      "https://allhiphop.com/news/hamilton-reaches-500-no-1-weeks-on-billboards-cast-albums-chart/"
-    ],
-    "use_count": 3
   },
   {
     "issue": "overused_thumbnail",
@@ -2110,22 +2141,6 @@
   },
   {
     "issue": "overused_thumbnail",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/09/Lil-Wayne-1.jpg",
-    "links": [
-      "https://allhiphop.com/news/lil-wayne-sets-april-date-for-postponed-charleston-concert/",
-      "https://allhiphop.com/news/lil-wayne-2-chainzs-savannah-concert-postponed-over-weather-travel-delays/",
-      "https://allhiphop.com/news/lil-wayne-shows-up-for-his-sons-georgia-football-playoff-finale/",
-      "https://allhiphop.com/news/lil-wayne-puts-phoenixs-nba-all-star-music-festival-on-his-calendar/",
-      "https://allhiphop.com/news/lil-wayne-backs-shedeur-sanders-staying-in-cleveland-after-young-money-deal/",
-      "https://allhiphop.com/news/lil-wayne-concert-derailed-three-hours-before-showtime/",
-      "https://allhiphop.com/news/lil-waynes-no-ceilings-gets-first-vinyl-pressing-with-5000-copy-run/",
-      "https://allhiphop.com/news/lil-wayne-reveals-hes-engaged-again/",
-      "https://allhiphop.com/news/lil-wayne-reveals-his-son-is-training-with-a-legendary-nfl-hall-of-famer/"
-    ],
-    "use_count": 9
-  },
-  {
-    "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/01/J.-Cole-The-Fall-Off.jpg",
     "links": [
       "https://allhiphop.com/news/j-cole-amazon-music-hip-hop-livestream-record-johannesburg/",
@@ -2509,18 +2524,6 @@
       "https://thesource.com/2026/08/05/rick-ross-blames-the-bots-for-his-first-week-sales-total/?utm_source=rss&utm_medium=rss&utm_campaign=rick-ross-blames-the-bots-for-his-first-week-sales-total"
     ],
     "use_count": 4
-  },
-  {
-    "issue": "overused_thumbnail",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2024/03/Common.jpg",
-    "links": [
-      "https://allhiphop.com/news/common-calls-jennifer-hudson-the-one-explains-why-he-keeps-god-in-their-relationship/",
-      "https://allhiphop.com/news/common-freddie-nole-documentary-peacock/",
-      "https://allhiphop.com/news/common-miami-orchestra-one-night-arsht/",
-      "https://allhiphop.com/news/common-performs-at-el-sayeds-final-detroit-rally-as-eminem-song-scores-campaign-ad/",
-      "https://allhiphop.com/news/common-reveals-kanye-surprise-answer-after-he-quit-tour-for-acting/"
-    ],
-    "use_count": 5
   },
   {
     "issue": "overused_thumbnail",
@@ -2992,14 +2995,6 @@
       "https://allhiphop.com/rumors/notorious-b-i-g-murder-rumor-was-someone-recently-questioned/"
     ],
     "use_count": 3
-  },
-  {
-    "issue": "same_category_page",
-    "thumbnail": "https://imagez.tmz.com/image/7f/16by9/2026/11/25/7f92b6393e8945dd8db63b015a508f3f_xl.jpg",
-    "links": [
-      "https://www.tmz.com/2026/11/25/six-people-dead-in-mississippi-plane-crash/",
-      "https://www.tmz.com/2026/11/24/plane-crash-near-horn-island-mississipi/"
-    ]
   },
   {
     "issue": "overused_thumbnail",
@@ -3699,14 +3694,6 @@
     "use_count": 5
   },
   {
-    "issue": "same_homepage_page",
-    "thumbnail": "https://undergroundhiphopblog.com/wp-content/uploads/2026/10/IMG_7490-scaled-e1792279703726.jpeg",
-    "links": [
-      "https://undergroundhiphopblog.com/albums/bmx-prod-by-mr-green-could-go-down-as-mozzys-most-soulfully-raw-extended-play-ep-review/",
-      "https://undergroundhiphopblog.com/albums/bmx-prod-by-mr-green-could-be-mozzys-most-soulful-material-ep-review/"
-    ]
-  },
-  {
     "issue": "same_category_page",
     "thumbnail": "https://undergroundhiphopblog.com/wp-content/uploads/2026/10/IMG_7490-scaled-e1792279703726.jpeg",
     "links": [
@@ -3727,14 +3714,6 @@
   },
   {
     "issue": "same_homepage_page",
-    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_1808.jpeg",
-    "links": [
-      "https://hollywoodunlocked.com/jimmy-kimmel-calls-on-trump-to-resign-after-midterms-nobody-wants-you/",
-      "https://hollywoodunlocked.com/jimmy-kimmel-calls-on-donald-trump-to-resign-after-midterms-nobody-wants-you/"
-    ]
-  },
-  {
-    "issue": "same_category_page",
     "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_1808.jpeg",
     "links": [
       "https://hollywoodunlocked.com/jimmy-kimmel-calls-on-trump-to-resign-after-midterms-nobody-wants-you/",
@@ -3780,14 +3759,6 @@
       "https://allhiphop.com/news/nicki-minaj-praises-trumps-work-ethic-aboard-air-force-one/"
     ],
     "use_count": 3
-  },
-  {
-    "issue": "same_homepage_page",
-    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_1661.jpeg",
-    "links": [
-      "https://hollywoodunlocked.com/first-muslim-elected-to-us-senate-abdul-el-sayed-had-a-message-for-trump-and-vance-over-their-name-mockery-call-me-senator/",
-      "https://hollywoodunlocked.com/first-muslim-elected-to-us-senate-abdul-el-sayed-had-a-message-for-donald-trump-and-jd-vance-over-their-name-mockery-call-me-senator/"
-    ]
   },
   {
     "issue": "same_category_page",
@@ -3906,6 +3877,14 @@
     "use_count": 3
   },
   {
+    "issue": "same_homepage_page",
+    "thumbnail": "https://undergroundhiphopblog.com/wp-content/uploads/2026/10/photo-output-1-10-e1793428744602.jpg",
+    "links": [
+      "https://undergroundhiphopblog.com/albums/jon-connor-dedicates-the-artist-yahn-freeman-vi-remembers-his-late-friend-keva-mixtape-review/",
+      "https://undergroundhiphopblog.com/albums/jon-connor-dedicates-the-artist-yahn-freeman-vi-to-his-late-friend-keva-mixtape-review/"
+    ]
+  },
+  {
     "issue": "same_category_page",
     "thumbnail": "https://undergroundhiphopblog.com/wp-content/uploads/2026/10/photo-output-1-10-e1793428744602.jpg",
     "links": [
@@ -3991,6 +3970,14 @@
       "https://allhiphop.com/news/50-cent-turns-rick-ross-concert-video-into-new-internet-attack/"
     ],
     "use_count": 3
+  },
+  {
+    "issue": "same_homepage_page",
+    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/10/Just-Doin-Me.jpg",
+    "links": [
+      "https://www.hotnewhiphop.com/1014701-spinnin-21-savage-young-nudy",
+      "https://www.hotnewhiphop.com/1014698-just-doin-me-young-nudy"
+    ]
   },
   {
     "issue": "same_category_page",
@@ -4359,6 +4346,14 @@
     ]
   },
   {
+    "issue": "same_category_page",
+    "thumbnail": "https://s.yimg.com/lo/mysterio/api/785d51f772a59cfb88e1bf3578a0f0eecedaa89e44c6be739c250f9fe924473b/lightyear_networkapi/resizefill_w1200_h630%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvd-072926-the-uncrowned-beat-16x9_3308.png",
+    "links": [
+      "https://sports.yahoo.com/video/uncrowned-beat-episode-5-chuck-145257889.html",
+      "https://sports.yahoo.com/video/the-uncrowned-beat---episode-3-dan-canobbio-naji-grampus--eric-jackman-110929793.html"
+    ]
+  },
+  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/11/Blueface-1.png",
     "links": [
@@ -4518,6 +4513,14 @@
     "use_count": 3
   },
   {
+    "issue": "same_homepage_page",
+    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/Screenshot-2026-09-17-at-9.05.17-PM.png",
+    "links": [
+      "https://www.hotnewhiphop.com/1010122-miss-my-dawg-yeat-drake",
+      "https://www.hotnewhiphop.com/1010115-cocoon-yeat"
+    ]
+  },
+  {
     "issue": "same_category_page",
     "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/Screenshot-2026-09-17-at-9.05.17-PM.png",
     "links": [
@@ -4603,6 +4606,14 @@
     ]
   },
   {
+    "issue": "same_category_page",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2024/03/Russell-Wilson-Ciara.jpg",
+    "links": [
+      "https://allhiphop.com/news/russell-wilsons-cinco-campaign-finally-pays-off-ciara-is-pregnant/",
+      "https://allhiphop.com/news/ciara-russell-wilson-announce-baby-cinco/"
+    ]
+  },
+  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/09/Screenshot-2026-09-03-at-10.37.29-PM.png",
     "links": [
@@ -4621,7 +4632,7 @@
     ]
   },
   {
-    "issue": "same_category_page",
+    "issue": "same_homepage_page",
     "thumbnail": "https://theshaderoom.com/wp-content/uploads/2026/09/Zombies-Actress-Carla-Jeffrey-Reportedly-Passes-Away-At-Age-33-e1788389746856.jpg",
     "links": [
       "https://theshaderoom.com/carla-jeffrey-passing-zombies-actress-death-social-media-reacts-the-shade-room/",
@@ -4629,11 +4640,11 @@
     ]
   },
   {
-    "issue": "same_homepage_page",
-    "thumbnail": "https://theshaderoom.com/wp-content/uploads/2026/09/Raven-Symone-Kalen-Allen-Miranda-Maday-Receiving-Death-Threats-Resurfaced-Podcast-Video-Disney-Character-Raven-Baxter-Black-Blackness.png",
+    "issue": "same_category_page",
+    "thumbnail": "https://theshaderoom.com/wp-content/uploads/2026/09/Zombies-Actress-Carla-Jeffrey-Reportedly-Passes-Away-At-Age-33-e1788389746856.jpg",
     "links": [
-      "https://theshaderoom.com/kalen-allen-says-hes-raven-symone-kalen-allen-miranda-maday-receiving-death-threats-resurfaced-podcast-video-disney-character-raven-baxter-black-blackness-death-threats-amid-backlash-over-resurfaced-v/",
-      "https://theshaderoom.com/raven-symone-kalen-allen-miranda-maday-death-threats-resurfaced-podcast-video-disney-character-raven-baxter-black-blackness/"
+      "https://theshaderoom.com/carla-jeffrey-passing-zombies-actress-death-social-media-reacts-the-shade-room/",
+      "https://theshaderoom.com/carla-jeffery-passing-zombies-actress-death-social-media-reacts-the-shade-room/"
     ]
   },
   {
@@ -4701,14 +4712,6 @@
     "use_count": 5
   },
   {
-    "issue": "same_homepage_page",
-    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/08/Alleged-\u2018Last-Victim-Of-Daejon-Love-Man-Posing-As-San-Francisco-49ers-Player-Spent-\u2018Hundreds-Of-Thousands-Of-Dollars-On-Him-Says-FBI-Arrested-Him-At-Airport-Where-They-Planned-To-Meet.jpg",
-    "links": [
-      "https://hollywoodunlocked.com/alleged-last-victim-of-daejon-love-man-posing-as-san-francisco-49ers-player-spent-hundreds-of-thousands-of-dollars-on-him-says-fbi-arrested-him-at-airport-w/",
-      "https://hollywoodunlocked.com/alleged-last-victim-of-daejon-love-man-posing-as-san-francisco-49ers-player-spent-thousands-of-dollars-on-him-says-fbi-arrested-him-at-airport-w/"
-    ]
-  },
-  {
     "issue": "same_category_page",
     "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/08/Alleged-\u2018Last-Victim-Of-Daejon-Love-Man-Posing-As-San-Francisco-49ers-Player-Spent-\u2018Hundreds-Of-Thousands-Of-Dollars-On-Him-Says-FBI-Arrested-Him-At-Airport-Where-They-Planned-To-Meet.jpg",
     "links": [
@@ -4725,14 +4728,6 @@
       "https://allhiphop.com/news/witnesses-describe-terror-during-twin-falls-in-n-out-shooting/"
     ],
     "use_count": 3
-  },
-  {
-    "issue": "same_homepage_page",
-    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/08/img_4856.jpeg",
-    "links": [
-      "https://hollywoodunlocked.com/president-trump-signs-an-executive-order-renaming-lake-ontario-to-lake-america-effective-immediately/",
-      "https://hollywoodunlocked.com/president-donald-trump-signs-an-executive-order-renaming-lake-ontario-to-lake-america-effective-immediately/"
-    ]
   },
   {
     "issue": "same_category_page",
@@ -4810,14 +4805,6 @@
     "links": [
       "https://undergroundhiphopblog.com/albums/q-uniques-4th-lp-the-qr-code-prod-by-dj-rhettmatic-celebrates-the-cultures-principles-album-review/",
       "https://undergroundhiphopblog.com/albums/q-uniques-5th-lp-the-qr-code-prod-by-dj-rhettmatic-celebrates-the-cultures-principles-album-review/"
-    ]
-  },
-  {
-    "issue": "same_homepage_page",
-    "thumbnail": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/08/2026-03-13T023729Z_1013837759_MT1USATODAY28478997_RTRMADP_3_NBA-BROOKLYN-NETS-AT-ATLANTA-HAWKS-scaled.jpg",
-    "links": [
-      "https://www.hotnewhiphop.com/1004887-boosie-badazz-youtubers-feds-hip-hop-news",
-      "https://www.hotnewhiphop.com/1004880-50-cent-legal-battle-shaniqua-tompkins-hip-hop-news"
     ]
   },
   {
