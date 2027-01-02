@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://unoent.com/articles/otf-jam-reportedly-dead-of-overdose-in-federal-custody/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>UNO Entertainment</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T07:28:18Z</news:publication_date>
+      <news:title>OTF Jam Reportedly Dead of Overdose in Federal Custody After Testifying Against Lil Durk</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://unoent.com/articles/paul-george-injury-update-celtics-star-exits-late-in-team-s-14th-strai/</loc>
     <news:news>
       <news:publication>
@@ -2441,28 +2452,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T08:01:46Z</news:publication_date>
       <news:title>Kiss 2026 Goodbye With These Smoochin&#x27; Stars</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://unoent.com/articles/life-after-draymond-green-the-warriors-may-be-better-but-they-ll-never/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>UNO Entertainment</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T07:20:59Z</news:publication_date>
-      <news:title>Life after Draymond Green: The Warriors may be better, but they&#x27;ll never be the same</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://unoent.com/articles/vikes-views-vikings-pass-rush-vs-jets-beat-up-ol/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>UNO Entertainment</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T06:16:00Z</news:publication_date>
-      <news:title>Vikes Views: Vikings’ Pass Rush vs Jets’ Beat-up OL</news:title>
     </news:news>
   </url>
 </urlset>
