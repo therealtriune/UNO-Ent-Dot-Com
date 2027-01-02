@@ -309,6 +309,38 @@
   },
   {
     "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2024/08/Lil-Baby-1.jpg",
+    "links": [
+      "https://allhiphop.com/news/charleston-white-lil-baby-4pf-booby-trap-lawsuit-threat/",
+      "https://allhiphop.com/news/lil-baby-tries-500k-50-fashion-challenge-with-wisdom-kaye/",
+      "https://allhiphop.com/news/lil-baby-atlanta-mall-west-end-demolition-redevelopment/",
+      "https://allhiphop.com/news/keion-white-shooting-after-reported-lil-baby-dispute-leads-to-four-arrests/"
+    ],
+    "use_count": 4
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2024/03/Druski.jpg",
+    "links": [
+      "https://allhiphop.com/news/druski-nick-cannon-netflix-parody/",
+      "https://allhiphop.com/news/druski-backs-megachurch-satire-with-real-life-pastor-footage/",
+      "https://allhiphop.com/news/druski-lands-multiyear-netflix-deal-after-funding-his-own-show/",
+      "https://allhiphop.com/news/druski-loses-patience-during-chaotic-washington-auditions/"
+    ],
+    "use_count": 4
+  },
+  {
+    "issue": "overused_thumbnail",
+    "thumbnail": "https://allhiphop.com/wp-content/uploads/2023/06/Nick-Cannon.jpg",
+    "links": [
+      "https://allhiphop.com/news/nick-cannon-former-money-manager-uganda-fraud-case/",
+      "https://allhiphop.com/news/nick-cannons-wild-n-out-live-postpones-several-arena-shows-after-hospitalization/",
+      "https://allhiphop.com/news/nick-cannon-asks-for-prayers-from-hospital-bed/"
+    ],
+    "use_count": 3
+  },
+  {
+    "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2026/11/lil-jon-instar55695999-1200x800-1.jpg",
     "links": [
       "https://allhiphop.com/news/lil-jon-says-supporters-carried-him-through-hardest-year-after-sons-death/",
@@ -2763,16 +2795,6 @@
   },
   {
     "issue": "overused_thumbnail",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2024/08/Lil-Baby-1.jpg",
-    "links": [
-      "https://allhiphop.com/news/lil-baby-tries-500k-50-fashion-challenge-with-wisdom-kaye/",
-      "https://allhiphop.com/news/lil-baby-atlanta-mall-west-end-demolition-redevelopment/",
-      "https://allhiphop.com/news/keion-white-shooting-after-reported-lil-baby-dispute-leads-to-four-arrests/"
-    ],
-    "use_count": 3
-  },
-  {
-    "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/03/Eminem.png",
     "links": [
       "https://allhiphop.com/news/eminems-foundation-adds-free-sneakers-as-hundreds-turn-out-in-detroit/",
@@ -2834,16 +2856,6 @@
       "https://allhiphop.com/news/paris-jackson-wins-1-04-million-in-legal-fees-from-michael-jackson-estate/",
       "https://allhiphop.com/news/paris-jackson-michael-jackson-estate-private-flights-seal/",
       "https://allhiphop.com/news/paris-jackson-seeks-estate-fee-cut-as-100m-request-fuels-dispute/"
-    ],
-    "use_count": 3
-  },
-  {
-    "issue": "overused_thumbnail",
-    "thumbnail": "https://allhiphop.com/wp-content/uploads/2024/03/Druski.jpg",
-    "links": [
-      "https://allhiphop.com/news/druski-backs-megachurch-satire-with-real-life-pastor-footage/",
-      "https://allhiphop.com/news/druski-lands-multiyear-netflix-deal-after-funding-his-own-show/",
-      "https://allhiphop.com/news/druski-loses-patience-during-chaotic-washington-auditions/"
     ],
     "use_count": 3
   },
@@ -3516,6 +3528,14 @@
     "use_count": 3
   },
   {
+    "issue": "same_homepage_page",
+    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_2868.jpeg",
+    "links": [
+      "https://hollywoodunlocked.com/trump-says-he-isnt-worried-about-recent-banking-air-control-and-tech-failures-its-life/",
+      "https://hollywoodunlocked.com/donald-trump-says-he-isnt-worried-about-recent-banking-air-control-and-tech-failures-its-life/"
+    ]
+  },
+  {
     "issue": "same_category_page",
     "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_2868.jpeg",
     "links": [
@@ -4010,14 +4030,6 @@
     ]
   },
   {
-    "issue": "same_category_page",
-    "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_1469.jpeg",
-    "links": [
-      "https://hollywoodunlocked.com/trump-says-he-might-pardon-elon-musk-and-staff-if-democrats-win/",
-      "https://hollywoodunlocked.com/donald-trump-says-he-might-pardon-elon-musk-and-staff-if-democrats-win/"
-    ]
-  },
-  {
     "issue": "overused_thumbnail",
     "thumbnail": "https://allhiphop.com/wp-content/uploads/2025/10/Nicki-Minaj-6.png",
     "links": [
@@ -4038,7 +4050,7 @@
     "use_count": 3
   },
   {
-    "issue": "same_homepage_page",
+    "issue": "same_category_page",
     "thumbnail": "https://hollywoodunlocked.com/wp-content/uploads/2026/11/img_1432.jpeg",
     "links": [
       "https://hollywoodunlocked.com/pastor-jamal-bryant-slams-trump-rally-appearance-stood-right-on-up-like-aunt-jemima-selling-pancakes-dont-you-let-nobody-objectify-your-black-body-and-yo/",
@@ -4493,6 +4505,14 @@
     "links": [
       "https://www.hotnewhiphop.com/1011958-lucki-stabbed-alleged-fight-playboi-carti-entourage",
       "https://www.hotnewhiphop.com/1011958-lucki-alleged-fight-playboi-carti-entourage"
+    ]
+  },
+  {
+    "issue": "same_category_page",
+    "thumbnail": "https://s.yimg.com/lo/mysterio/api/785d51f772a59cfb88e1bf3578a0f0eecedaa89e44c6be739c250f9fe924473b/lightyear_networkapi/resizefill_w1200_h630%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvd-072926-the-uncrowned-beat-16x9_3308.png",
+    "links": [
+      "https://sports.yahoo.com/video/uncrowned-beat-episode-5-chuck-145257889.html",
+      "https://sports.yahoo.com/video/the-uncrowned-beat---episode-3-dan-canobbio-naji-grampus--eric-jackman-110929793.html"
     ]
   },
   {
